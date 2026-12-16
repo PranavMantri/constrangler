@@ -1,0 +1,16 @@
+# Generation / training (GPU box)
+vllm
+torch
+transformers
+peft
+trl
+datasets
+safetensors
+huggingface_hub
+# Clients, grading, analysis
+openai
+math-verify
+numpy
+pandas
+pyyaml
+mini-swe-agent

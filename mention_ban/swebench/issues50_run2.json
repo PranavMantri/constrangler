@@ -1,0 +1,467 @@
+[
+ {
+  "instance_id": "sphinx-doc__sphinx-9229",
+  "repo": "sphinx-doc/sphinx",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "get_doc",
+   "get_variable_comment"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-14007",
+  "repo": "django/django",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "execute_sql"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-15268",
+  "repo": "django/django",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "reduce",
+   "can_reduce_through"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sympy__sympy-17630",
+  "repo": "sympy/sympy",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "_postprocessor"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-13449",
+  "repo": "django/django",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "as_sqlite"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-15957",
+  "repo": "django/django",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "_filter_prefetch_queryset",
+   "get_prefetch_queryset"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-12708",
+  "repo": "django/django",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "alter_index_together"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sympy__sympy-13852",
+  "repo": "sympy/sympy",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "eval",
+   "_eval_expand_func"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-11510",
+  "repo": "sphinx-doc/sphinx",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "_insert_input"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-13128",
+  "repo": "django/django",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "as_sql",
+   "resolve_expression"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-15503",
+  "repo": "django/django",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "compile_json_path_final_key",
+   "as_sql"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "astropy__astropy-13579",
+  "repo": "astropy/astropy",
+  "difficulty": "1-4 hours",
+  "ban": [
+   "world_to_pixel_values"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sympy__sympy-24661",
+  "repo": "sympy/sympy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "visit_Compare"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "scikit-learn__scikit-learn-13124",
+  "repo": "scikit-learn/scikit-learn",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_make_test_folds"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-12273",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_set_pk_val"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-8056",
+  "repo": "sphinx-doc/sphinx",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_consume_fields",
+   "_parse_parameters_section"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-7530",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "handle"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-14122",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "get_group_by"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "astropy__astropy-14365",
+  "repo": "astropy/astropy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_line_type",
+   "_get_tables_from_qdp_file"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "pydata__xarray-4966",
+  "repo": "pydata/xarray",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "decode"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-13964",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_prepare_related_fields_for_save"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-11211",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "get_prep_value"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-9658",
+  "repo": "sphinx-doc/sphinx",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_make_subclass"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-12754",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "generate_created_models"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "pydata__xarray-2905",
+  "repo": "pydata/xarray",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "as_compatible_data"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sympy__sympy-21596",
+  "repo": "sympy/sympy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_solution_union",
+   "intersection_sets"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "matplotlib__matplotlib-22871",
+  "repo": "matplotlib/matplotlib",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "format_ticks"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "matplotlib__matplotlib-23412",
+  "repo": "matplotlib/matplotlib",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "draw"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-15280",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "get_prefetch_queryset"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-9602",
+  "repo": "sphinx-doc/sphinx",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "unparse",
+   "_parse_annotation"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-11149",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_has_any_perms_for_target_model",
+   "has_add_permission"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "scikit-learn__scikit-learn-25931",
+  "repo": "scikit-learn/scikit-learn",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "score_samples",
+   "_score_samples"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sympy__sympy-14976",
+  "repo": "sympy/sympy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_print_Rational"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-9673",
+  "repo": "sphinx-doc/sphinx",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "augment_descriptions_with_types"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-13810",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "load_middleware"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sympy__sympy-13551",
+  "repo": "sympy/sympy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_eval_product"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-11999",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "contribute_to_class"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-13569",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "get_group_by_cols"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-12965",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "single_alias"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "astropy__astropy-14598",
+  "repo": "astropy/astropy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_split"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sphinx-doc__sphinx-10614",
+  "repo": "sphinx-doc/sphinx",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "html_visit_inheritance_diagram"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "astropy__astropy-14539",
+  "repo": "astropy/astropy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_diff"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-13809",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "add_arguments",
+   "inner_run"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "matplotlib__matplotlib-24637",
+  "repo": "matplotlib/matplotlib",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "draw"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-11292",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "create_parser",
+   "execute"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sympy__sympy-21930",
+  "repo": "sympy/sympy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_latex"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-14351",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "get_group_by_cols"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "sympy__sympy-19346",
+  "repo": "sympy/sympy",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "_print_dict",
+   "_print_set"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-13346",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "process_rhs"
+  ],
+  "ban_in_issue": []
+ },
+ {
+  "instance_id": "django__django-16950",
+  "repo": "django/django",
+  "difficulty": "15 min - 1 hour",
+  "ban": [
+   "add_fields"
+  ],
+  "ban_in_issue": []
+ }
+]
