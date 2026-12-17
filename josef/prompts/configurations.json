@@ -1,0 +1,121 @@
+{
+  "deepseek_v3": [
+    {
+      "count": 255,
+      "action_regex": "```mswea_bash_command\\s*\\n(.*?)\\n```",
+      "max_format_errors": 3,
+      "max_tokens": 1024,
+      "mini_version": "2.4.6",
+      "model": "openai/deepseek/deepseek-v4.1-flash",
+      "request_timeout": 120,
+      "retries": 0,
+      "seed": 4705,
+      "shell_timeout": 60,
+      "steps": 50,
+      "temperature": 0.6,
+      "thinking_options": {
+        "provider": {
+          "require_parameters": true
+        },
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "wall_time": 1800
+    }
+  ],
+  "glm_v3": [
+    {
+      "count": 163,
+      "action_regex": "```mswea_bash_command\\s*\\n(.*?)\\n```",
+      "max_format_errors": 3,
+      "max_tokens": 1024,
+      "mini_version": "2.4.6",
+      "model": "openai/z-ai/glm-5.2",
+      "request_timeout": 120,
+      "retries": 0,
+      "seed": 4705,
+      "shell_timeout": 60,
+      "steps": 50,
+      "temperature": 0.6,
+      "thinking_options": {
+        "provider": {
+          "require_parameters": true
+        },
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "wall_time": 1800
+    }
+  ],
+  "gemma_v3": [
+    {
+      "count": 255,
+      "action_regex": "```mswea_bash_command\\s*\\n(.*?)\\n```",
+      "max_format_errors": 3,
+      "max_tokens": 1024,
+      "mini_version": "2.4.6",
+      "model": "openai/google/gemma-4-26b-a4b-it",
+      "request_timeout": 120,
+      "retries": 0,
+      "seed": 4705,
+      "shell_timeout": 60,
+      "steps": 50,
+      "temperature": 0.6,
+      "thinking_options": {
+        "provider": {
+          "require_parameters": true
+        },
+        "reasoning": {
+          "enabled": false
+        }
+      },
+      "wall_time": 1800
+    }
+  ],
+  "glm_vertex_v3": [
+    {
+      "count": 95,
+      "action_regex": "```mswea_bash_command\\s*\\n(.*?)\\n```",
+      "max_format_errors": 3,
+      "max_tokens": 1024,
+      "mini_version": "2.4.6",
+      "model": "openai/zai-org/glm-5.2-maas",
+      "request_timeout": 120,
+      "retries": 0,
+      "seed": 4705,
+      "shell_timeout": 60,
+      "steps": 50,
+      "temperature": 0.6,
+      "thinking_options": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "wall_time": 1800
+    }
+  ],
+  "v4_vertex": [
+    {
+      "count": 459,
+      "action_regex": "```mswea_bash_command\\s*\\n(.*?)\\n```",
+      "max_format_errors": 3,
+      "max_tokens": 1024,
+      "mini_version": "2.4.6",
+      "model": "openai/zai-org/glm-5.2-maas",
+      "request_timeout": 120,
+      "retries": 0,
+      "seed": 4705,
+      "shell_timeout": 60,
+      "steps": 50,
+      "temperature": 0.6,
+      "thinking_options": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "wall_time": 1800
+    }
+  ]
+}

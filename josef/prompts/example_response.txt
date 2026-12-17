@@ -1,0 +1,13 @@
+EVIDENCE: The issue points to `django/forms/widgets.py` around line 454 where `ClearableFileInput.use_required_attribute()` is defined. The method returns `False` to prevent the `required` attribute from being displayed when initial data exists. However, this logic is only in `ClearableFileInput`, not in `FileInput`, meaning a plain `FileInput` with initial data would still show `required`.
+
+HYPOTHESIS: Moving the `use_required_attribute()` method from `ClearableFileInput` to its parent class `FileInput` would make both widget types respect the rule that `required` should not be output when a file is already set. Since `ClearableFileInput` inherits from `FileInput`, it would still get this behavior. The method checks `self.is_initial` which is defined in `FileInput`, so this should work correctly.
+
+PLAN: Inspect the current widget code to confirm the structure, then move the `use_required_attribute()` method from `ClearableFileInput` up to `FileInput`. Verify the change doesn't break existing tests.
+
+CHECK: After making the change, run the form widgets tests to ensure nothing is broken and the behavior is correct.
+
+NEXT ACTION: Inspect the relevant section of the widgets.py file to see the exact current code structure.
+
+```mswea_bash_command
+sed -n '420,480p' /testbed/django/forms/widgets.py
+```

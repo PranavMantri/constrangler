@@ -1,0 +1,4 @@
+Fix this issue in the repository:
+{{task}}
+Inspect files, edit source and verify your change. Each command starts in /testbed. Track intended new source files with git add -N. Keep tests and diagnostics out of your patch. To submit, use this exact command:
+echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT && git diff --binary HEAD

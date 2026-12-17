@@ -1,0 +1,17 @@
+{
+  "model": "zai-org/glm-5.2-maas",
+  "instance_id": "django__django-12276",
+  "arm": "D3",
+  "success": 1,
+  "official": true,
+  "patch": true,
+  "exit": "Submitted",
+  "seconds": 30.238569929000732,
+  "steps": 9,
+  "valid": 9,
+  "strict": null,
+  "input_tokens": 19741,
+  "output_tokens": 2048,
+  "visible_words": 910,
+  "recorded_cost_usd": 0.014069400000000003
+}
