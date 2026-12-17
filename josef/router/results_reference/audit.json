@@ -1,0 +1,23 @@
+{
+  "total_v4": 1348,
+  "new_core_rows": 232,
+  "complete_issues": 47,
+  "excluded": [
+    "sphinx-doc__sphinx-7590",
+    "sphinx-doc__sphinx-7985",
+    "sympy__sympy-17318"
+  ],
+  "representation": "RoBERTa",
+  "lambda_grid": [
+    0,
+    2,
+    5,
+    10
+  ],
+  "seeds": [
+    17,
+    43,
+    71
+  ],
+  "unit": "USD"
+}
