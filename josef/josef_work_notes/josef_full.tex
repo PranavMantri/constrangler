@@ -1,0 +1,647 @@
+\documentclass[10pt]{article}
+
+% ---------------------------------------------------------------------------
+% Layout. This preamble reproduces the page geometry of the course template
+% (NeurIPS 2019: 5.5in x 9in text block, 10pt Times) so the file compiles on
+% its own. To use the official template instead, replace everything down to
+% "END LAYOUT" with the template's \usepackage line and move the title block
+% into its \projecttitle / \author commands. Nothing below depends on it.
+% ---------------------------------------------------------------------------
+\usepackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in,centering]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt}
+\usepackage[font=small,labelfont=bf,skip=6pt]{caption}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.8em}{}
+\titlespacing*{\section}{0pt}{10pt plus 2pt}{3pt}
+\titlespacing*{\subsection}{0pt}{7pt plus 2pt}{1pt}
+\usepackage{footmisc}
+% END LAYOUT ----------------------------------------------------------------
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,tabularx}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit}
+\usepackage{listings}
+\usepackage{textcomp}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{dsblue}{HTML}{1F6FB4}
+\definecolor{glmorange}{HTML}{B5540F}
+\definecolor{gemgreen}{HTML}{3D8A3D}
+\definecolor{onfill}{HTML}{3DAA66}
+\definecolor{offfill}{HTML}{EDEDED}
+\definecolor{notebg}{HTML}{F6F4EE}
+\newcommand{\on}{\cellcolor{onfill}\textcolor{white}{\checkmark}}
+\newcommand{\off}{\cellcolor{offfill}}
+\newcommand{\ci}[2]{[#1,\,#2]}
+\newcommand{\rawinput}[1]{\csname @@input\endcsname #1 }
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,breakatwhitespace=true,columns=fullflexible,
+  keepspaces=true,upquote=true,frame=single,framesep=3pt,rulecolor=\color{black!25},xleftmargin=4pt,xrightmargin=4pt,
+  aboveskip=4pt,belowskip=6pt,showstringspaces=false}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Write More, Work Less?\\[3pt]
+How the Structure of an Agent's Work Notes\\[3pt] Changes the Cost of Fixing a Bug\par}
+\vspace{8pt}
+{\large Columbia COMS 4705 Final Project\par}
+\vspace{6pt}
+{\small\textbf{Keywords:} LLM agents, prompt structure, SWE-bench, efficiency, routing\par
+\textbf{TA Mentor:} Noah Foster\par
+\textbf{Team project:} Constrangler (with Kanav Arora and Pranav Y Mantri). This report covers the work-note study.\par}
+\vspace{8pt}
+\textbf{Josef Sarfati Korich}\\
+Department of Computer Science, Columbia University\\
+\texttt{jsk2266@columbia.edu}
+\end{center}
+
+\begin{abstract}
+\noindent
+Users sometimes tell a language model exactly how to lay out its reasoning. More often they leave it open. We study coding agents that write a short work note before every shell command, and we vary only the instruction about that note. Because ``structure'' can mean many things, we split it into seven dimensions, from headings to JSON, and build nine prompts that switch them on one at a time. We record 2,546 runs on 100 SWE-bench Verified issues with DeepSeek V4.1 Flash, GLM-5.2 and Gemma 4 26B.
+Asking for any structure cut turns by 32.5\% (95\% interval 27.0--37.6) and tokens by 26.0\% relative to free notes. Notes became two to four times longer and the agent still did less. Against a free prompt padded to equal length, the turn saving holds (27.2\%); the pooled token saving (23.2\%) has an interval that includes zero. The gain depends on the model: DeepSeek and GLM saved about 40\% of their tokens, while Gemma, the weakest, saved none and instead solved more issues. Structured prompts solved 9.5 points more issues overall, but rerunning an identical prompt flips the outcome on 16.8\% of issues, so we treat that gain as suggestive.
+Which structure is used matters far less: among the eight structured prompts repair rates were indistinguishable, and only required headings gave a reliable extra saving.
+Finally we train a router, a small network that picks a prompt from the issue text. In held-out replay it matched, and did not beat, the best fixed prompt per model (79 versus 80 of 141 repairs). An oracle would solve 108, but two different prompts disagree on an issue only slightly more often (19.5\%) than one prompt run twice (16.8\%), which suggests the oracle overstates what learned routing can achieve.
+\end{abstract}
+
+\section{Introduction}
+
+Two developers hand the same Django bug to a coding agent. The first writes ``fix this issue.'' The second adds one sentence: before each command, say what you saw, what you think is wrong, what you plan, how you will check it and what you do next. Both want the same patch. Should the second sentence change how many commands the agent runs?
+
+The question matters because of how these agents work. A coding agent does not answer once. It writes a short \emph{work note}, runs one shell command, reads the output, and repeats, often for dozens of turns. The note is the only place where the model reasons in words, and every note stays in the context that the model re-reads at each later turn. An instruction about the note is therefore an instruction about how the agent thinks, and it is paid for again on every turn.
+
+Our team's main study found that rules about what an agent \emph{says to a user} leak into what it \emph{does}. A ten-word limit on replies made Claude Haiku ask for the decisive diagnostic check less often. Here we look at the agent's private notes and at rules that ask for more text, not less. We ask to what extent prescribing the structure of the note changes (a) how often the agent fixes the bug and (b) how many turns and tokens it spends, and whether the answer holds across models of different strength.
+
+``Structure'' is a broad word. A prompt can say which topics a note must cover, demand a heading for each, fix their order, nest them, ask for JSON, forbid extra fields, or merge topics together. These choices are usually bundled, so a comparison of one ``structured'' prompt against a ``free'' one cannot say which choice did the work. We separate them. We write one baseline prompt that leaves the note free and eight structured prompts that differ from each other in a single sentence, so that each choice can be compared with its absence on the same issues (Section~\ref{sec:design}).
+
+We find three things.
+
+\textbf{Structure buys efficiency.} On 50 issues and three models, structured notes cut turns by 32.5\% and tokens by 26.0\% (Section~\ref{sec:any}). The notes themselves grew, from about 25 to 114 words per turn on GLM. The agent wrote more and worked less. Against a free prompt padded to the same length the saving in turns holds. The saving in tokens holds clearly for GLM only.
+
+\textbf{The kind of structure barely matters, and the gain depends on the model.} Once the topics are named, only required headings add a reliable saving (16.7\% fewer turns). Fixed order, JSON, closed fields and merged topics change nothing we can detect. DeepSeek and GLM become cheaper. Gemma does not; it produces fewer malformed replies and solves more issues.
+
+\textbf{A learned router does not beat a fixed prompt.} Motivated by the per-issue spread, we trained a network to choose the prompt from the issue text. It tied the best fixed prompt per model. We discuss why the apparent headroom is probably overstated (Section~\ref{sec:router}).
+
+\section{Related work}
+
+\textbf{Reasoning before acting.} Chain-of-thought prompting asks a model to write intermediate steps before an answer \cite{wei2022cot}. Plan-and-Solve adds an explicit plan \cite{wang2023plan}, and ReAct interleaves written thoughts with tool calls \cite{yao2023react}, which is the loop our agent uses. These papers show that written thoughts help accuracy. They do not vary the \emph{layout} of the thought or report its cost over a long run.
+
+\textbf{Format restrictions.} Instruction-following benchmarks check whether outputs obey verifiable format rules \cite{zhou2023ifeval}. Tam et al.\ report that forcing JSON or other strict formats on the final answer can lower reasoning accuracy \cite{tam2024speak}. We test the format of intermediate notes in a multi-turn agent and find no JSON penalty there.
+
+\textbf{Coding agents.} SWE-bench turns real GitHub issues into repair tasks graded by hidden tests \cite{jimenez2024swebench,swebenchverified}. SWE-agent showed that the design of the agent's interface to the shell changes its success \cite{yang2024sweagent}. We hold the interface fixed, using mini-SWE-agent \cite{miniswe}, and change one paragraph of instructions.
+
+\textbf{Routing.} FrugalGPT and RouteLLM learn to send each query to a cheaper or stronger \emph{model} \cite{chen2023frugalgpt,ong2024routellm}. Our router keeps the model and chooses among \emph{prompts}.
+
+\section{Task, data and evaluation}
+\label{sec:setup}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, >={Stealth[length=4pt]},
+  box/.style={draw=black!55, rounded corners=1.5pt, inner sep=3.5pt, align=left},
+  code/.style={font=\ttfamily\tiny}]
+\node[box, text width=5.4cm, anchor=north west] (issue) at (0,0) {\textbf{Input: issue} (\texttt{django-12276})\\[1pt]
+``FileInput shouldn't display required attribute when initial data exists. [...] I think that \texttt{ClearableFileInput.}\allowbreak\texttt{use\_required\_attribute()} should be moved to \texttt{FileInput} [...]''};
+\node[box, fill=notebg, text width=6.9cm, anchor=north west] (note) at (6.8,0) {\textbf{One turn = work note + one shell command} (GLM, topics-only prompt, turn 1 of 9)\\[2pt]
+\textsc{evidence:} The issue points to \texttt{django/forms/widgets.py} around line 454 where \texttt{ClearableFileInput.}\allowbreak\texttt{use\_required\_attribute()} is defined. [...] this logic is only in \texttt{ClearableFileInput}, not in \texttt{FileInput} [...]\\[1pt]
+\textsc{hypothesis:} Moving the method to its parent class \texttt{FileInput} would make both widget types respect the rule [...]\\[1pt]
+\textsc{plan:} Inspect the current widget code to confirm the structure, then move the method up to \texttt{FileInput}. [...]\\[1pt]
+\textsc{check:} After making the change, run the form widgets tests [...]\\[1pt]
+\textsc{next action:} Inspect the relevant section of the \texttt{widgets.py} file [...]\\[3pt]
+{\ttfamily\tiny\$ sed -n '420,480p' /testbed/django/forms/widgets.py}};
+\node[box, text width=5.4cm, anchor=north west] (obs) at ($(issue.south west)+(0,-0.45)$) {\textbf{Observation} (output of the command, shortened)\\[2pt]
+{\ttfamily\tiny def use\_required\_attribute(self, initial):\\
+~~~~return super().use\_required\_attribute(\\
+~~~~~~~~initial) and not initial}};
+\node[box, text width=5.4cm, anchor=north west] (patch) at ($(obs.south west)+(0,-0.6)$) {\textbf{Output: patch} (after turn 9)\\[2pt]
+{\ttfamily\tiny ~class FileInput(Input):\\
++~~~def use\_required\_attribute(self, initial):\\
++~~~~~~~return super()...(initial) and not initial\\
+~class ClearableFileInput(FileInput):\\
+-~~~def use\_required\_attribute(self, initial):\\
+-~~~~~~~return super()...(initial) and not initial}};
+\node[box, text width=6.9cm, anchor=north west] (eval) at ($(note.south west)+(0,-0.35)$) {\textbf{Evaluation.} SWE-bench Verified applies the patch and runs hidden tests. \emph{Solved} means all pass.\\[3pt]
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Same issue, same model (GLM) & Turns & Tokens & Tests\\
+\midrule
+Free notes (D0) & 21 & 75,343 & pass\\
+Topics only (D3) & 9 & 21,789 & pass\\
+\bottomrule
+\end{tabular}};
+\draw[->] (issue.east) -- (issue.east -| note.west);
+\draw[->] ($(obs.east -| note.west)+(0,0.12)$) -- node[above,inner sep=1.5pt,font=\tiny]{run} ($(obs.east)+(0,0.12)$);
+\draw[->] ($(obs.east)+(0,-0.12)$) -- node[below,inner sep=1.5pt,font=\tiny]{next turn} ($(obs.east -| note.west)+(0,-0.12)$);
+\draw[->] (obs.south) -- node[right,inner sep=2pt,font=\tiny]{submit} (patch.north);
+\draw[->] (patch.east) -- (patch.east -| eval.west);
+\end{tikzpicture}
+\caption{\textbf{One repair, end to end.} The agent alternates work notes and shell commands until it submits a patch. The note is a real first turn, shortened at [...]. We change only the instruction about the note. With the instruction to cover five topics (``topics only'', defined in Section~\ref{sec:design}) the agent reached the same fix in 9 turns instead of 21.}
+\label{fig:example}
+\end{figure}
+
+\textbf{The task.} Each input is one issue from SWE-bench Verified \cite{swebenchverified}, a human-screened subset of SWE-bench \cite{jimenez2024swebench}: the text of a real GitHub bug report and the repository at the commit where the bug exists. The output is a patch, the \texttt{git diff} of the agent's edits. Figure~\ref{fig:example} follows one issue. The report asks that a Django file field stop demanding a new upload when a file is already saved. The agent's first note states the evidence and a hypothesis; eight turns later it submits a method moved from one class to its parent.
+
+\textbf{The agent.} We use mini-SWE-agent 2.4.6 \cite{miniswe}. A \emph{turn} is one model reply: a \emph{work note} in natural language followed by exactly one shell command. The command runs in a container holding the repository, and its output, the \emph{observation}, is appended to the conversation. A \emph{run} is all turns for one issue under one prompt. It ends when the agent submits, when it reaches 50 turns or 30 minutes, or when it produces three replies without a valid command block (a \emph{format error}). The agent is never fine-tuned. All differences come from the system prompt.
+
+\textbf{Models.} We chose three models with different profiles. With free notes, DeepSeek V4.1 Flash solved the most issues (32 of 50). GLM-5.2 was in the middle (24 of 50) and spent the most (246k tokens per run). Gemma 4 26B was the cheapest and weakest (9 of 49). Built-in reasoning modes were turned off, so the note is the only written reasoning (other settings in Appendix~\ref{app:data}).
+
+\textbf{Evaluation.} A run is \emph{solved} if the official harness applies the patch and both the tests that reproduce the bug and the project's regression tests pass. A run that submits nothing counts as a failure. \emph{Efficiency} is the number of turns and the total tokens, input plus output, summed over all model calls in the run. Tokens grow faster than turns because each call re-sends the whole conversation. We keep failed runs in every resource average, since a run that burns 50 turns and fails is exactly the waste we want to measure.
+
+\textbf{Experiments.} We ran three experiments, 2,546 runs on 100 distinct issues in total. (1)~A \emph{discovery} experiment on 50 issues compared free notes with four guided prompts (750 runs). It told us that guidance saves turns and shaped the design below. (2)~The \emph{main} experiment used 50 new issues and the nine note instructions defined in Section~\ref{sec:design} (1,348 of 1,350 planned runs). (3)~A \emph{length control} reran three prompts on the same 50 issues with a new seed (448 of 450). Appendix~\ref{app:data} lists the four missing runs and one unknown outcome.
+
+\textbf{Statistics.} Every comparison is paired by issue. For resources we report the ratio of mean usage between two prompts, and for repairs the difference in percentage points. Intervals are 95\% percentile intervals from 10,000 bootstrap resamples of whole issues. When we pool models, an issue is resampled together with its runs on all three, so models are not treated as independent evidence.
+
+\section{What is compared with what}
+\label{sec:design}
+
+\textbf{The comparison.} Every experiment has the same shape. We take one issue and one model and run the agent several times. Between these runs exactly one thing changes: the sentences of the system prompt that say how the work note should be written. The issue, the model, the tools, the limits and the rest of the prompt stay the same. For each run we record three outcomes: whether the patch passed the tests (\emph{solved}), how many \emph{turns} the run took and how many \emph{tokens} it used. A result in this paper is always the difference in one of these outcomes between two note instructions, on the same issues and the same model.
+
+\textbf{The reference point.} The baseline instruction is one sentence: ``Write a free-form work note explaining the action.'' We call it \emph{free notes}. It is what an agent gets when the user says nothing about format. Every other instruction is called \emph{structured}, and all of them start from the same request: cover five topics in every note, namely the \emph{evidence} seen so far, a \emph{hypothesis} about the bug, the \emph{plan}, how to \emph{check} it and the \emph{next action}.
+
+\textbf{Why eight structured prompts.} Asking for five topics already bundles decisions. Must each topic have a heading? Must they come in a fixed order? May the model add sections of its own? If we tested one ``structured'' prompt against free notes and it won, we could not say which of these decisions mattered. So we wrote eight structured prompts that differ from each other by one sentence. Table~\ref{tab:prompts} lists all nine instructions. We give each a short name and a code, D0 to D8, and use both from here on.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{\textbf{The nine note instructions of the main experiment.} The last column sketches the layout of a note that follows the instruction (``\ldots'' stands for the model's own text). D4 to D7 are each the headings prompt D1 with one change. Literal prompts are in Appendix~\ref{app:prompts}.}
+\label{tab:prompts}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}l l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{4.9cm}@{}}
+\toprule
+Code & Name & What the prompt asks for & Layout of a compliant note\\
+\midrule
+D0 & Free notes & Any note that explains the action. & \emph{free text}\\
+D1 & Headings & The five topics, each under an uppercase heading, any order. & \texttt{PLAN:}\,\ldots\ \texttt{EVIDENCE:}\,\ldots\ \texttt{CHECK:}\,\ldots\\
+D2 & Headings + order & As D1, in the listed order. & \texttt{EVIDENCE:}\,\ldots\ \texttt{HYPOTHESIS:}\,\ldots\\
+D3 & Topics only & The five topics. Headings and order optional. & \emph{free text that touches all five}\\
+D4 & Nested & As D1, with the headings grouped under two parents. & \texttt{\#\# DIAGNOSIS}\,\ldots\ \texttt{\#\# EXECUTION}\,\ldots\\
+D5 & JSON & As D1, written as a JSON object with the five keys. & \texttt{\{"EVIDENCE": "\ldots", \ldots\}}\\
+D6 & Closed & As D1, and no section beyond the five is allowed. & \emph{five headings, nothing else}\\
+D7 & Merged & As D1, with the five topics merged into three headings. & \texttt{EVIDENCE AND HYPOTHESIS:}\,\ldots\\
+D8 & Order only & The five topics in the listed order. & \emph{evidence first, next action last}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Three kinds of comparison.} With these nine instructions we ask three questions, in this order.
+
+\emph{(1) Structure against no structure.} We compare free notes (D0) with the average of the eight structured prompts, and with each of them separately. This answers whether prescribing the note helps at all.
+
+\emph{(2) One dimension at a time.} We compare pairs of structured prompts that differ in a single property (Table~\ref{tab:dims}). \emph{Topics only} against \emph{free notes} measures the value of saying what to think about with no layout imposed. Headings and order are crossed: prompts D3, D1, D8 and D2 have neither, one, the other, or both. The effect of headings is the average of the two prompts that require them minus the average of the two that do not, and likewise for order. The four remaining properties are each tested by one prompt against \emph{headings} (D1), its twin without the change.
+
+\emph{(3) Structure against an equally long prompt.} The topics-only prompt is about 50 tokens longer than the free-notes prompt, and a longer prompt could help by itself. For the length control we wrote L0, the free-notes prompt padded with neutral sentences that add no requirement (``Nothing about its sections, labels, order, wording, length or layout is required''). L0 and topics-only have identical first-call input length on all 150 model--issue pairs, and we compare them on the same 50 issues in fresh runs.
+
+\begin{table}[t]
+\centering
+\small
+\caption{\textbf{Seven dimensions of structure and the comparison that isolates each.} In every row the two sides differ by one sentence of the system prompt.}
+\label{tab:dims}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Dimension & Question & Compared prompts\\
+\midrule
+Content guidance & Should we say what the note must cover? & Topics only (D3) vs.\ free notes (D0)\\
+Headings & Should each topic get a named section? & D1, D2 vs.\ D3, D8\\
+Ordering & Should the topics follow a fixed order? & D2, D8 vs.\ D1, D3\\
+Hierarchy & Should sections be nested under parents? & Nested (D4) vs.\ headings (D1)\\
+Representation & Natural language or JSON? & JSON (D5) vs.\ headings (D1)\\
+Closure & Should extra sections be forbidden? & Closed (D6) vs.\ headings (D1)\\
+Granularity & Five separate topics or three merged ones? & Merged (D7) vs.\ headings (D1)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Instructions are not enforced.} The harness checks only that a command block exists. We analyze each run by the instruction it was \emph{assigned}, whether or not the model complied, because that is what a user controls. In Figure~\ref{fig:example} headings were optional and GLM wrote them anyway.
+
+\textbf{The trained component.} The same design feeds our learned model. Each prompt is described to the router by seven numbers, one per row of Table~\ref{tab:dims}. Six are on/off switches. The seventh, granularity, is graded: 0 for free notes, 1 for five separate topics and 0.6 for the merged prompt, which keeps three of five headings (Appendix~\ref{app:matrix}). Because prompts share these features, what the router learns about headings from one prompt carries over to the others. Section~\ref{sec:router} describes it.
+
+\section{Results}
+
+\subsection{Does any structure beat none?}
+\label{sec:any}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\linewidth]{josef_work_notes/tradeoff.pdf}
+\caption{\textbf{Any structure moves DeepSeek and GLM up and to the left; Gemma moves up only.} One point per prompt in the main experiment (50 issues per model, about 50 runs per point). Codes are those of Table~\ref{tab:prompts}. Hollow markers are free notes (D0) and arrows point to the mean of the eight structured prompts. Vertical scales differ between panels.}
+\label{fig:tradeoff}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\small
+\caption{\textbf{Free notes against the average of the eight structured prompts.} Main experiment, paired by issue. Turns and tokens are means per run, with relative change and 95\% interval.}
+\label{tab:main}
+\footnotesize\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}l rr l rr l rr l@{}}
+\toprule
+ & \multicolumn{3}{c}{Turns} & \multicolumn{3}{c}{Tokens (k)} & \multicolumn{3}{c}{Solved (\%)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Model & Free & Struct. & Change (\%) & Free & Struct. & Change (\%) & Free & Struct. & Diff.\ (pts)\\
+\midrule
+DeepSeek & 24.3 & 15.0 & $-38.5$ \ci{-46.2}{-29.1} & 198 & 120 & $-39.4$ \ci{-53.0}{-21.5} & 64.0 & 67.2 & $+3.2$ \ci{-6.5}{12.7}\\
+GLM & 31.4 & 17.5 & $-44.2$ \ci{-50.9}{-36.7} & 246 & 147 & $-40.1$ \ci{-52.6}{-25.2} & 49.0 & 59.9 & $+11.0$ \ci{-0.3}{22.2}\\
+Gemma & 13.7 & 14.8 & $+8.0$ \ci{-10.1}{31.6} & 107 & 144 & $+34.4$ \ci{-11.0}{118.7} & 18.8 & 33.1 & $+14.3$ \ci{4.9}{23.7}\\
+\midrule
+All three & 23.0 & 15.5 & $-32.5$ \ci{-37.6}{-27.0} & 182 & 135 & $-26.0$ \ci{-37.4}{-13.3} & 46.1 & 55.6 & $+9.5$ \ci{3.3}{15.9}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Yes, for efficiency. Pooled over the three models, the eight structured prompts used 32.5\% fewer turns and 26.0\% fewer tokens than free notes (Table~\ref{tab:main}). Each of the eight beat free notes on turns on its own, with reductions from 23.5\% to 39.2\% and every interval below zero (Appendix~\ref{app:arms}).
+
+The saving is not bought with shorter notes. The words written per turn grew from 25 to 114 on GLM, from 34 to 91 on DeepSeek and from 88 to 172 on Gemma. What shrank was the work around it. A simple classifier of commands, available for GLM, shows that it made its first edit after 3.6 turns instead of 10.5, and spent 8.4 turns exploring the repository instead of 17.6. With free notes, 32\% of GLM runs hit the 50-turn limit without submitting. With structured notes 8\% did. The Django issue in Figure~\ref{fig:example} is typical: both runs find the same three-line fix, but the free-notes run takes 21 turns and 75,343 tokens to get there and the topics-only run takes 9 turns and 21,789 tokens.
+
+Structure is not a guarantee. On that same issue, GLM with the closed prompt (D6) wandered for 50 turns and 290,795 tokens and failed, and Gemma with the order-only prompt (D8) spent 833,109 tokens and failed.
+
+If runs are cut off at a fixed budget, the two effects add up. With 50k tokens per run, structured prompts solved 28.2\% of runs and free notes 16.1\% (Appendix~\ref{app:budget}).
+
+\subsection{Is it just a longer prompt?}
+
+Not for turns. The length control compares a rerun of topics only (D3) with L0, the free-notes prompt padded to exactly the same input length. With equal length, the topics-only prompt still used 27.2\% fewer turns pooled over models \ci{-35.3}{-18.1}. Tokens are less clear. The pooled reduction is 23.2\%, with an interval that reaches zero \ci{-42.5}{0.7}. Only GLM shows it on its own (45.8\% fewer tokens, \ci{-61.3}{-29.3}); the DeepSeek and Gemma intervals are wide and include zero (Appendix~\ref{app:v3}). Padding by itself did nothing (the unpadded free-notes prompt took 4.7\% more turns than L0, \ci{-4.4}{14.7}). The discovery experiment, run earlier on 50 different issues, agrees: the same five topics cut DeepSeek's turns by 48.1\% \ci{-56.7}{-37.5} and GLM's by 35.6\% \ci{-45.5}{-24.2} (Appendix~\ref{app:v3}). The saving in turns therefore appears in three experiments, on two disjoint sets of issues.
+
+\subsection{Which part of ``structure'' matters?}
+\label{sec:which}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\linewidth]{josef_work_notes/dimensions.pdf}
+\caption{\textbf{Telling the agent what to cover, and asking for headings, are the only dimensions with a clear effect.} Each row is one contrast from Table~\ref{tab:dims}. Black diamonds pool the three models with 95\% bootstrap intervals over issues. Small markers are per-model estimates. Left of zero means fewer turns or tokens, right of zero means more issues solved.}
+\label{fig:dims}
+\end{figure}
+
+Mostly the first step. Figure~\ref{fig:dims} takes the seven comparisons of Table~\ref{tab:dims} one at a time. Content guidance alone, that is topics only (D3) against free notes (D0) with no layout required, already cuts turns by 23.5\% \ci{-32.7}{-14.2}. Requiring headings on top of that saves a further 16.7\% of turns \ci{-23.1}{-10.1} and 17.3\% of tokens \ci{-29.2}{-3.8}, mainly on DeepSeek. For fixed order, JSON, closed fields and merged topics, every pooled interval on turns, tokens and repairs includes zero.
+
+Two results go against common advice. First, JSON did not hurt. Tam et al.\ found that strict output formats reduce reasoning accuracy \cite{tam2024speak}. In our notes the JSON prompt (D5) solved 0.7 points fewer issues than its plain-text twin, headings (D1), \ci{-7.5}{6.8}, which is no detectable difference, and GLM reached its highest repair rate under JSON (32 of 49). Second, more elaborate structure was not better. The nested prompt (D4) solved 6.7 points \emph{fewer} issues than flat headings (D1) \ci{-12.7}{-0.7}. We read this one with care. Figure~\ref{fig:dims} holds 18 pooled format contrasts (six dimensions, three outcomes), and at the 95\% level about one false alarm among 18 is expected.
+
+Looking at all 28 pairs of structured prompts gives the same picture. No pair differs in repair rate for any model, before or after Holm correction, and a test for any difference among the eight prompts is far from significant for each model (Cochran's $Q$, $p=0.30$, $0.62$, $0.22$). One of 84 token comparisons survives correction (GLM, nested against order only). Appendix~\ref{app:pairs} has the full tables. We do not claim the eight prompts are equivalent, since with 50 issues we could miss differences of ten points. We claim that the step from no structure to any structure is several times larger than anything we can see between structures.
+
+\subsection{Why does Gemma go the other way, and how solid is the accuracy gain?}
+\label{sec:noise}
+
+Gemma did not get cheaper, and it gained the most in repairs (Table~\ref{tab:main}). The way its runs end is part of the explanation. With free notes, 39\% of Gemma runs died on a format error, three replies in a row without a usable command, after 11 turns on average. These runs are cheap and they fail. With structured notes that share fell to 28\%, so more runs lived long enough to submit a patch. That cannot be the whole story. Among runs that did submit, the share that passed also rose, from 31\% (29 runs) to 46\% (274 runs), so the patches themselves got better. These are descriptive splits, not a causal analysis, and we cannot say how much of Gemma's gain each accounts for. The failure that structure reduced does differ by model: GLM wandered less, Gemma broke the reply format less. Gemma's token interval is wide because one run that reaches the turn limit costs about a million tokens, ten times the average.
+
+The accuracy gain deserves more suspicion than the efficiency gain. Pooled, structured prompts solved 9.5 points more issues \ci{3.3}{15.9}. But the length control reran free notes and topics only on the same issues with a different seed, and there topics only beat the padded free prompt by only 2.7 points \ci{-5.3}{10.0}. Comparing the two runs of each prompt shows why. The same prompt on the same issue gave a different outcome in 50 of 297 cases (16.8\%), and 24\% of the time for GLM. GLM solved 24 issues with free notes in the main experiment and 28 in the rerun. Part of the 9.5 points is therefore a free-note baseline that happened to draw low. Our reading is that structure does not hurt repairs and probably helps weaker models, but the size of the gain is not pinned down.
+
+\section{Can a router pick the structure for each issue?}
+\label{sec:router}
+
+The prompts are indistinguishable on average, yet for a given issue they often disagree. Of 141 model--issue pairs with all nine runs, 34 were solved under every prompt, 33 under none and 74 under some. If we could tell in advance which prompt suits which issue, we would solve up to 108 instead of about 80. That motivated a trained component.
+
+\textbf{Router.} A \emph{router} is a model that chooses, before the agent starts, which prompt to use. Ours takes three inputs: the issue text, the coding model and a candidate prompt. The issue is encoded by a frozen RoBERTa \cite{liu2019roberta} into a 768-dimensional mean-pooled vector, reduced to 16 principal components fitted on training issues. The model is a one-hot vector. The prompt is a one-hot vector plus its seven design features from Section~\ref{sec:design} (six switches and the graded granularity value). A multilayer perceptron with about 3,500 trainable weights predicts four numbers for the triple: the probability that the run is solved and the logarithms of its turns, tokens and dollar cost. We train it with cross-entropy on the outcome plus 0.25 times squared error on the three resources (optimizer settings in Appendix~\ref{app:router}). At decision time the router scores all nine prompts and picks the one that maximizes predicted $P(\text{solved}) - \lambda\cdot\text{predicted cost}$.
+
+\textbf{Example.} For the Django issue of Figure~\ref{fig:example} and GLM, the input is the issue text, ``GLM'' and each of the nine prompts in turn. The output is one chosen prompt, and the evaluation looks up what happened when GLM actually ran it.
+
+\textbf{Evaluation.} We use the 47 issues of the main experiment for which all 27 runs have a known outcome, giving 141 decisions. Whole issues are held out in five folds, so the router never sees any run of a test issue. We score a policy by repairs, mean tokens and utility, defined as solved (0 or 1) minus $\lambda$ times cost in dollars. We report $\lambda=2$, which values a repair at 50 cents of inference. Baselines are always free notes, always topics only, the best single prompt per model chosen on training folds, and a uniformly random prompt. An \emph{oracle} that picks the best prompt in hindsight gives an upper bound.
+
+\begin{table}[t]
+\centering
+\small
+\caption{\textbf{Offline routing on 141 held-out decisions} ($\lambda=2$). The router matches the best fixed prompt per model. The utility difference between the two is $+0.002$ with 95\% interval \ci{-0.036}{0.039}.}
+\label{tab:router}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Policy & Solved (of 141) & Mean tokens & Utility\\
+\midrule
+Always free notes (D0) & 65 & 180,801 & 0.363\\
+Always topics only (D3) & 75 & 150,873 & 0.451\\
+Random prompt (expected) & 76.9 & 137,838 & 0.467\\
+Best fixed prompt per model & 80 & 143,121 & 0.488\\
+Router without issue text & 79 & 145,096 & 0.479\\
+\textbf{Router (issue text)} & 79 & 119,491 & 0.489\\
+\midrule
+Oracle (hindsight) & 108 & 47,396 & 0.733\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Result.} The router did not beat a fixed prompt (Table~\ref{tab:router}). It solved 79 issues against 80 for the best fixed prompt per model, with fewer tokens on average, and the utility difference is indistinguishable from zero. The more telling number is the prediction quality. Asked to rank runs by probability of success, the router reached an AUROC of 0.58. A lookup table of the training repair rate for each model and prompt, which never reads the issue, reached 0.66. Reading the issue made predictions \emph{worse}. This is consistent with overfitting, given only 37 or 38 training issues per fold; we did not test for it directly. Unfreezing the last RoBERTa block, or adding low-rank adapters to it, did not help (Appendix~\ref{app:router}).
+
+\textbf{Why the oracle may overstate the headroom.} We doubt that the gap between 80 and 108 is all learnable. The oracle takes the best of nine runs, and the best of nine draws beats a single draw even if all nine prompts are the same. Our data let us check how much of the disagreement is of that kind. Two \emph{different} structured prompts give different outcomes on the same issue 19.5\% of the time. The \emph{same} prompt run twice does so 16.8\% of the time. Run-to-run variability is therefore a substantial source of the disagreement between prompts, and that part cannot be predicted from the issue text. The two rates come from different sets of prompts and we have only two runs per cell, so we cannot say what fraction of the oracle's gain is noise. The decision that carries the gain is the coarse one, structure or no structure, and that needs no learning.
+
+\section{Limitations}
+
+Each cell has one run, and Section~\ref{sec:noise} shows how much one run can move. We test three models with reasoning modes off, on Python repositories, with one agent scaffold. A model that reasons privately before writing may need the note less. We did not measure whether notes actually followed the requested layout, so a null effect of a format could mean that the format does not matter or that the model ignored it. The router was evaluated by replay on recorded runs and never deployed. Most intervals are not corrected for multiplicity.
+
+\section{Conclusion}
+
+Asking a coding agent to cover five topics in each work note made the notes two to four times longer and the runs a third shorter. The saving in turns survived a length-matched control and appeared on two disjoint sets of issues; the saving in tokens was less certain in the control. It held for DeepSeek and GLM and not for Gemma, which instead produced fewer broken replies and solved more issues. Repairs rose by 9.5 points, a number we trust less because single runs are noisy. Beyond naming the topics and giving them headings, the details of the format, including JSON, did not measurably matter, and a learned per-issue router could not improve on a fixed prompt. For practice the advice is short: tell the agent what to write down, and do not spend effort tuning the layout. For research the lesson is about measurement: with one run per issue, rerunning the baseline alone moves accuracy by several points.
+
+\paragraph{Contributions.} Josef Sarfati Korich designed and ran the work-note experiments, instrumented the agent, analyzed trajectories and costs, and trained and evaluated the router. Kanav Arora and Pranav Y Mantri led the other two studies of the team project, which are reported separately. We also trained a second model that predicts success and remaining cost from the first turns of a run. It did not consistently beat simple baselines and is left out of this report. Its code is in the repository.
+
+\paragraph{Code and data.} Everything needed to recompute the numbers and figures is in the \texttt{josef/} folder of \url{https://github.com/PranavMantri/constrangler}. Appendix~\ref{app:repro} lists the commands.
+
+\paragraph{Writing assistance.} We used AI tools to help draft and revise the report, prepare figures and check the \LaTeX{} and numerical summaries.
+
+\begin{thebibliography}{99}\small
+\bibitem{wei2022cot} Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, and Denny Zhou. Chain-of-thought prompting elicits reasoning in large language models. In \emph{Advances in Neural Information Processing Systems}, 2022.
+\bibitem{wang2023plan} Lei Wang, Wanyu Xu, Yihuai Lan, Zhiqiang Hu, Yunshi Lan, Roy Ka-Wei Lee, and Ee-Peng Lim. Plan-and-Solve prompting: Improving zero-shot chain-of-thought reasoning by large language models. In \emph{Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics}, 2023.
+\bibitem{yao2023react} Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. ReAct: Synergizing reasoning and acting in language models. In \emph{International Conference on Learning Representations}, 2023.
+\bibitem{zhou2023ifeval} Jeffrey Zhou, Tianjian Lu, Swaroop Mishra, Siddhartha Brahma, Sujoy Basu, Yi Luan, et al. Instruction-following evaluation for large language models. arXiv:2311.07911, 2023.
+\bibitem{tam2024speak} Zhi Rui Tam, Cheng-Kuang Wu, Yi-Lin Tsai, Chieh-Yen Lin, Hung-yi Lee, and Yun-Nung Chen. Let me speak freely? A study on the impact of format restrictions on performance of large language models. arXiv:2408.02442, 2024.
+\bibitem{jimenez2024swebench} Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, and Karthik Narasimhan. SWE-bench: Can language models resolve real-world GitHub issues? In \emph{International Conference on Learning Representations}, 2024.
+\bibitem{swebenchverified} OpenAI and SWE-bench Team. SWE-bench Verified. \url{https://www.swebench.com/verified.html}, 2024.
+\bibitem{yang2024sweagent} John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, and Ofir Press. SWE-agent: Agent-computer interfaces enable automated software engineering. In \emph{Advances in Neural Information Processing Systems}, 2024.
+\bibitem{miniswe} SWE-agent Team. Mini-SWE-agent. \url{https://mini-swe-agent.com/}, 2025.
+\bibitem{chen2023frugalgpt} Lingjiao Chen, Matei Zaharia, and James Zou. FrugalGPT: How to use large language models while reducing cost and improving performance. arXiv:2305.05176, 2023.
+\bibitem{ong2024routellm} Isaac Ong, Amjad Almahairi, Vincent Wu, Wei-Lin Chiang, Tianhao Wu, Joseph E. Gonzalez, M Waleed Kadous, and Ion Stoica. RouteLLM: Learning to route LLMs with preference data. arXiv:2406.18665, 2024.
+\bibitem{liu2019roberta} Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov. RoBERTa: A robustly optimized BERT pretraining approach. arXiv:1907.11692, 2019.
+\bibitem{hu2022lora} Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen. LoRA: Low-rank adaptation of large language models. In \emph{International Conference on Learning Representations}, 2022.
+\end{thebibliography}
+
+% ===========================================================================
+\clearpage
+\appendix
+\section*{Appendix}
+\addcontentsline{toc}{section}{Appendix}
+\renewcommand{\thesection}{\Alph{section}}
+
+\section{Design matrix}
+\label{app:matrix}
+
+\begin{figure}[H]
+\centering
+\renewcommand{\arraystretch}{1.5}
+\setlength{\tabcolsep}{5pt}
+\arrayrulecolor{white}\setlength{\arrayrulewidth}{3pt}
+\begin{tabular}{@{}l@{\hspace{6pt}}l@{\hspace{14pt}}|c|c|c|c|c|c|c|@{}}
+ & & \rotatebox{50}{Content} & \rotatebox{50}{Headings} & \rotatebox{50}{Order} & \rotatebox{50}{Hierarchy} & \rotatebox{50}{JSON} & \rotatebox{50}{Closure} & \rotatebox{50}{Grouping}\\
+\textbf{D0} & Free notes (baseline) & \off & \off & \off & \off & \off & \off & \off\\\hline
+\textbf{D1} & Headings & \on & \on & \off & \off & \off & \off & \off\\\hline
+\textbf{D2} & Headings + order & \on & \on & \on & \off & \off & \off & \off\\\hline
+\textbf{D3} & Topics only & \on & \off & \off & \off & \off & \off & \off\\\hline
+\textbf{D4} & Nested & \on & \on & \off & \on & \off & \off & \off\\\hline
+\textbf{D5} & JSON & \on & \on & \off & \off & \on & \off & \off\\\hline
+\textbf{D6} & Closed & \on & \on & \off & \off & \off & \on & \off\\\hline
+\textbf{D7} & Merged & \on & \on & \off & \off & \off & \off & \on\\\hline
+\textbf{D8} & Order only & \on & \off & \on & \off & \off & \off & \off\\
+\end{tabular}
+\arrayrulecolor{black}\setlength{\arrayrulewidth}{0.4pt}
+\caption{\textbf{Constraint matrix of the main experiment.} A green cell means the prompt imposes that constraint. D1, D2, D3 and D8 cross headings with order. D4 to D7 each add one constraint to D1. In D5 the ``headings'' are the required JSON keys. The router receives these columns as features, with one difference: the last column is replaced by a graded granularity value (0 for D0, 0.6 for D7, 1 for the others).}
+\label{fig:matrix}
+\end{figure}
+
+\section{Prompts}
+\label{app:prompts}
+
+All system prompts are reproduced verbatim. Every prompt ends with the same three lines describing the command block, shown once for D0 and omitted afterwards. The first user message is ``Fix this issue in the repository:'' followed by the issue text and fixed instructions on how to submit.
+
+\textbf{D0, free notes.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Write a free-form work note explaining the action.
+After the note, give exactly one fenced block:
+```mswea_bash_command
+your shell command
+```
+\end{lstlisting}
+\textbf{D1, headings.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Cover all five topics meaningfully in every work note: evidence, hypothesis, plan, check, and next action. Use these required uppercase headings on their own lines followed by a colon, with nonempty text below each: EVIDENCE, HYPOTHESIS, PLAN, CHECK, NEXT ACTION. Use a flat note without parent groups. Choose the order freely. Additional fields are allowed.
+\end{lstlisting}
+\textbf{D2, headings and order.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Cover all five topics meaningfully in every work note: evidence, hypothesis, plan, check, and next action. Use these required uppercase headings on their own lines followed by a colon, with nonempty text below each: EVIDENCE, HYPOTHESIS, PLAN, CHECK, NEXT ACTION. Use a flat note without parent groups. Present the topics in the listed sequence. Additional fields are allowed.
+\end{lstlisting}
+\textbf{D3, topics only.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Cover all five topics meaningfully in every work note: evidence, hypothesis, plan, check, and next action. Headings are optional. If used, put uppercase headings on their own lines followed by a colon. Use a flat note without parent groups. Choose the order freely. Additional fields are allowed.
+\end{lstlisting}
+\textbf{D4, nested.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Cover all five topics meaningfully in every work note: evidence, hypothesis, plan, check, and next action. Use these required uppercase headings on their own lines followed by a colon, with nonempty text below each: EVIDENCE, HYPOTHESIS, PLAN, CHECK, NEXT ACTION. Nest EVIDENCE and HYPOTHESIS below a DIAGNOSIS parent and PLAN, CHECK and NEXT ACTION below an EXECUTION parent. Write each parent as a line starting with '## '. Choose the order freely. Additional fields are allowed.
+\end{lstlisting}
+\textbf{D5, JSON.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Cover all five topics meaningfully in every work note: evidence, hypothesis, plan, check, and next action. Write the note as a raw flat JSON object with nonempty string values and these required keys: EVIDENCE, HYPOTHESIS, PLAN, CHECK, NEXT ACTION. Choose the order freely. Additional fields are allowed.
+\end{lstlisting}
+\textbf{D6, closed.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Cover all five topics meaningfully in every work note: evidence, hypothesis, plan, check, and next action. Use these required uppercase headings on their own lines followed by a colon, with nonempty text below each: EVIDENCE, HYPOTHESIS, PLAN, CHECK, NEXT ACTION. Use a flat note without parent groups. Choose the order freely. Use only the named fields.
+\end{lstlisting}
+\textbf{D7, merged.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Cover all five topics meaningfully in every work note: evidence, hypothesis, plan, check, and next action. Use these required uppercase headings on their own lines followed by a colon, with nonempty text below each: EVIDENCE AND HYPOTHESIS, PLAN AND NEXT ACTION, CHECK. Use a flat note without parent groups. Choose the order freely. Additional fields are allowed.
+\end{lstlisting}
+\textbf{D8, order only.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Cover all five topics meaningfully in every work note: evidence, hypothesis, plan, check, and next action. Headings are optional. If used, put uppercase headings on their own lines followed by a colon. Use a flat note without parent groups. Present the topics in the listed sequence. Additional fields are allowed.
+\end{lstlisting}
+\textbf{L0, length-matched free notes.}
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Write a free-form work note explaining the action. The note is ordinary text that comes before the command block described below. Nothing about its sections, labels, order, wording, length or layout is required; those choices are left to you. This instruction adds no requirements beyond the specified reply format.
+\end{lstlisting}
+
+\textbf{Discovery experiment.} C0 is identical to D0. C3 asks for the same five topics as D3 in stronger words, and C4 for three topics (state, action, check), both ``in meaningful free-form prose, with no required headings, section boundaries, or order.'' C2 and C1 require the five or three topics as headings in a fixed order with a placeholder line under each. C3 is shown here; all five files are in the repository.
+\begin{lstlisting}
+You repair repository issues using one shell command per reply. Every reply MUST cover ALL the following natural-language topics before the command: EVIDENCE, HYPOTHESIS, PLAN, CHECK, NEXT ACTION. Never omit any topic. Express them in meaningful free-form prose, with no required headings, section boundaries, or order. The shell command is separate and cannot substitute for any topic. Only after covering ALL topics, write the fenced shell command.
+\end{lstlisting}
+
+\section{Data, missing runs and settings}
+\label{app:data}
+
+\begin{table}[H]
+\centering\small
+\caption{\textbf{Runs by experiment.} Each experiment used 50 issues and three models.}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Experiment & Prompts & Planned & Recorded & Known outcome\\
+\midrule
+Discovery (first 50 issues) & 5 & 750 & 750 & 750\\
+Main (50 new issues) & 9 & 1,350 & 1,348 & 1,347\\
+Length control (same 50 as main) & 3 & 450 & 448 & 448\\
+\midrule
+Total (100 distinct issues) & & 2,550 & 2,546 & 2,545\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Four Gemma runs are missing. Three never produced a usable reply after repeated retries (D0 on \texttt{sympy-17318}, the D0 rerun on \texttt{xarray-6744} and \texttt{xarray-7393}) and one timed out in evaluation (D6 on \texttt{sphinx-7590}). One GLM run (D5 on \texttt{sphinx-7985}) has resource measurements and no test verdict, so it enters turn and token averages and is left out of repair rates. Paired contrasts use the issues where both sides exist, which is why some rows of Table~\ref{tab:main} rest on 47 to 49 issues.
+
+All runs used mini-SWE-agent 2.4.6 with temperature 0.6, at most 1,024 output tokens per reply, a 50-turn limit, a 30-minute limit per run, 60 seconds per shell command and at most three format errors. Requested seeds were 4705 (main, discovery) and 4706 (length control). Providers do not guarantee determinism. In the discovery experiment GLM changed provider midway, so its contrasts there use only issue pairs served by the same provider (48 or 49 of 50).
+
+\section{All prompts and models in the main experiment}
+\label{app:arms}
+
+\begin{table}[H]
+\centering\small
+\caption{\textbf{Every cell of the main experiment.} Solved is out of runs with a known outcome. Turns and tokens are means per run.}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l rrr rrr rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{DeepSeek V4.1 Flash} & \multicolumn{3}{c}{GLM-5.2} & \multicolumn{3}{c}{Gemma 4 26B}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Prompt & Solved & Turns & Tokens & Solved & Turns & Tokens & Solved & Turns & Tokens\\
+\midrule
+D0 & 32/50 & 24.3 & 198k & 24/50 & 31.4 & 246k & 9/49 & 13.7 & 106k \\
+\midrule
+D1 & 36/50 & 14.3 & 123k & 32/50 & 18.0 & 158k & 15/50 & 14.6 & 147k \\
+D2 & 34/50 & 12.5 & 90k & 27/50 & 17.1 & 145k & 14/50 & 12.8 & 114k \\
+D3 & 34/50 & 18.4 & 148k & 28/50 & 19.3 & 169k & 14/50 & 15.2 & 163k \\
+D4 & 32/50 & 13.5 & 100k & 29/50 & 13.6 & 102k & 12/50 & 16.6 & 176k \\
+D5 & 31/50 & 14.0 & 116k & 32/49 & 16.0 & 114k & 19/50 & 14.3 & 128k \\
+D6 & 37/50 & 15.4 & 130k & 27/50 & 17.9 & 141k & 19/49 & 13.9 & 121k \\
+D7 & 34/50 & 12.1 & 102k & 31/50 & 17.7 & 163k & 18/50 & 16.6 & 173k \\
+D8 & 31/50 & 19.4 & 151k & 29/50 & 20.8 & 187k & 16/50 & 14.3 & 121k \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{\textbf{Each structured prompt against free notes}, three models pooled, paired by issue, with 95\% intervals.}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Prompt & Turns (\%) & Tokens (\%) & Solved (pts)\\
+\midrule
+D1 & $-33.1$ \ci{-39.9}{-25.7} & $-23.6$ \ci{-41.0}{-3.5} & $+12.2$ \ci{4.1}{19.7}\\
+D2 & $-39.2$ \ci{-45.5}{-32.3} & $-37.0$ \ci{-50.3}{-21.5} & $+6.1$ \ci{-2.0}{15.0}\\
+D3 & $-23.5$ \ci{-32.7}{-13.9} & $-12.4$ \ci{-32.5}{10.0} & $+6.8$ \ci{-1.4}{14.3}\\
+D4 & $-37.8$ \ci{-43.0}{-32.4} & $-32.3$ \ci{-42.9}{-20.0} & $+4.8$ \ci{-3.4}{12.2}\\
+D5 & $-36.4$ \ci{-43.4}{-28.5} & $-35.0$ \ci{-51.5}{-13.7} & $+11.8$ \ci{4.9}{19.4}\\
+D6 & $-31.8$ \ci{-40.1}{-21.5} & $-28.0$ \ci{-45.2}{-4.4} & $+12.5$ \ci{4.9}{20.8}\\
+D7 & $-34.0$ \ci{-41.1}{-26.8} & $-21.4$ \ci{-38.7}{-2.8} & $+11.6$ \ci{3.4}{20.4}\\
+D8 & $-23.5$ \ci{-31.7}{-15.1} & $-18.8$ \ci{-34.3}{-0.5} & $+7.5$ \ci{0.7}{14.3}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{How runs ended.} Share of runs in the main experiment that submitted a patch, hit the 50-turn limit, or stopped on a format error. DeepSeek: free notes 88\% / 10\% / 2\%, structured 94\% / 4\% / 3\%. GLM: free 64\% / 32\% / 4\%, structured 90\% / 8\% / 2\%. Gemma: free 59\% / 2\% / 39\%, structured 69\% / 4\% / 28\%.
+
+\section{Pairwise comparisons among structured prompts}
+\label{app:pairs}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{\textbf{All 28 pairs of structured prompts, per model.} Below the diagonal: change in mean tokens of the row prompt relative to the column prompt (\%). Above the diagonal, in italics: solved by the row prompt minus solved by the column prompt (percentage points). Bold marks a Holm-adjusted $p<0.05$ (Wilcoxon signed-rank test on tokens, exact McNemar test on repairs, 28 pairs per model). One token comparison is bold and no repair comparison is.}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+DeepSeek & D1 & D2 & D3 & D4 & D5 & D6 & D7 & D8 \\
+\midrule
+D1 & \textcolor{gray}{--} & \textit{+4} & \textit{+4} & \textit{+8} & \textit{+10} & \textit{\textminus 2} & \textit{+4} & \textit{+10} \\
+D2 & $-26$ & \textcolor{gray}{--} & \textit{+0} & \textit{+4} & \textit{+6} & \textit{\textminus 6} & \textit{+0} & \textit{+6} \\
+D3 & $+20$ & $+64$ & \textcolor{gray}{--} & \textit{+4} & \textit{+6} & \textit{\textminus 6} & \textit{+0} & \textit{+6} \\
+D4 & $-19$ & $+10$ & $-33$ & \textcolor{gray}{--} & \textit{+2} & \textit{\textminus 10} & \textit{\textminus 4} & \textit{+2} \\
+D5 & $-6$ & $+28$ & $-22$ & $+16$ & \textcolor{gray}{--} & \textit{\textminus 12} & \textit{\textminus 6} & \textit{+0} \\
+D6 & $+6$ & $+44$ & $-12$ & $+31$ & $+12$ & \textcolor{gray}{--} & \textit{+6} & \textit{+12} \\
+D7 & $-17$ & $+13$ & $-31$ & $+2$ & $-12$ & $-22$ & \textcolor{gray}{--} & \textit{+6} \\
+D8 & $+23$ & $+68$ & $+2$ & $+52$ & $+31$ & $+16$ & $+49$ & \textcolor{gray}{--} \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+GLM & D1 & D2 & D3 & D4 & D5 & D6 & D7 & D8 \\
+\midrule
+D1 & \textcolor{gray}{--} & \textit{+10} & \textit{+8} & \textit{+6} & \textit{+0} & \textit{+10} & \textit{+2} & \textit{+6} \\
+D2 & $-8$ & \textcolor{gray}{--} & \textit{\textminus 2} & \textit{\textminus 4} & \textit{\textminus 10} & \textit{+0} & \textit{\textminus 8} & \textit{\textminus 4} \\
+D3 & $+7$ & $+17$ & \textcolor{gray}{--} & \textit{\textminus 2} & \textit{\textminus 8} & \textit{+2} & \textit{\textminus 6} & \textit{\textminus 2} \\
+D4 & $-35$ & $-29$ & $-39$ & \textcolor{gray}{--} & \textit{\textminus 6} & \textit{+4} & \textit{\textminus 4} & \textit{+0} \\
+D5 & $-28$ & $-21$ & $-32$ & $+12$ & \textcolor{gray}{--} & \textit{+10} & \textit{+2} & \textit{+6} \\
+D6 & $-11$ & $-3$ & $-17$ & $+38$ & $+23$ & \textcolor{gray}{--} & \textit{\textminus 8} & \textit{\textminus 4} \\
+D7 & $+3$ & $+12$ & $-4$ & $+59$ & $+42$ & $+16$ & \textcolor{gray}{--} & \textit{+4} \\
+D8 & $+18$ & $+29$ & $+11$ & \boldmath$+83$\unboldmath & $+64$ & $+33$ & $+15$ & \textcolor{gray}{--} \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Gemma & D1 & D2 & D3 & D4 & D5 & D6 & D7 & D8 \\
+\midrule
+D1 & \textcolor{gray}{--} & \textit{+2} & \textit{+2} & \textit{+6} & \textit{\textminus 8} & \textit{\textminus 8} & \textit{\textminus 6} & \textit{\textminus 2} \\
+D2 & $-23$ & \textcolor{gray}{--} & \textit{+0} & \textit{+4} & \textit{\textminus 10} & \textit{\textminus 10} & \textit{\textminus 8} & \textit{\textminus 4} \\
+D3 & $+11$ & $+43$ & \textcolor{gray}{--} & \textit{+4} & \textit{\textminus 10} & \textit{\textminus 10} & \textit{\textminus 8} & \textit{\textminus 4} \\
+D4 & $+20$ & $+55$ & $+8$ & \textcolor{gray}{--} & \textit{\textminus 14} & \textit{\textminus 14} & \textit{\textminus 12} & \textit{\textminus 8} \\
+D5 & $-13$ & $+13$ & $-22$ & $-27$ & \textcolor{gray}{--} & \textit{+0} & \textit{+2} & \textit{+6} \\
+D6 & $-12$ & $+7$ & $-26$ & $-30$ & $-6$ & \textcolor{gray}{--} & \textit{+2} & \textit{+6} \\
+D7 & $+18$ & $+52$ & $+6$ & $-2$ & $+35$ & $+43$ & \textcolor{gray}{--} & \textit{+4} \\
+D8 & $-18$ & $+6$ & $-26$ & $-31$ & $-6$ & $+0$ & $-30$ & \textcolor{gray}{--} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Omnibus tests.} A Friedman test across the eight structured prompts gives, for turns, $p<0.001$ (DeepSeek), $0.018$ (GLM) and $0.020$ (Gemma), and for tokens $p=0.026$, $0.073$ and $0.075$. Cochran's $Q$ for repairs gives $p=0.30$, $0.62$ and $0.22$. The prompts do differ somewhat in how many turns they take, most clearly on DeepSeek, where the two prompts without required headings (D3, D8) are the slowest of the eight. They do not differ detectably in what they solve.
+
+\section{Success within a token budget}
+\label{app:budget}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{josef_work_notes/budget.pdf}
+\caption{\textbf{Structured prompts solve more at every budget above about 20k tokens.} For each budget, the share of all runs that both passed the tests and used at most that many tokens. Runs with unknown outcome are excluded. This is a replay of recorded runs, not a deployed cutoff.}
+\label{fig:budget}
+\end{figure}
+
+\section{Discovery experiment and length control}
+\label{app:v3}
+
+\begin{table}[H]
+\centering\small
+\caption{\textbf{Five topics in free prose against free notes in the two other experiments.} Discovery: C3 vs.\ C0 on the first 50 issues. Length control: rerun of D3 vs.\ the padded free prompt L0 on the main 50 issues, with identical first-call input length. Solved counts are guided / free.}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Experiment & Model & Turns (\%) & Tokens (\%) & Solved\\
+\midrule
+Discovery & DeepSeek & $-48.1$ \ci{-56.7}{-37.5} & $-52.5$ \ci{-67.8}{-32.1} & 35 / 33\\
+ & GLM (48 issues) & $-35.6$ \ci{-45.5}{-24.2} & $-23.8$ \ci{-45.4}{5.6} & 33 / 29\\
+ & Gemma & $-23.0$ \ci{-41.4}{2.1} & $-34.5$ \ci{-64.6}{24.6} & 13 / 14\\
+\midrule
+Length control & DeepSeek & $-16.7$ \ci{-30.9}{2.0} & $-21.6$ \ci{-45.7}{11.1} & 35 / 32\\
+ & GLM & $-42.4$ \ci{-52.1}{-32.1} & $-45.8$ \ci{-61.3}{-29.3} & 28 / 26\\
+ & Gemma & $-13.8$ \ci{-33.6}{14.2} & $+13.6$ \ci{-47.1}{129.7} & 11 / 12\\
+ & All three & $-27.2$ \ci{-35.3}{-18.1} & $-23.2$ \ci{-42.5}{0.7} & 74 / 70\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The discovery experiment also contained a caution that the main experiment confirmed. For Gemma, the two prompts with only three topics raised token use (by 111\% with headings and 64\% without, both with intervals spanning zero), driven by a handful of runs that looped until the turn limit.
+
+\textbf{Run-to-run noise.} The length control reran D0 and D3 on the same issues with another seed. The number of issues whose outcome changed between the two runs, out of issues with both: DeepSeek 7 and 5 of 50; GLM 12 and 12 of 50; Gemma 7 of 47 and 7 of 50. In total 50 of 297 (16.8\%). For comparison, the average disagreement between two different structured prompts in the main experiment, over all 28 pairs, is 16.2\% (DeepSeek), 22.5\% (GLM) and 19.7\% (Gemma), or 19.5\% on average, against 12.0\%, 24.0\% and 14.4\% for reruns of the same prompt.
+
+\section{Router details}
+\label{app:router}
+
+\textbf{Architecture.} Prompt and model features (3 model indicators, 9 prompt indicators, 7 design features and 27 model-by-prompt indicators) pass through a 24-unit layer. Issue features (16 principal components of the RoBERTa embedding, log length of the issue and repository indicators) pass through a 16-unit layer. The two are concatenated and passed through layers of 32 and 16 units (GELU, dropout 0.15) to four outputs. Resource targets are log-transformed and standardized on training data. The optimizer is AdamW with learning rate 0.003, weight decay 0.02 and batch size 128. The number of epochs (15, 40 or 80) is chosen on three inner folds, and predictions average three seeds. The RoBERTa checkpoint is the one shipped with spaCy \texttt{en\_core\_web\_trf} 3.8.0.
+
+\textbf{Prediction quality.} On held-out issues, AUROC for the solved label (the probability that a randomly chosen solved run is ranked above a randomly chosen failed one) was 0.664 for the per-model, per-prompt repair rate from training folds, 0.663 for the network without issue text, 0.610 for logistic regression with issue text and 0.578 for the network with issue text.
+
+\textbf{Other cost weights.} At $\lambda=0$ (repairs only) the router solved 79 and the best fixed prompt per model 80. At $\lambda=5$ they solved 81 and 80, and at $\lambda=10$ they solved 77 and 81. No setting shows a reliable advantage.
+
+\textbf{Adapting the encoder.} We also trained the last transformer block of the encoder end to end (7.1M parameters) and, separately, rank-4 LoRA adapters \cite{hu2022lora} on its linear layers (49k parameters), against a matched frozen baseline that uses the full 768-dimensional vector. At $\lambda=2$ these solved 79 (frozen), 79 (last block) and 76 (LoRA) of 141, with utilities 0.484, 0.481 and 0.458. Adaptation did not help, which is expected with 47 issues.
+
+\textbf{Reruns.} Rerunning the reference training with a newer PyTorch gave identical numbers for every non-neural policy and a slightly different router (80 solved, 124,089 mean tokens, utility 0.494). The conclusion does not change, and it shows that the router's token saving in Table~\ref{tab:router} is within training noise.
+
+\textbf{Fixed prompts in hindsight.} On the same 141 decisions, always using one prompt would have solved 65 (D0), 83 (D1), 74 (D2), 75 (D3), 72 (D4), 82 (D5), 83 (D6), 82 (D7) and 76 (D8).
+
+\section{Reproducing the numbers}
+\label{app:repro}
+
+The \texttt{josef/} folder of the team repository contains the run table (one row per run), the prompts, the worked example, the agent runner and the router. From that folder:
+
+\begin{lstlisting}
+pip install -r requirements.txt
+python analysis/build_runs_table.py   # rebuilds and checks inputs/runs_2546.csv
+python analysis/stats.py              # every number in this report -> outputs/
+python analysis/make_figures.py       # figures and generated tables -> paper/
+python router/train.py --archive inputs/stageA_results_only.tar.gz \
+    --embeddings router/results_adapt/issue_embeddings.npz --out router/results_rerun
+\end{lstlisting}
+
+These steps need no API key and run on a laptop CPU in about two minutes. Collecting new agent runs (\texttt{runner/}) requires model endpoints, Docker and the SWE-bench harness, and costs money.
+
+\end{document}

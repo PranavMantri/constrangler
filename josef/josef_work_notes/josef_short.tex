@@ -1,0 +1,72 @@
+\documentclass[10pt]{article}
+
+% ---------------------------------------------------------------------------
+% Layout. This preamble reproduces the page geometry of the course template
+% (NeurIPS 2019: 5.5in x 9in text block, 10pt Times) so the file compiles on
+% its own. To use the official template instead, replace everything down to
+% "END LAYOUT" with the template's \usepackage line and move the title block
+% into its \projecttitle / \author commands. Nothing below depends on it.
+% ---------------------------------------------------------------------------
+\usepackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in,centering]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt}
+\usepackage[font=small,labelfont=bf,skip=6pt]{caption}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.8em}{}
+\titlespacing*{\section}{0pt}{10pt plus 2pt}{3pt}
+\titlespacing*{\subsection}{0pt}{7pt plus 2pt}{1pt}
+\usepackage{footmisc}
+% END LAYOUT ----------------------------------------------------------------
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,tabularx}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit}
+\usepackage{listings}
+\usepackage{textcomp}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{dsblue}{HTML}{1F6FB4}
+\definecolor{glmorange}{HTML}{B5540F}
+\definecolor{gemgreen}{HTML}{3D8A3D}
+\definecolor{onfill}{HTML}{3DAA66}
+\definecolor{offfill}{HTML}{EDEDED}
+\definecolor{notebg}{HTML}{F6F4EE}
+\newcommand{\on}{\cellcolor{onfill}\textcolor{white}{\checkmark}}
+\newcommand{\off}{\cellcolor{offfill}}
+\newcommand{\ci}[2]{[#1,\,#2]}
+\newcommand{\rawinput}[1]{\csname @@input\endcsname #1 }
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,breakatwhitespace=true,columns=fullflexible,
+  keepspaces=true,upquote=true,frame=single,framesep=3pt,rulecolor=\color{black!25},xleftmargin=4pt,xrightmargin=4pt,
+  aboveskip=4pt,belowskip=6pt,showstringspaces=false}
+
+\begin{document}
+% Wrapper used only to measure the length of section_short.tex.
+% In the team paper: \IfFileExists{josef_work_notes/josef_section.tex}{\input{josef_work_notes/josef_section}}{\input{josef_section}} and map the citation keys to the shared bibliography.
+\IfFileExists{josef_work_notes/josef_section.tex}{\input{josef_work_notes/josef_section}}{\input{josef_section}}
+
+\begin{thebibliography}{99}\small
+\bibitem{wei2022cot} Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed Chi, Quoc Le, and Denny Zhou. Chain-of-thought prompting elicits reasoning in large language models. In \emph{Advances in Neural Information Processing Systems}, 2022.
+\bibitem{wang2023plan} Lei Wang, Wanyu Xu, Yihuai Lan, Zhiqiang Hu, Yunshi Lan, Roy Ka-Wei Lee, and Ee-Peng Lim. Plan-and-Solve prompting: Improving zero-shot chain-of-thought reasoning by large language models. In \emph{Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics}, 2023.
+\bibitem{yao2023react} Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. ReAct: Synergizing reasoning and acting in language models. In \emph{International Conference on Learning Representations}, 2023.
+\bibitem{zhou2023ifeval} Jeffrey Zhou, Tianjian Lu, Swaroop Mishra, Siddhartha Brahma, Sujoy Basu, Yi Luan, et al. Instruction-following evaluation for large language models. arXiv:2311.07911, 2023.
+\bibitem{tam2024speak} Zhi Rui Tam, Cheng-Kuang Wu, Yi-Lin Tsai, Chieh-Yen Lin, Hung-yi Lee, and Yun-Nung Chen. Let me speak freely? A study on the impact of format restrictions on performance of large language models. arXiv:2408.02442, 2024.
+\bibitem{jimenez2024swebench} Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, and Karthik Narasimhan. SWE-bench: Can language models resolve real-world GitHub issues? In \emph{International Conference on Learning Representations}, 2024.
+\bibitem{swebenchverified} OpenAI and SWE-bench Team. SWE-bench Verified. \url{https://www.swebench.com/verified.html}, 2024.
+\bibitem{yang2024sweagent} John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, and Ofir Press. SWE-agent: Agent-computer interfaces enable automated software engineering. In \emph{Advances in Neural Information Processing Systems}, 2024.
+\bibitem{miniswe} SWE-agent Team. Mini-SWE-agent. \url{https://mini-swe-agent.com/}, 2025.
+\bibitem{chen2023frugalgpt} Lingjiao Chen, Matei Zaharia, and James Zou. FrugalGPT: How to use large language models while reducing cost and improving performance. arXiv:2305.05176, 2023.
+\bibitem{ong2024routellm} Isaac Ong, Amjad Almahairi, Vincent Wu, Wei-Lin Chiang, Tianhao Wu, Joseph E. Gonzalez, M Waleed Kadous, and Ion Stoica. RouteLLM: Learning to route LLMs with preference data. arXiv:2406.18665, 2024.
+\bibitem{liu2019roberta} Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov. RoBERTa: A robustly optimized BERT pretraining approach. arXiv:1907.11692, 2019.
+\bibitem{hu2022lora} Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen. LoRA: Low-rank adaptation of large language models. In \emph{International Conference on Learning Representations}, 2022.
+\end{thebibliography}
+\end{document}

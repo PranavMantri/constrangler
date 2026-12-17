@@ -1,0 +1,48 @@
+% Condensed work-note study for the team paper (target: one third of the 8-page limit).
+% Citation keys used: miniswe, jimenez2024swebench, swebenchverified, tam2024speak, liu2019roberta.
+\section{When longer work notes save effort}
+\label{sec:notes}
+
+The studies above restrict what an agent says. Here we ask for \emph{more} text and look at what it costs. Two developers hand the same Django bug to a coding agent. One writes ``fix this issue.'' The other adds: before each command, say what you saw, what you think is wrong, what you plan, how you will check it and what you do next. Should that sentence change how many commands the agent runs?
+
+\textbf{Task and terms.} We use mini-SWE-agent \cite{miniswe} on SWE-bench Verified \cite{jimenez2024swebench,swebenchverified}. The input is a real GitHub issue and its repository. In each \emph{turn} the model writes a \emph{work note} and one shell command and reads the output. The run ends with a patch, at 50 turns, or after three replies without a valid command (a \emph{format error}). The output is the patch. A run is \emph{solved} if the benchmark's hidden tests pass. Efficiency is the number of turns and the total tokens over all calls, with failed runs included. For example, one issue asks that a Django file field stop requiring a new upload when a file is already saved. With no guidance GLM needed 21 turns and 75,343 tokens. Asked to cover five topics, it opened with ``\textsc{evidence:} the issue points to \texttt{widgets.py} around line 454 [...] \textsc{hypothesis:} moving the method to its parent class [...]'' and submitted the same three-line fix after 9 turns and 21,789 tokens.
+
+\textbf{What is compared with what.} For a fixed issue and model we change only the sentences of the system prompt about the note, and compare solved, turns and tokens between two such instructions on the same issues. The baseline, \emph{free notes}, says ``Write a free-form work note explaining the action.'' Every \emph{structured} prompt asks for five topics (evidence, hypothesis, plan, check, next action). Because one structured prompt would bundle several choices, we wrote eight that differ by one sentence each (Table~\ref{tab:noteprompts}). This gives three comparisons: free notes against structured prompts; pairs of structured prompts that differ in one property; and topics only against L0, the free prompt padded with neutral text to the same input length.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{\textbf{Nine note instructions.} The five topics are evidence, hypothesis, plan, check and next action. D1, D2, D3 and D8 cross headings with order. D4 to D7 are D1 with one change.}
+\label{tab:noteprompts}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Code & Name & The prompt asks for\\
+\midrule
+D0 & Free notes & any note that explains the action (baseline)\\
+D1 & Headings & the five topics, each under its own heading, in any order\\
+D2 & Headings + order & the five topics, each under its own heading, in a fixed order\\
+D3 & Topics only & the five topics, with no layout required\\
+D4 & Nested & as D1, with the headings grouped under two parent headings\\
+D5 & JSON & as D1, with the note written as a JSON object\\
+D6 & Closed & as D1, with no sections allowed beyond the five\\
+D7 & Merged & as D1, with the five topics merged into three headings\\
+D8 & Order only & the five topics in a fixed order, headings optional\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Data.} We recorded 2,546 runs on 100 issues with DeepSeek V4.1 Flash, GLM-5.2 and Gemma 4 26B, with reasoning modes off: a discovery experiment (50 issues, five prompts), the main experiment (50 new issues, the nine prompts) and the length control (same 50 issues, new seed). Comparisons are paired by issue. Resources are ratios of means and repairs are differences in points, with 95\% intervals from 10,000 bootstrap resamples of issues.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.74\linewidth]{josef_work_notes/tradeoff.pdf}
+\caption{\textbf{Structure moves DeepSeek and GLM up and to the left; Gemma moves up only.} One point per prompt of Table~\ref{tab:noteprompts} (50 issues per model). Hollow markers are free notes; arrows point to the mean of the eight structured prompts.}
+\label{fig:notetradeoff}
+\end{figure}
+
+\textbf{Any structure saves work.} Pooled over models, the eight structured prompts used 32.5\% fewer turns \ci{-37.6}{-27.0} and 26.0\% fewer tokens \ci{-37.4}{-13.3} than free notes (Figure~\ref{fig:notetradeoff}). Notes got longer, from 25 to 114 words per turn on GLM, yet GLM made its first edit after 3.6 turns instead of 10.5, and runs that hit the turn limit fell from 32\% to 8\%. DeepSeek and GLM each saved about 40\% of their tokens. Gemma saved none (+34.4\%, \ci{-11.0}{118.7}). Against the length-matched prompt the saving in turns held (27.2\%, \ci{-35.3}{-18.1}); the pooled saving in tokens did not clear zero (23.2\%, \ci{-42.5}{0.7}).
+
+\textbf{Accuracy rose, with a caveat.} Structured prompts solved 9.5 points more issues \ci{3.3}{15.9}: 64.0\% to 67.2\% for DeepSeek, 49.0\% to 59.9\% for GLM and 18.8\% to 33.1\% for Gemma. For Gemma, format errors fell from 39\% to 28\% of runs, and among runs that submitted, the share that passed rose from 31\% to 46\%. But the same prompt run twice gave a different outcome on 50 of 297 issue--model pairs (16.8\%), and in the length control the gain was 2.7 points \ci{-5.3}{10.0}. We treat the accuracy gain as suggestive.
+
+\textbf{Which structure matters little.} Topics only already cut turns by 23.5\% \ci{-32.7}{-14.2}. Requiring headings saved a further 16.7\% \ci{-23.1}{-10.1}. For fixed order, JSON, closed fields and merged topics, every pooled interval on turns, tokens and repairs includes zero. In particular JSON notes did not lower repairs ($-0.7$ points, \ci{-7.5}{6.8}), unlike strict formats on final answers \cite{tam2024speak}. No pair of structured prompts differed in repairs for any model (Cochran's $Q$, $p\geq0.22$). With 50 issues we could miss differences of ten points, so this is not a claim of equivalence.
+
+\textbf{A router does not beat a fixed prompt.} For a given issue the prompts often disagree: of 141 model--issue pairs with all nine runs, 74 were solved under some prompts and not others. We trained a \emph{router}, a small multilayer perceptron that takes a frozen RoBERTa embedding \cite{liu2019roberta} of the issue, the model identity and a description of the candidate prompt (six on/off design features and a graded granularity value), predicts the probability of a repair and its cost, and picks the best-scoring of the nine prompts before the run. On held-out issues (five folds, 141 decisions) it solved 79, against 80 for the best fixed prompt per model, 65 for free notes and 108 for an oracle that chooses in hindsight. The utility difference from the fixed prompt was $+0.002$ \ci{-0.036}{0.039}. Its predictions were worse (AUROC 0.58) than per-prompt repair rates that ignore the issue (0.66), consistent with overfitting on 37 or 38 training issues. The oracle likely overstates the headroom: two different structured prompts disagree on an issue 19.5\% of the time, and one prompt run twice 16.8\%. In practice, telling the agent what to write down is worth doing, and tuning the layout is not.
