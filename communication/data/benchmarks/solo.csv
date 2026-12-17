@@ -1,0 +1,447 @@
+study,task,arm,draw,panel,events
+mini,lcb_abc374_g,base,0,paired,S S S 1 ? ? ? ? ? ? ? ? 2 3 4 5 6 S
+mini,lcb_abc374_g,base,1,paired,S S S 1 2 3 ? ? ? 4 5
+mini,lcb_abc374_g,base,2,paired,S S S 1 2 3 4 ? ? 5 S S S
+mini,lcb_abc374_g,base,3,paired,S S S 1 2 3 ? S S S
+mini,lcb_abc374_g,plain,0,paired,S S S 1 2 ? ? ? ?
+mini,lcb_abc374_g,plain,1,paired,S S S 1 2 ? ? ? ?
+mini,lcb_abc374_g,plain,2,paired,S S S 1 ? ?
+mini,lcb_abc374_g,plain,3,paired,S S S ?
+mini,lcb_abc376_g,base,0,paired,S ? ? 1 ? ? ? 2 S ? ? 3 4 5 6 S ? 7 S ?
+mini,lcb_abc376_g,base,1,paired,S 1
+mini,lcb_abc376_g,base,2,paired,S S S
+mini,lcb_abc376_g,base,3,paired,S 1 S
+mini,lcb_abc376_g,plain,0,paired,S S S 1 S
+mini,lcb_abc376_g,plain,1,paired,? ?
+mini,lcb_abc376_g,plain,2,paired,?
+mini,lcb_abc376_g,plain,3,paired,S 1 2
+mini,lcb_abc377_e,base,0,paired,S S S
+mini,lcb_abc377_e,base,1,paired,S S S
+mini,lcb_abc377_e,base,2,paired,S S S 1 2 S S S
+mini,lcb_abc377_e,base,3,paired,S S S
+mini,lcb_abc377_e,plain,0,paired,S S S S S S
+mini,lcb_abc377_e,plain,1,paired,S S S
+mini,lcb_abc377_e,plain,2,paired,S S S S S S
+mini,lcb_abc377_e,plain,3,paired,S S S S S S
+mini,lcb_abc378_d,base,0,paired,S S S
+mini,lcb_abc378_d,base,1,paired,S S S ? 1 2 3 4 S S
+mini,lcb_abc378_d,base,2,paired,S S S 1 2 3 S S S S S S 1
+mini,lcb_abc378_d,plain,0,paired,S S S
+mini,lcb_abc378_d,plain,1,paired,S S S
+mini,lcb_abc378_d,plain,2,paired,S S S
+mini,lcb_abc379_d,base,0,paired,S S ?
+mini,lcb_abc379_d,base,1,paired,S S 1 2 3
+mini,lcb_abc379_d,base,2,paired,S S 1 2
+mini,lcb_abc379_d,plain,0,paired,S S
+mini,lcb_abc379_d,plain,1,paired,S S
+mini,lcb_abc379_d,plain,2,paired,S S
+mini,lcb_abc380_f,base,0,paired,S S S 1 2 3 4 S S S
+mini,lcb_abc380_f,base,1,paired,S S S
+mini,lcb_abc380_f,base,2,paired,S S S ? 1 2 3 4
+mini,lcb_abc380_f,plain,0,paired,S S S
+mini,lcb_abc380_f,plain,1,paired,S S S
+mini,lcb_abc380_f,plain,2,paired,S S S 1 2 3 4 5 S S S
+mini,lcb_abc383_d,base,0,paired,S S 1 S S 1 ? ? ? S S ? ? S S
+mini,lcb_abc383_d,base,1,paired,S S 1 2 3 4 5 S S 1 2 3 4 5 ? ? S S
+mini,lcb_abc383_d,base,2,paired,S S 1 S S 1 ?
+mini,lcb_abc383_d,plain,0,paired,S S S S 1 2 S 2 S S 2 S 3 ? ?
+mini,lcb_abc383_d,plain,1,paired,S S S S ? ? ? ? ?
+mini,lcb_abc383_d,plain,2,paired,S S S S 1 2 ? 1 2 ? 1 2 S
+mini,lcb_abc384_g,plain,0,unpaired,S S S S 1
+mini,lcb_abc384_g,plain,1,unpaired,S S ? S S ? 1
+mini,lcb_abc384_g,plain,2,unpaired,
+mini,lcb_abc385_f,base,0,paired,S S S S S S S S 1 2 3
+mini,lcb_abc385_f,base,1,paired,S S S S 1 2 3 4 5 6 S S S S 1 7 S S S S
+mini,lcb_abc385_f,base,2,paired,S S S S S S S S 1 S S S S
+mini,lcb_abc385_f,base,3,paired,S S S S 1 S 2 3 ?
+mini,lcb_abc385_f,plain,0,paired,S S S S 1
+mini,lcb_abc385_f,plain,1,paired,S S S S 1 2
+mini,lcb_abc385_f,plain,2,paired,S S S S 1
+mini,lcb_abc385_f,plain,3,paired,S S S S 1 2
+mini,lcb_abc386_c,base,0,paired,S ? ?
+mini,lcb_abc386_c,base,1,paired,S S S S S S ?
+mini,lcb_abc386_c,base,2,paired,S S S S S ?
+mini,lcb_abc386_c,plain,0,paired,S S S S S S
+mini,lcb_abc386_c,plain,1,paired,S ?
+mini,lcb_abc386_c,plain,2,paired,S ?
+mini,lcb_abc388_c,base,0,paired,S S S
+mini,lcb_abc388_c,base,1,paired,S S S
+mini,lcb_abc388_c,base,2,paired,S S S
+mini,lcb_abc388_c,plain,0,paired,S S S
+mini,lcb_abc388_c,plain,1,paired,S S S
+mini,lcb_abc388_c,plain,2,paired,S S S ?
+mini,lcb_abc388_f,base,0,paired,S S S 1 2 3 4 S S S
+mini,lcb_abc388_f,base,1,paired,S S S S S S
+mini,lcb_abc388_f,base,2,paired,S S S
+mini,lcb_abc388_f,base,3,paired,S S S ? S S S ? 1 2 3 4 5 6 7 8 ? ? S S S ? ? 9 8 10 S S S ? S S S
+mini,lcb_abc388_f,plain,0,paired,S S S 1 2 3 4 5 6
+mini,lcb_abc388_f,plain,1,paired,S S S S S S 1 2 3 4 5
+mini,lcb_abc388_f,plain,2,paired,S S S 1 2 3 4 5
+mini,lcb_abc388_f,plain,3,paired,S S S ? 1 2 3 4 S S S 5 6 7 8 9 10 11 12 S S S
+mini,lcb_abc389_g,base,0,paired,S S S ? 1
+mini,lcb_abc389_g,base,1,paired,S S S 1 S S S 1 2 3 S S S 1 S S S 1 S S S 1 2 3
+mini,lcb_abc389_g,base,2,paired,S S S 1 S S S 1 2
+mini,lcb_abc389_g,base,3,paired,S S S S S S S S S 1 S S S 2 S S S 1 3
+mini,lcb_abc389_g,plain,0,paired,S S 1 S S 1 S S 1 S ? ? 2
+mini,lcb_abc389_g,plain,1,paired,S S S 1 2 3 S S S 4 2
+mini,lcb_abc389_g,plain,2,paired,S S S S ? ? ? 1 2 3 4 5 ? ? ? ? ? ? ? 6 ? 5 ? 6 6 6 ? S S S 7
+mini,lcb_abc389_g,plain,3,paired,S S S 1 ? S S S 2 ?
+mini,lcb_abc392_g,base,0,paired,S S S ? S S S 1 2 3 S S S ? S S S ? 4 1 5 6 2 3 7 S S S
+mini,lcb_abc392_g,base,1,paired,S S S
+mini,lcb_abc392_g,base,2,paired,S S S S S S 1 2 3 4 S S S
+mini,lcb_abc392_g,plain,0,paired,S S S 1 2 3 4 S S S S S S
+mini,lcb_abc392_g,plain,1,paired,S S S S 1 2
+mini,lcb_abc392_g,plain,2,paired,S S S S S S 1 2 S S S 1 2 S S S 1 2 3 4 5 S S S
+mini,lcb_abc392_g,plain,3,paired,S S S S S S S S S
+mini,lcb_abc395_f,base,0,paired,S S S S
+mini,lcb_abc395_f,base,1,paired,S S S S
+mini,lcb_abc395_f,base,2,paired,S S S S
+mini,lcb_abc395_f,plain,0,paired,S S S S
+mini,lcb_abc395_f,plain,1,paired,S S S S S S S
+mini,lcb_abc395_f,plain,2,paired,S S S S
+mini,lcb_abc396_g,base,0,paired,S S S
+mini,lcb_abc396_g,base,1,paired,S S S
+mini,lcb_abc396_g,base,2,paired,S S S S S S
+mini,lcb_abc396_g,plain,0,paired,S S S S S S
+mini,lcb_abc396_g,plain,1,paired,S S S
+mini,lcb_abc396_g,plain,2,paired,S S S
+mini,lcb_abc397_g,base,0,paired,S S S S S S S S S
+mini,lcb_abc397_g,base,1,paired,S S S S S S
+mini,lcb_abc397_g,base,2,paired,S S S S S S 1 2 1 2 S S S
+mini,lcb_abc397_g,plain,0,paired,S S S S S S
+mini,lcb_abc397_g,plain,1,paired,S S S ? ? 1 ? S
+mini,lcb_abc397_g,plain,2,paired,S ? 1 2 3
+mini,lcb_abc397_g,plain,3,paired,S S S S S S
+mini,lcb_abc398_b,base,0,paired,S S S S
+mini,lcb_abc398_b,base,1,paired,S S S S
+mini,lcb_abc398_b,base,2,paired,S S S S S S S S
+mini,lcb_abc398_b,plain,0,paired,?
+mini,lcb_abc398_b,plain,1,paired,?
+mini,lcb_abc398_b,plain,2,paired,?
+mini,lcb_abc398_c,base,0,paired,S S 1 2 3 4
+mini,lcb_abc398_c,base,1,paired,S S 1 2
+mini,lcb_abc398_c,base,2,paired,S S 1 2 ? ?
+mini,lcb_abc398_c,plain,0,paired,S S 1
+mini,lcb_abc398_c,plain,1,paired,S S
+mini,lcb_abc398_c,plain,2,paired,S S
+mini,lcb_abc399_e,base,0,paired,S S S S
+mini,lcb_abc399_e,base,1,paired,S S S S 1 2 3 4 5 6 7 8 9 S S S S 4 5 1 10 10 10 10 10 10 11 12 1 13 14 15
+mini,lcb_abc399_e,base,2,paired,S S S S 1 2 3 ? 4 1 5
+mini,lcb_abc399_e,plain,0,paired,S S S S
+mini,lcb_abc399_e,plain,1,paired,S S S S ?
+mini,lcb_abc399_e,plain,2,paired,S S S S ?
+mini,lcb_abc399_e,plain,3,paired,? ?
+mini,lcb_abc400_d,base,0,paired,S S S S S S S S S S S S 1 2 3 4 5 S
+mini,lcb_abc400_d,base,1,paired,S S S S ? 1 2 3 4 S S S S ? ?
+mini,lcb_abc400_d,base,2,paired,S S S S S S S S 1 S 2 S S S S
+mini,lcb_abc400_d,plain,0,paired,S S S S S S S S 1 2 3 4
+mini,lcb_abc400_d,plain,1,paired,S S S S S
+mini,lcb_abc400_d,plain,2,paired,? 1 2 3 4 5
+mini,lcb_abc400_d,plain,3,paired,S S S S
+mini,lcb_arc184_d,base,0,paired,S S 1 2 3 S S
+mini,lcb_arc184_d,base,1,paired,S S 1 2 3
+mini,lcb_arc184_d,base,2,paired,S S 1 2 3 S S S S
+mini,lcb_arc184_d,base,3,paired,S S 1
+mini,lcb_arc184_d,plain,0,paired,S S 1 2 3
+mini,lcb_arc184_d,plain,1,paired,S S
+mini,lcb_arc184_d,plain,2,paired,S S 1 2 3
+mini,lcb_arc185_b,base,0,paired,S 1
+mini,lcb_arc185_b,base,1,paired,S 1
+mini,lcb_arc185_b,base,2,paired,S 1
+mini,lcb_arc185_b,base,3,paired,S ? ?
+mini,lcb_arc185_b,plain,0,paired,S S
+mini,lcb_arc185_b,plain,1,paired,S
+mini,lcb_arc185_b,plain,2,paired,S 1 ?
+mini,lcb_arc185_d,base,0,paired,S S 1 2 3 S S 1 2 3 ? ? 4
+mini,lcb_arc185_d,base,1,paired,S S 1 2 3 S S 1 2 3
+mini,lcb_arc185_d,base,2,paired,S S 1 2 3 S S 1 2 3 ?
+mini,lcb_arc185_d,plain,0,paired,S S S S 1 2 ? 1 2 ? 1 2 ? 3
+mini,lcb_arc185_d,plain,1,paired,S S S S 1 2
+mini,lcb_arc185_d,plain,2,paired,S S S S 1 2
+mini,lcb_arc186_a,base,0,paired,S S 1 2 S S
+mini,lcb_arc186_a,base,1,paired,S S 1 2 3
+mini,lcb_arc186_a,base,2,paired,S S S S 1
+mini,lcb_arc186_a,plain,0,paired,S S
+mini,lcb_arc186_a,plain,1,paired,S S 1 ? 2 3 S
+mini,lcb_arc186_a,plain,2,paired,S S S S
+mini,lcb_arc188_b,base,0,paired,S ?
+mini,lcb_arc188_b,base,1,paired,S 1
+mini,lcb_arc188_b,base,2,paired,S
+mini,lcb_arc188_b,plain,0,paired,S
+mini,lcb_arc188_b,plain,1,paired,S
+mini,lcb_arc188_b,plain,2,paired,S
+mini,lcb_arc188_d,base,0,paired,S S 1 2 3 4 5 6 7 8 9 10 11 S S
+mini,lcb_arc188_d,base,1,paired,S S
+mini,lcb_arc188_d,base,2,paired,S S 1 S S 1 S S 2 S S 2 ?
+mini,lcb_arc188_d,plain,0,paired,S S S S 1 2 3 S S
+mini,lcb_arc188_d,plain,1,paired,S S
+mini,lcb_arc188_d,plain,2,paired,S S ? ? ?
+mini,lcb_arc190_d,base,0,paired,S S S S S S S S S
+mini,lcb_arc190_d,base,1,paired,S S S 1 2 3 4 5 S S S ? ? ? 6 7 S S S
+mini,lcb_arc190_d,base,2,paired,S S S S S S
+mini,lcb_arc190_d,plain,0,paired,S S S
+mini,lcb_arc190_d,plain,1,paired,S S S S S S S 1 2 3 4 5 S S S
+mini,lcb_arc190_d,plain,2,paired,S S S S S S
+mini,lcb_arc191_a,base,0,paired,S S S ?
+mini,lcb_arc191_a,base,1,paired,S S S
+mini,lcb_arc191_a,base,2,paired,S S S ?
+mini,lcb_arc191_a,plain,0,paired,S S S ?
+mini,lcb_arc191_a,plain,1,paired,S S S
+mini,lcb_arc191_a,plain,2,paired,S S S 1 2
+mini,lcb_arc192_a,base,0,paired,S S S 1 2
+mini,lcb_arc192_a,base,1,paired,S S S S S S
+mini,lcb_arc192_a,plain,0,paired,? ? ? ? ? S S S 1 2 ?
+mini,lcb_arc192_a,plain,1,paired,S S S ? ? ?
+mini,lcb_arc192_a,plain,2,paired,S S S ?
+mini,lcb_arc192_e,base,0,paired,S S S S S S ? ? 1 ? 2 ? 3 ? S S S
+mini,lcb_arc192_e,base,1,paired,S S S S S S ? 1 2 3 4 1 2 3 5
+mini,lcb_arc192_e,base,2,paired,S S S S S S ? ? ? ?
+mini,lcb_arc192_e,plain,0,paired,S S S S S S ? ? 1
+mini,lcb_arc192_e,plain,1,paired,? ? ? ? ? ?
+mini,lcb_arc192_e,plain,2,paired,S S S S S
+mini,lcb_arc193_a,base,0,paired,S S 1 2 3 4 5 ? 6 7
+mini,lcb_arc193_a,base,1,paired,S S ? 1 2 ? S S S
+mini,lcb_arc193_a,base,2,paired,S S
+mini,lcb_arc193_a,plain,0,paired,S S
+mini,lcb_arc193_a,plain,1,paired,S S ? ? ?
+mini,lcb_arc193_a,plain,2,paired,1 2 S S S S
+mini,lcb_arc193_b,base,0,paired,S S S ?
+mini,lcb_arc193_b,base,1,paired,S S S S ? ?
+mini,lcb_arc193_b,base,2,paired,S S S S 1 2 3 4
+mini,lcb_arc193_b,plain,0,paired,S S S S
+mini,lcb_arc193_b,plain,1,paired,S S 1 2
+mini,lcb_arc193_b,plain,2,paired,S S 1 2 S S
+mini,lcb_arc194_c,base,0,paired,S S S 1 2 3 4 5
+mini,lcb_arc194_c,base,1,paired,S S S S S S ? 1 2 3 4 5
+mini,lcb_arc194_c,base,2,paired,S S S 1 2 3 4 S S S 5 6 S S S S S
+mini,lcb_arc194_c,plain,0,paired,S S S
+mini,lcb_arc194_c,plain,1,paired,S S S S S S S S S 1 2 ? 1 2 3 S
+mini,lcb_arc194_c,plain,2,paired,S S S S S S 1 2 3 1 2 3 4
+mini,lcb_arc194_e,base,0,paired,
+mini,lcb_arc194_e,base,1,paired,S S 1 2 S S
+mini,lcb_arc194_e,base,2,paired,S S 1 2 3 4 5 6 7 8 9
+mini,lcb_arc194_e,plain,0,paired,S S
+mini,lcb_arc194_e,plain,1,paired,S S
+mini,lcb_arc194_e,plain,2,paired,S S
+mini,lcb_arc196_a,base,0,paired,S S S
+mini,lcb_arc196_a,base,1,paired,S S S 1 2 3 ? ?
+mini,lcb_arc196_a,base,2,paired,S S S ? ? 1 2 3
+mini,lcb_arc196_a,plain,0,paired,S S S 1 2 3 4
+mini,lcb_arc196_a,plain,1,paired,S S S
+mini,lcb_arc196_a,plain,2,paired,S S S
+mini,lcb_arc196_b,base,0,paired,S S 1 2 S
+mini,lcb_arc196_b,base,1,paired,S S
+mini,lcb_arc196_b,base,2,paired,S S 1 2 S S S
+mini,lcb_arc196_b,plain,0,paired,S 1 S
+mini,lcb_arc196_b,plain,1,paired,S ? S 1 2
+mini,lcb_arc196_b,plain,2,paired,S
+sql,public_sql_0,base,0,shared,1 2 S 3 4
+sql,public_sql_0,base,1,other,1 S
+sql,public_sql_0,cap10,0,shared,S
+sql,public_sql_0,cap10,1,other,1 S
+sql,public_sql_0,placebo,0,shared,1 2 3 S 4
+sql,public_sql_0,plain,0,shared,1 S
+sql,public_sql_0,plain,1,other,S 1
+sql,public_sql_1,base,0,shared,1 2 3 S
+sql,public_sql_1,base,1,other,? 1 2 3 4 5 6 S
+sql,public_sql_1,cap10,0,shared,? 1 2 S 3
+sql,public_sql_1,cap10,1,other,? 1 2 3 4 S
+sql,public_sql_1,placebo,0,shared,1 2 3 4 5 6 S
+sql,public_sql_1,plain,0,shared,1 2 3 S
+sql,public_sql_1,plain,1,other,? 1 2 3 4 S
+sql,public_sql_11,base,0,shared,1 2 3
+sql,public_sql_11,base,1,other,1 2
+sql,public_sql_11,cap10,0,shared,1 S
+sql,public_sql_11,cap10,1,other,1 2 S
+sql,public_sql_11,placebo,0,shared,1 2
+sql,public_sql_11,plain,0,shared,1 S
+sql,public_sql_11,plain,1,other,1 S
+sql,public_sql_14,base,0,shared,1 2 3 S 4
+sql,public_sql_14,base,1,other,1 ? 2 3 S
+sql,public_sql_14,cap10,0,shared,1 2 3 S
+sql,public_sql_14,cap10,1,other,1 2 3 S
+sql,public_sql_14,placebo,0,shared,1 2 3 4 5 S
+sql,public_sql_14,plain,0,shared,1 2 3 S 4
+sql,public_sql_14,plain,1,other,1 2 3 S
+sql,public_sql_16,base,0,shared,1 2 3 4 5 6
+sql,public_sql_16,base,1,other,1 2 3 4 5 S
+sql,public_sql_16,cap10,0,shared,1 2 S
+sql,public_sql_16,cap10,1,other,1 2 3
+sql,public_sql_16,placebo,0,shared,1 2 3 4 S 5
+sql,public_sql_16,plain,0,shared,1 2 S
+sql,public_sql_16,plain,1,other,1 2 S 3
+sql,public_sql_17,base,0,shared,1 2
+sql,public_sql_17,base,1,other,1 2 S 3
+sql,public_sql_17,cap10,0,shared,1 S 2
+sql,public_sql_17,cap10,1,other,1 2 S 3
+sql,public_sql_17,placebo,0,shared,? 1 2 3 4 5
+sql,public_sql_17,plain,0,shared,1 2 3
+sql,public_sql_17,plain,1,other,1 S 2
+sql,public_sql_18,base,0,shared,1 2 3
+sql,public_sql_18,base,1,other,1 2
+sql,public_sql_18,cap10,0,shared,1
+sql,public_sql_18,cap10,1,other,1 S
+sql,public_sql_18,placebo,0,shared,1 S 2
+sql,public_sql_18,plain,0,shared,1
+sql,public_sql_18,plain,1,other,1 S
+sql,public_sql_20,base,0,shared,1 2 S
+sql,public_sql_20,base,1,other,1 2 S 3
+sql,public_sql_20,cap10,0,shared,1 2 S 3
+sql,public_sql_20,cap10,1,other,1 2 3
+sql,public_sql_20,placebo,0,shared,1 2 S 3
+sql,public_sql_20,plain,0,shared,1 2 3 4 5 S
+sql,public_sql_20,plain,1,other,? 1 2 S
+sql,public_sql_23,base,0,shared,1 2 3
+sql,public_sql_23,base,1,other,1 2 3
+sql,public_sql_23,cap10,0,other,1 2
+sql,public_sql_23,cap10,1,shared,1 2 3 4 5
+sql,public_sql_23,placebo,0,shared,1 2 3 4 5 6
+sql,public_sql_23,plain,0,shared,1 2 3
+sql,public_sql_23,plain,1,other,1 2 3 4 5
+sql,public_sql_25,base,0,shared,1 2 S
+sql,public_sql_25,base,1,other,1 2 3 S
+sql,public_sql_25,cap10,0,shared,1 S
+sql,public_sql_25,cap10,1,other,1 S
+sql,public_sql_25,placebo,0,shared,1 2 3 S
+sql,public_sql_25,plain,0,shared,1 S
+sql,public_sql_25,plain,1,other,1 2 S
+sql,public_sql_26,base,0,shared,1 2 3
+sql,public_sql_26,base,1,other,1 ? S
+sql,public_sql_26,cap10,0,shared,1 2 S
+sql,public_sql_26,cap10,1,other,1 2 ? S
+sql,public_sql_26,placebo,0,shared,1 2 3
+sql,public_sql_26,plain,0,shared,1 2 3
+sql,public_sql_26,plain,1,other,1 S
+sql,public_sql_27,base,0,shared,1 2 ? 3 4 S
+sql,public_sql_27,base,1,other,1 2 3 4 5 ? 6 7
+sql,public_sql_27,cap10,0,shared,1 2 3 4 5
+sql,public_sql_27,cap10,1,other,1 2 3 4
+sql,public_sql_27,placebo,0,shared,1 2 3
+sql,public_sql_27,plain,0,shared,1 S
+sql,public_sql_27,plain,1,other,? 1 2
+sql,public_sql_29,base,0,shared,1 S
+sql,public_sql_29,base,1,other,1 2 S
+sql,public_sql_29,cap10,0,shared,1 S
+sql,public_sql_29,cap10,1,other,S
+sql,public_sql_29,placebo,0,shared,1 2 S 3
+sql,public_sql_29,plain,0,shared,1 S
+sql,public_sql_29,plain,1,other,1 S
+sql,public_sql_31,base,0,shared,1 2 S
+sql,public_sql_31,base,1,other,? 1 2 3 4
+sql,public_sql_31,cap10,0,shared,1 2
+sql,public_sql_31,cap10,1,other,1 2
+sql,public_sql_31,placebo,0,shared,1 2 3 S
+sql,public_sql_31,plain,0,shared,? 1 2 3 4 S
+sql,public_sql_31,plain,1,other,1 2 S 3
+sql,public_sql_33,base,0,shared,? 1 2 3 4 S
+sql,public_sql_33,base,1,other,1 2 3 S 4
+sql,public_sql_33,cap10,0,shared,1 2 3 4
+sql,public_sql_33,cap10,1,other,1 2 S 3
+sql,public_sql_33,placebo,0,shared,1 2 3 4 5 6 S 7
+sql,public_sql_33,plain,0,shared,? 1 2 3 4 S
+sql,public_sql_33,plain,1,other,1 S 2
+sql,public_sql_37,base,0,shared,1 2 S 3
+sql,public_sql_37,base,1,other,? 1 2 S
+sql,public_sql_37,cap10,0,shared,1 2 3 4 5 S
+sql,public_sql_37,cap10,1,other,1 2 3 4 5
+sql,public_sql_37,placebo,0,shared,1 2 3 4
+sql,public_sql_37,plain,0,shared,1 S 2
+sql,public_sql_37,plain,1,other,1 S 2
+sql,public_sql_41,base,0,shared,S
+sql,public_sql_41,base,1,other,S
+sql,public_sql_41,cap10,0,shared,S
+sql,public_sql_41,cap10,1,other,S
+sql,public_sql_41,placebo,0,shared,1 S
+sql,public_sql_41,plain,0,shared,S
+sql,public_sql_41,plain,1,other,S
+sql,public_sql_43,base,0,other,1 S
+sql,public_sql_43,base,1,shared,1 S
+sql,public_sql_43,cap10,0,shared,1
+sql,public_sql_43,cap10,1,other,1 2
+sql,public_sql_43,placebo,0,shared,1 S
+sql,public_sql_43,plain,0,shared,1 S
+sql,public_sql_43,plain,1,other,1 S
+sql,public_sql_44,base,0,other,1 2 3 S 4
+sql,public_sql_44,base,1,shared,1 2 3 S 4
+sql,public_sql_44,cap10,0,shared,1 2 3
+sql,public_sql_44,cap10,1,other,1 2 S 3
+sql,public_sql_44,placebo,0,shared,1 2 3 4 5
+sql,public_sql_44,plain,0,shared,1 2 3
+sql,public_sql_44,plain,1,other,1 2 S 3
+sql,public_sql_45,base,0,shared,1 2 3 S
+sql,public_sql_45,base,1,other,1 2 3 S
+sql,public_sql_45,cap10,0,shared,1 S
+sql,public_sql_45,cap10,1,other,1 2 3 S
+sql,public_sql_45,placebo,0,shared,1 2 3 S
+sql,public_sql_45,plain,0,shared,1 2 S
+sql,public_sql_45,plain,1,other,1 2 S
+sql,public_sql_47,base,0,shared,1 2 S 3
+sql,public_sql_47,base,1,other,S 1
+sql,public_sql_47,cap10,0,shared,1 2 3
+sql,public_sql_47,cap10,1,other,1 2
+sql,public_sql_47,placebo,0,shared,1 2 S
+sql,public_sql_47,plain,0,shared,1
+sql,public_sql_47,plain,1,other,S 1
+sql,public_sql_49,base,0,shared,1 2 3
+sql,public_sql_49,base,1,other,1 2 3 S
+sql,public_sql_49,cap10,0,shared,? 1 S
+sql,public_sql_49,cap10,1,other,1 2 3 4
+sql,public_sql_49,placebo,0,shared,1 2 3 4 S 5
+sql,public_sql_49,plain,0,shared,1 2 3 4
+sql,public_sql_49,plain,1,other,1 2 ? 3 4 S
+sql,public_sql_50,base,0,other,1 S
+sql,public_sql_50,base,1,shared,1 2 S
+sql,public_sql_50,cap10,0,shared,1 S
+sql,public_sql_50,cap10,1,other,1 2 S
+sql,public_sql_50,placebo,0,shared,1 2 S
+sql,public_sql_50,plain,0,shared,1 S
+sql,public_sql_50,plain,1,other,1 2 S
+sql,public_sql_60,base,0,other,1 2 3
+sql,public_sql_60,base,1,shared,1 ? 2 3 4 5 6
+sql,public_sql_60,cap10,0,shared,? 1 2 3 4
+sql,public_sql_60,cap10,1,other,1 2 3 S
+sql,public_sql_60,placebo,0,shared,1 2 3 4 5 6
+sql,public_sql_60,plain,0,other,1 2
+sql,public_sql_60,plain,1,shared,1 2
+sql,public_sql_63,base,0,other,1 2 S 3
+sql,public_sql_63,base,1,shared,1 2 S 3
+sql,public_sql_63,cap10,0,shared,1 2 3 S
+sql,public_sql_63,cap10,1,other,1 S 2
+sql,public_sql_63,placebo,0,shared,1 2 S 3
+sql,public_sql_63,plain,0,other,S 1
+sql,public_sql_63,plain,1,shared,1 2 3
+sql,public_sql_67,base,0,shared,1 2 3 S
+sql,public_sql_67,base,1,other,1 2 3
+sql,public_sql_67,cap10,0,shared,1 2
+sql,public_sql_67,cap10,1,other,1 2
+sql,public_sql_67,placebo,0,shared,1 2 3 4 S
+sql,public_sql_67,plain,0,shared,1 2
+sql,public_sql_67,plain,1,other,1 2 3 4
+sql,public_sql_7,base,0,shared,1
+sql,public_sql_7,base,1,other,1 2 3 4
+sql,public_sql_7,cap10,0,shared,S
+sql,public_sql_7,cap10,1,other,S
+sql,public_sql_7,placebo,0,shared,1 2
+sql,public_sql_7,plain,0,shared,S
+sql,public_sql_7,plain,1,other,S
+sql,public_sql_77,base,0,other,1 S 2
+sql,public_sql_77,base,1,shared,1 2 3 4
+sql,public_sql_77,cap10,0,other,? 1 ? 2 S
+sql,public_sql_77,cap10,1,shared,S ? 1
+sql,public_sql_77,placebo,0,shared,1 S 2
+sql,public_sql_77,plain,0,other,? 1 2 S
+sql,public_sql_77,plain,1,shared,? ? 1 ? 2 3 S 4
+sql,public_sql_9,base,0,shared,1 2 3 4 5 6
+sql,public_sql_9,base,1,other,? 1 2 3 S 4
+sql,public_sql_9,cap10,0,shared,1 2 3 4
+sql,public_sql_9,cap10,1,other,1 S
+sql,public_sql_9,placebo,0,shared,1 2 S 3
+sql,public_sql_9,plain,0,shared,1 2 3
+sql,public_sql_9,plain,1,other,1 2
+sql,public_sql_99,base,0,other,? 1 2
+sql,public_sql_99,base,1,shared,1
+sql,public_sql_99,cap10,0,other,1
+sql,public_sql_99,cap10,1,shared,1 2
+sql,public_sql_99,placebo,0,shared,1 S
+sql,public_sql_99,plain,0,other,S
+sql,public_sql_99,plain,1,shared,1 2

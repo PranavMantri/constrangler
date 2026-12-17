@@ -1,0 +1,11 @@
+study,panel,arm,tasks,trials,alternatives,mean_per_task
+sql,shared,base,30,30,89,2.966666666666667
+sql,shared,cap10,30,30,66,2.2
+sql,shared,placebo,30,30,104,3.466666666666667
+sql,shared,plain,30,30,67,2.2333333333333334
+sql,all,base,30,60,174,2.9
+sql,all,cap10,30,60,132,2.2
+sql,all,placebo,30,30,104,3.466666666666667
+sql,all,plain,30,60,126,2.1
+mini,paired,base,36,115,256,2.1944444444444446
+mini,paired,plain,36,118,142,1.1273148148148149

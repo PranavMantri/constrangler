@@ -1,0 +1,4 @@
+# Optional dependencies for python reproduce.py --all (tested on Python 3.12).
+numpy==2.5.5
+matplotlib==3.11.2
+reportlab==5.1.3

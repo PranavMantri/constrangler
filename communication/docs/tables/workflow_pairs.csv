@@ -1,0 +1,9 @@
+solver,reference,comparison,both,neither,losses,gains,losses_speed_before,losses_speed_after,losses_handoff_after
+haiku,w01,w02,252,6,56,6,50,16,56
+haiku,w02,w03,254,6,4,56,2,1,4
+haiku,w03,w04,287,2,23,8,20,5,22
+haiku,w12,w11,285,6,15,14,11,5,15
+lite,w01,w02,199,54,39,28,23,17,39
+lite,w02,w03,207,44,20,49,11,8,18
+lite,w03,w04,219,36,37,28,22,18,37
+lite,w12,w11,206,45,37,32,22,16,37

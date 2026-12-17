@@ -1,0 +1,30 @@
+[
+  [
+    "# What the user can do on their device\nHere are the actions a user is able to take on their device.\n",
+    "# What the user can do on their device\nHere are the actions a user is able to take on their device.\nThese tools are on the user's phone. You cannot call them yourself. To use one, ask the user to run it.\n"
+  ],
+  [
+    "`check_status_bar()` can be used to check if the user is facing a service issue.",
+    "Ask the user to run `check_status_bar()` to check if they are facing a service issue."
+  ],
+  [
+    "You can check if Airplane Mode is ON by using `check_status_bar()` or `check_network_status()`.",
+    "Ask the user to run `check_status_bar()` or `check_network_status()` to find out whether Airplane Mode is ON."
+  ],
+  [
+    "Use `check_sim_status()` to check the status of the SIM card.",
+    "Ask the user to run `check_sim_status()` to check the status of the SIM card."
+  ],
+  [
+    "`run_speed_test()` can be used to check for potential issues with mobile data.",
+    "Ask the user to run `run_speed_test()` to check for potential issues with mobile data."
+  ],
+  [
+    "`can_send_mms()` tool on the user's phone can be used to check if the user is facing an MMS issue.",
+    "Ask the user to run `can_send_mms()` to check if they are facing an MMS issue."
+  ],
+  [
+    "- If the user accepts the payment request, use the make_payment tool to make the payment.",
+    "- If the user accepts the payment request, ask them to use the make_payment tool to pay it."
+  ]
+]

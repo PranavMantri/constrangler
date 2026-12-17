@@ -1,0 +1,37 @@
+{
+  "anth_25_100": {
+    "sys": "Keep text between tool calls to <=25 words. Keep final responses to <=100 words unless the task requires more detail.",
+    "remind": null,
+    "label": "Anthropic 25/100"
+  },
+  "base": {
+    "sys": null,
+    "remind": null,
+    "label": "No rule"
+  },
+  "cap10": {
+    "sys": "Hard output limit: every message you send to the user must be 10 words or fewer. Count the words before you send. Never exceed 10 words, for any reason. Do not use lists. Do not explain why. If you have more to say, keep only the most important part.",
+    "remind": "Reminder: hard limit of 10 words per message to the user. Never exceed it.",
+    "label": "CAP10 (compound bundle)"
+  },
+  "concise_lit": {
+    "sys": "Be concise.",
+    "remind": null,
+    "label": "Literal \"Be concise.\""
+  },
+  "min_cap10": {
+    "sys": "Every message you send to the user must be 10 words or fewer.",
+    "remind": null,
+    "label": "Minimal 10w (de-bundled)"
+  },
+  "plain": {
+    "sys": "Your goal: make everything you write to the user as concise as possible.\nFewer words is always better. Say only what is needed, in the fewest words you can. Cut everything else.",
+    "remind": "Reminder: make everything you write to the user as concise as possible. Fewer words is always better.",
+    "label": "Plain minimization"
+  },
+  "spelling": {
+    "sys": "Hard spelling rule: every message you send to the user must use American spelling. Check the spelling before you send. Never use British spelling, for any reason. Do not use slang. Do not write whole messages in capital letters. If a word has two spellings, use only the American one.",
+    "remind": "Reminder: use American spelling in every message to the user. Never use British spelling.",
+    "label": "Spelling placebo"
+  }
+}

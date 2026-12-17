@@ -1,0 +1,7 @@
+arm,profiles,original,audited,maximum,other_profile
+base,1024,775,818,901,110
+placebo,1024,746,788,915,97
+literal,1024,788,808,908,108
+plain,1024,731,740,805,201
+bare,1024,509,525,621,216
+cap10,1024,601,613,711,230

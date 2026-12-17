@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or the released measurements, please cite this project and the relevant upstream benchmarks."
+type: software
+title: "The Communication Tax: How Brevity Instructions Change Agent Behavior"
+authors:
+  - family-names: Arora
+    given-names: Kanav
+repository-code: "https://github.com/kanav9063/communication-tax"
+version: "1.0.0"
+date-released: 2026-12-17
+keywords:
+  - language models
+  - dialogue
+  - tool use
+  - instruction following
+  - evaluation

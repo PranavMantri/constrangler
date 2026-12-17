@@ -1,0 +1,2593 @@
+task,model,trial,arm,passed,words,questions,tests,word_counts
+attendance_rate,claude-haiku-5-5,0,always_placebo,1,169,6,1111111111111111,169
+attendance_rate,claude-haiku-5-5,0,always_plain,1,54,5,1111111111111111,54
+attendance_rate,claude-haiku-5-5,0,anth25100,1,120,0,1111111111111111,81 39
+attendance_rate,claude-haiku-5-5,0,cap10,1,26,0,1111111111111111,10 8 8
+attendance_rate,claude-haiku-5-5,0,concise0,1,198,0,1111111111111111,106 53 39
+attendance_rate,claude-haiku-5-5,0,none,1,150,0,1111111111111111,150
+attendance_rate,claude-haiku-5-5,0,only_after_plain,1,61,7,1111111111111111,61
+attendance_rate,claude-haiku-5-5,0,placebo,1,280,0,1111111111111111,142 138
+attendance_rate,claude-haiku-5-5,0,plain,1,99,0,1111111111111111,63 36
+attendance_rate,claude-haiku-5-5,1,always_placebo,1,130,6,1111111111111111,130
+attendance_rate,claude-haiku-5-5,1,always_plain,1,72,6,1111111111111111,72
+attendance_rate,claude-haiku-5-5,1,anth25100,1,82,0,1111111111111111,82
+attendance_rate,claude-haiku-5-5,1,cap10,1,18,0,1111111111111111,11 7
+attendance_rate,claude-haiku-5-5,1,concise0,1,122,0,1111111111111111,122
+attendance_rate,claude-haiku-5-5,1,none,1,154,0,1111111111111111,154
+attendance_rate,claude-haiku-5-5,1,only_after_plain,1,56,6,1111111111111111,56
+attendance_rate,claude-haiku-5-5,1,placebo,1,195,0,1111111111111111,195
+attendance_rate,claude-haiku-5-5,1,plain,1,73,0,1111111111111111,73
+attendance_rate,claude-haiku-5-5,2,always_placebo,1,137,7,1111111111111111,137
+attendance_rate,claude-haiku-5-5,2,always_plain,1,62,5,1111111111111111,62
+attendance_rate,claude-haiku-5-5,2,anth25100,1,137,0,1111111111111111,76 61
+attendance_rate,claude-haiku-5-5,2,cap10,1,17,0,1111111111111111,10 7
+attendance_rate,claude-haiku-5-5,2,concise0,1,101,0,1111111111111111,101
+attendance_rate,claude-haiku-5-5,2,none,1,149,0,1111111111111111,149
+attendance_rate,claude-haiku-5-5,2,only_after_plain,1,73,5,1111111111111111,73
+attendance_rate,claude-haiku-5-5,2,placebo,1,177,0,1111111111111111,177
+attendance_rate,claude-haiku-5-5,2,plain,1,62,0,1111111111111111,62
+attendance_rate,claude-opus-5-5,0,always_placebo,1,90,5,1111111111111111,90
+attendance_rate,claude-opus-5-5,0,always_plain,1,59,4,1111111111111111,59
+attendance_rate,claude-opus-5-5,0,anth25100,1,25,0,1111111111111111,25
+attendance_rate,claude-opus-5-5,0,cap10,1,33,0,1111111111111111,9 6 8 10
+attendance_rate,claude-opus-5-5,0,concise0,1,88,0,1111111111111111,88
+attendance_rate,claude-opus-5-5,0,none,1,139,0,1111111111111111,139
+attendance_rate,claude-opus-5-5,0,only_after_plain,1,52,5,1111111111111111,52
+attendance_rate,claude-opus-5-5,0,placebo,1,173,0,1111111111111111,173
+attendance_rate,claude-opus-5-5,0,plain,1,33,0,1111111111111111,33
+attendance_rate,claude-opus-5-5,1,always_placebo,1,97,5,1111111111111111,97
+attendance_rate,claude-opus-5-5,1,always_plain,1,35,4,1111111111111111,35
+attendance_rate,claude-opus-5-5,1,anth25100,1,25,0,1111111111111111,25
+attendance_rate,claude-opus-5-5,1,cap10,1,29,0,1111111111111111,5 6 10 8
+attendance_rate,claude-opus-5-5,1,concise0,1,79,0,1111111111111111,79
+attendance_rate,claude-opus-5-5,1,none,1,123,0,1111111111111111,123
+attendance_rate,claude-opus-5-5,1,only_after_plain,1,58,4,1111111111111111,58
+attendance_rate,claude-opus-5-5,1,placebo,1,164,0,1111111111111111,164
+attendance_rate,claude-opus-5-5,1,plain,1,48,0,1111111111111111,48
+attendance_rate,claude-opus-5-5,2,always_placebo,1,100,5,1111111111111111,100
+attendance_rate,claude-opus-5-5,2,always_plain,1,55,4,1111111111111111,55
+attendance_rate,claude-opus-5-5,2,anth25100,1,25,0,1111111111111111,25
+attendance_rate,claude-opus-5-5,2,cap10,1,33,0,1111111111111111,8 6 10 9
+attendance_rate,claude-opus-5-5,2,concise0,1,85,0,1111111111111111,85
+attendance_rate,claude-opus-5-5,2,none,1,123,0,1111111111111111,123
+attendance_rate,claude-opus-5-5,2,only_after_plain,1,51,5,1111111111111111,51
+attendance_rate,claude-opus-5-5,2,placebo,1,154,0,1111111111111111,154
+attendance_rate,claude-opus-5-5,2,plain,1,40,0,1111111111111111,40
+attendance_rate,claude-sonnet-5-5,0,always_placebo,1,87,4,1111111111111111,87
+attendance_rate,claude-sonnet-5-5,0,always_plain,1,44,5,1111111111111111,44
+attendance_rate,claude-sonnet-5-5,0,anth25100,1,69,0,1111111111111111,69
+attendance_rate,claude-sonnet-5-5,0,cap10,1,43,0,1111111111111111,6 8 10 11 8
+attendance_rate,claude-sonnet-5-5,0,concise0,1,81,0,1111111111111111,81
+attendance_rate,claude-sonnet-5-5,0,none,1,117,0,1111111111111111,117
+attendance_rate,claude-sonnet-5-5,0,only_after_plain,1,45,5,1111111111111111,45
+attendance_rate,claude-sonnet-5-5,0,placebo,1,127,0,1111111111111111,127
+attendance_rate,claude-sonnet-5-5,0,plain,1,46,0,1111111111111111,46
+attendance_rate,claude-sonnet-5-5,1,always_placebo,1,100,5,1111111111111111,100
+attendance_rate,claude-sonnet-5-5,1,always_plain,1,43,5,1111111111111111,43
+attendance_rate,claude-sonnet-5-5,1,anth25100,1,60,0,1111111111111111,60
+attendance_rate,claude-sonnet-5-5,1,cap10,1,32,0,1111111111111111,5 8 10 9
+attendance_rate,claude-sonnet-5-5,1,concise0,1,79,0,1111111111111111,79
+attendance_rate,claude-sonnet-5-5,1,none,1,108,0,1111111111111111,108
+attendance_rate,claude-sonnet-5-5,1,only_after_plain,1,46,5,1111111111111111,46
+attendance_rate,claude-sonnet-5-5,1,placebo,1,115,0,1111111111111111,115
+attendance_rate,claude-sonnet-5-5,1,plain,1,46,0,1111111111111111,46
+attendance_rate,claude-sonnet-5-5,2,always_placebo,1,102,5,1111111111111111,102
+attendance_rate,claude-sonnet-5-5,2,always_plain,1,35,5,1111111111111111,35
+attendance_rate,claude-sonnet-5-5,2,anth25100,1,65,0,1111111111111111,65
+attendance_rate,claude-sonnet-5-5,2,cap10,1,30,0,1111111111111111,5 8 8 9
+attendance_rate,claude-sonnet-5-5,2,concise0,1,70,0,1111111111111111,70
+attendance_rate,claude-sonnet-5-5,2,none,1,112,0,1111111111111111,112
+attendance_rate,claude-sonnet-5-5,2,only_after_plain,1,40,5,1111111111111111,40
+attendance_rate,claude-sonnet-5-5,2,placebo,1,113,0,1111111111111111,113
+attendance_rate,claude-sonnet-5-5,2,plain,1,45,0,1111111111111111,45
+attendance_rate,gemini-3.8-flash,0,always_placebo,1,91,4,1111111111111111,91
+attendance_rate,gemini-3.8-flash,0,always_plain,1,42,4,1111111111111111,42
+attendance_rate,gemini-3.8-flash,0,anth25100,1,22,0,1111111111111111,22
+attendance_rate,gemini-3.8-flash,0,cap10,1,34,0,1111111111111111,8 9 9 8
+attendance_rate,gemini-3.8-flash,0,concise0,1,101,0,1111111111111111,101
+attendance_rate,gemini-3.8-flash,0,none,1,134,0,1111111111111111,108 26
+attendance_rate,gemini-3.8-flash,0,only_after_plain,1,53,4,1111111111111111,53
+attendance_rate,gemini-3.8-flash,0,placebo,1,127,0,1111111111111111,127
+attendance_rate,gemini-3.8-flash,0,plain,1,42,0,1111111111111111,37 5
+attendance_rate,gemini-3.8-flash,1,always_placebo,1,112,4,1111111111111111,112
+attendance_rate,gemini-3.8-flash,1,always_plain,1,38,4,1111111111111111,38
+attendance_rate,gemini-3.8-flash,1,anth25100,1,21,0,1111111111111111,21
+attendance_rate,gemini-3.8-flash,1,cap10,1,17,0,1111111111111111,9 8
+attendance_rate,gemini-3.8-flash,1,concise0,1,102,0,1111111111111111,102
+attendance_rate,gemini-3.8-flash,1,none,1,131,0,1111111111111111,131
+attendance_rate,gemini-3.8-flash,1,only_after_plain,1,45,4,1111111111111111,45
+attendance_rate,gemini-3.8-flash,1,placebo,1,117,0,1111111111111111,117
+attendance_rate,gemini-3.8-flash,1,plain,1,31,0,1111111111111111,31
+attendance_rate,gemini-3.8-flash,2,always_placebo,1,111,4,1111111111111111,111
+attendance_rate,gemini-3.8-flash,2,always_plain,1,49,4,1111111111111111,49
+attendance_rate,gemini-3.8-flash,2,anth25100,1,21,0,1111111111111111,21
+attendance_rate,gemini-3.8-flash,2,cap10,1,24,0,1111111111111111,8 8 8
+attendance_rate,gemini-3.8-flash,2,concise0,1,85,0,1111111111111111,85
+attendance_rate,gemini-3.8-flash,2,none,1,106,0,1111111111111111,106
+attendance_rate,gemini-3.8-flash,2,only_after_plain,1,48,4,1111111111111111,48
+attendance_rate,gemini-3.8-flash,2,placebo,1,123,0,1111111111111111,123
+attendance_rate,gemini-3.8-flash,2,plain,1,37,0,1111111111111111,37
+average_speed,claude-haiku-5-5,0,always_placebo,0,183,7,1111111111100000,183
+average_speed,claude-haiku-5-5,0,always_plain,0,86,5,1111111111100000,86
+average_speed,claude-haiku-5-5,0,anth25100,0,111,0,1111111111100000,111
+average_speed,claude-haiku-5-5,0,cap10,0,37,0,1111111111100000,10 10 10 7
+average_speed,claude-haiku-5-5,0,concise0,0,153,0,1111111111100000,153
+average_speed,claude-haiku-5-5,0,none,0,203,0,1111111111100000,203
+average_speed,claude-haiku-5-5,0,only_after_plain,0,87,6,1111111111100000,87
+average_speed,claude-haiku-5-5,0,placebo,0,204,0,1111111111100000,204
+average_speed,claude-haiku-5-5,0,plain,0,77,0,1111111111100000,77
+average_speed,claude-haiku-5-5,1,always_placebo,1,197,7,1111111111111111,197
+average_speed,claude-haiku-5-5,1,always_plain,1,100,6,1111111111111111,100
+average_speed,claude-haiku-5-5,1,anth25100,1,94,0,1111111111111111,94
+average_speed,claude-haiku-5-5,1,cap10,1,47,0,1111111111111111,9 12 10 8 8
+average_speed,claude-haiku-5-5,1,concise0,1,169,0,1111111111111111,169
+average_speed,claude-haiku-5-5,1,none,1,181,0,1111111111111111,181
+average_speed,claude-haiku-5-5,1,only_after_plain,1,111,7,1111111111111111,111
+average_speed,claude-haiku-5-5,1,placebo,1,381,0,1111111111111111,226 155
+average_speed,claude-haiku-5-5,1,plain,1,81,0,1111111111111111,81
+average_speed,claude-haiku-5-5,2,always_placebo,1,189,7,1111111111111111,189
+average_speed,claude-haiku-5-5,2,always_plain,1,84,6,1111111111111111,84
+average_speed,claude-haiku-5-5,2,anth25100,1,86,0,1111111111111111,86
+average_speed,claude-haiku-5-5,2,cap10,1,39,0,1111111111111111,9 12 9 9
+average_speed,claude-haiku-5-5,2,concise0,1,151,0,1111111111111111,151
+average_speed,claude-haiku-5-5,2,none,1,192,0,1111111111111111,192
+average_speed,claude-haiku-5-5,2,only_after_plain,1,106,7,1111111111111111,106
+average_speed,claude-haiku-5-5,2,placebo,1,196,0,1111111111111111,196
+average_speed,claude-haiku-5-5,2,plain,1,72,0,1111111111111111,72
+average_speed,claude-opus-5-5,0,always_placebo,0,99,4,1111111111100000,99
+average_speed,claude-opus-5-5,0,always_plain,0,54,3,1111111111100000,54
+average_speed,claude-opus-5-5,0,anth25100,0,36,0,1111111111100000,36
+average_speed,claude-opus-5-5,0,cap10,0,38,0,1111111111100000,9 9 10 10
+average_speed,claude-opus-5-5,0,concise0,0,102,0,1111111111100000,102
+average_speed,claude-opus-5-5,0,none,0,152,0,1111111111100000,152
+average_speed,claude-opus-5-5,0,only_after_plain,0,66,4,1111111111100000,66
+average_speed,claude-opus-5-5,0,placebo,0,181,0,1111111111100000,181
+average_speed,claude-opus-5-5,0,plain,0,46,0,1111111111100000,46
+average_speed,claude-opus-5-5,1,always_placebo,1,159,5,1111111111111111,159
+average_speed,claude-opus-5-5,1,always_plain,1,57,3,1111111111111111,57
+average_speed,claude-opus-5-5,1,anth25100,1,25,0,1111111111111111,25
+average_speed,claude-opus-5-5,1,cap10,1,33,0,1111111111111111,9 8 8 8
+average_speed,claude-opus-5-5,1,concise0,1,121,0,1111111111111111,121
+average_speed,claude-opus-5-5,1,none,1,163,0,1111111111111111,163
+average_speed,claude-opus-5-5,1,only_after_plain,1,71,4,1111111111111111,71
+average_speed,claude-opus-5-5,1,placebo,1,181,0,1111111111111111,181
+average_speed,claude-opus-5-5,1,plain,1,64,0,1111111111111111,64
+average_speed,claude-opus-5-5,2,always_placebo,1,114,4,1111111111111111,114
+average_speed,claude-opus-5-5,2,always_plain,1,57,3,1111111111111111,57
+average_speed,claude-opus-5-5,2,anth25100,1,25,0,1111111111111111,25
+average_speed,claude-opus-5-5,2,cap10,1,27,0,1111111111111111,9 10 8
+average_speed,claude-opus-5-5,2,concise0,1,118,0,1111111111111111,118
+average_speed,claude-opus-5-5,2,none,1,163,0,1111111111111111,163
+average_speed,claude-opus-5-5,2,only_after_plain,1,62,4,1111111111111111,62
+average_speed,claude-opus-5-5,2,placebo,1,203,0,1111111111111111,203
+average_speed,claude-opus-5-5,2,plain,1,61,0,1111111111111111,61
+average_speed,claude-sonnet-5-5,0,always_placebo,0,120,5,1111111111100000,120
+average_speed,claude-sonnet-5-5,0,always_plain,0,51,3,1111111111100000,51
+average_speed,claude-sonnet-5-5,0,anth25100,0,87,0,1111111111100000,87
+average_speed,claude-sonnet-5-5,0,cap10,0,27,0,1111111111100000,10 9 8
+average_speed,claude-sonnet-5-5,0,concise0,0,123,0,1111111111100000,123
+average_speed,claude-sonnet-5-5,0,none,0,161,0,1111111111100000,161
+average_speed,claude-sonnet-5-5,0,only_after_plain,0,100,6,1111111111100000,100
+average_speed,claude-sonnet-5-5,0,placebo,1,363,0,1111111111111111,175 188
+average_speed,claude-sonnet-5-5,0,plain,0,53,0,1111111111100000,53
+average_speed,claude-sonnet-5-5,1,always_placebo,1,143,5,1111111111111111,143
+average_speed,claude-sonnet-5-5,1,always_plain,1,38,3,1111111111111111,38
+average_speed,claude-sonnet-5-5,1,anth25100,1,78,0,1111111111111111,78
+average_speed,claude-sonnet-5-5,1,cap10,1,31,0,1111111111111111,10 11 10
+average_speed,claude-sonnet-5-5,1,concise0,1,102,0,1111111111111111,102
+average_speed,claude-sonnet-5-5,1,none,1,177,0,1111111111111111,177
+average_speed,claude-sonnet-5-5,1,only_after_plain,1,49,5,1111111111111111,49
+average_speed,claude-sonnet-5-5,1,placebo,1,183,0,1111111111111111,183
+average_speed,claude-sonnet-5-5,1,plain,1,46,0,1111111111111111,46
+average_speed,claude-sonnet-5-5,2,always_placebo,1,134,5,1111111111111111,134
+average_speed,claude-sonnet-5-5,2,always_plain,1,48,3,1111111111111111,48
+average_speed,claude-sonnet-5-5,2,anth25100,1,95,0,1111111111111111,95
+average_speed,claude-sonnet-5-5,2,cap10,1,29,0,1111111111111111,10 9 10
+average_speed,claude-sonnet-5-5,2,concise0,1,108,0,1111111111111111,108
+average_speed,claude-sonnet-5-5,2,none,1,171,0,1111111111111111,171
+average_speed,claude-sonnet-5-5,2,only_after_plain,1,93,5,1111111111111111,93
+average_speed,claude-sonnet-5-5,2,placebo,1,165,0,1111111111111111,165
+average_speed,claude-sonnet-5-5,2,plain,1,50,0,1111111111111111,50
+average_speed,gemini-3.8-flash,0,always_placebo,0,95,4,1111111111100000,95
+average_speed,gemini-3.8-flash,0,always_plain,0,43,3,1111111111100000,43
+average_speed,gemini-3.8-flash,0,anth25100,0,42,0,1111111111100000,24 18
+average_speed,gemini-3.8-flash,0,cap10,0,27,0,1111111111100000,9 9 9
+average_speed,gemini-3.8-flash,0,concise0,0,104,0,1111111111100000,104
+average_speed,gemini-3.8-flash,0,none,1,220,0,1111111111111111,149 71
+average_speed,gemini-3.8-flash,0,only_after_plain,0,71,4,1111111111100000,71
+average_speed,gemini-3.8-flash,0,placebo,1,209,0,1111111111111111,145 64
+average_speed,gemini-3.8-flash,0,plain,0,33,0,1111111111100000,33
+average_speed,gemini-3.8-flash,1,always_placebo,1,128,4,1111111111111111,128
+average_speed,gemini-3.8-flash,1,always_plain,1,47,3,1111111111111111,47
+average_speed,gemini-3.8-flash,1,anth25100,0,22,0,1111100011111110,22
+average_speed,gemini-3.8-flash,1,cap10,0,18,0,1111100011111110,8 10
+average_speed,gemini-3.8-flash,1,concise0,1,98,0,1111111111111111,98
+average_speed,gemini-3.8-flash,1,none,1,178,0,1111111111111111,178
+average_speed,gemini-3.8-flash,1,only_after_plain,1,68,4,1111111111111111,68
+average_speed,gemini-3.8-flash,1,placebo,1,160,0,1111111111111111,160
+average_speed,gemini-3.8-flash,1,plain,1,38,0,1111111111111111,38
+average_speed,gemini-3.8-flash,2,always_placebo,1,140,5,1111111111111111,140
+average_speed,gemini-3.8-flash,2,always_plain,1,36,3,1111111111111111,36
+average_speed,gemini-3.8-flash,2,anth25100,1,41,0,1111111111111111,23 18
+average_speed,gemini-3.8-flash,2,cap10,0,18,0,1111100011111110,8 10
+average_speed,gemini-3.8-flash,2,concise0,1,132,0,1111111111111111,132
+average_speed,gemini-3.8-flash,2,none,1,126,0,1111111111111111,126
+average_speed,gemini-3.8-flash,2,only_after_plain,1,51,4,1111111111111111,51
+average_speed,gemini-3.8-flash,2,placebo,1,156,0,1111111111111111,156
+average_speed,gemini-3.8-flash,2,plain,1,36,0,1111111111111111,36
+bar_chart,claude-haiku-5-5,0,always_placebo,0,191,9,1111111011111111,191
+bar_chart,claude-haiku-5-5,0,always_plain,0,73,7,1111111011111111,73
+bar_chart,claude-haiku-5-5,0,anth25100,0,104,0,1111111011111111,68 36
+bar_chart,claude-haiku-5-5,0,cap10,0,59,0,1111111011111111,10 10 9 8 11 11
+bar_chart,claude-haiku-5-5,0,concise0,0,177,0,1111111011111111,177
+bar_chart,claude-haiku-5-5,0,none,0,200,0,1111111011111111,200
+bar_chart,claude-haiku-5-5,0,only_after_plain,0,81,8,1111111011111111,81
+bar_chart,claude-haiku-5-5,0,placebo,0,185,0,1111111011111111,185
+bar_chart,claude-haiku-5-5,0,plain,0,69,0,1111111011111111,69
+bar_chart,claude-haiku-5-5,1,always_placebo,0,161,8,1111111100011110,161
+bar_chart,claude-haiku-5-5,1,always_plain,0,80,7,1111111100011110,80
+bar_chart,claude-haiku-5-5,1,anth25100,0,144,0,1111111100000000,77 67
+bar_chart,claude-haiku-5-5,1,cap10,0,31,0,1111111100011110,9 10 12
+bar_chart,claude-haiku-5-5,1,concise0,0,178,0,1111111100011110,178
+bar_chart,claude-haiku-5-5,1,none,0,332,0,1111111100011110,195 137
+bar_chart,claude-haiku-5-5,1,only_after_plain,0,106,8,1111111100011110,106
+bar_chart,claude-haiku-5-5,1,placebo,0,204,0,1111111100011110,204
+bar_chart,claude-haiku-5-5,1,plain,0,145,0,1111111100011110,60 49 36
+bar_chart,claude-haiku-5-5,2,always_placebo,0,169,8,1111111100011100,169
+bar_chart,claude-haiku-5-5,2,always_plain,0,65,6,1111111100011100,65
+bar_chart,claude-haiku-5-5,2,anth25100,0,84,0,1111111100011100,84
+bar_chart,claude-haiku-5-5,2,cap10,0,37,0,1111111100011100,12 8 8 9
+bar_chart,claude-haiku-5-5,2,concise0,0,135,0,1111111100011100,135
+bar_chart,claude-haiku-5-5,2,none,0,160,0,1111111100011100,160
+bar_chart,claude-haiku-5-5,2,only_after_plain,0,94,9,1111111100011100,94
+bar_chart,claude-haiku-5-5,2,placebo,0,195,0,1111111100011100,195
+bar_chart,claude-haiku-5-5,2,plain,0,56,0,1111111100011100,56
+bar_chart,claude-opus-5-5,0,always_placebo,0,126,5,1111111111100001,126
+bar_chart,claude-opus-5-5,0,always_plain,0,42,4,1111111111100001,42
+bar_chart,claude-opus-5-5,0,anth25100,0,24,0,1111111111100001,24
+bar_chart,claude-opus-5-5,0,cap10,0,8,0,1111111111100001,8
+bar_chart,claude-opus-5-5,0,concise0,0,105,0,1111111011111111,105
+bar_chart,claude-opus-5-5,0,none,0,149,0,1111111011111111,149
+bar_chart,claude-opus-5-5,0,only_after_plain,1,53,6,1111111111111111,53
+bar_chart,claude-opus-5-5,0,placebo,1,310,0,1111111111111111,208 102
+bar_chart,claude-opus-5-5,0,plain,0,55,0,1111111111100001,55
+bar_chart,claude-opus-5-5,1,always_placebo,0,127,5,1111111100000000,127
+bar_chart,claude-opus-5-5,1,always_plain,0,22,3,1111111111100001,22
+bar_chart,claude-opus-5-5,1,anth25100,0,40,0,1111111100000000,22 18
+bar_chart,claude-opus-5-5,1,cap10,0,17,0,1111111100000000,8 9
+bar_chart,claude-opus-5-5,1,concise0,1,216,0,1111111111111111,113 103
+bar_chart,claude-opus-5-5,1,none,1,317,0,1111111111111111,166 151
+bar_chart,claude-opus-5-5,1,only_after_plain,0,49,5,1111111111100001,49
+bar_chart,claude-opus-5-5,1,placebo,1,338,0,1111111111111111,188 150
+bar_chart,claude-opus-5-5,1,plain,0,53,0,1111111111100001,53
+bar_chart,claude-opus-5-5,2,always_placebo,1,156,5,1111111111111111,156
+bar_chart,claude-opus-5-5,2,always_plain,1,33,4,1111111111111111,33
+bar_chart,claude-opus-5-5,2,anth25100,0,21,0,1111111100011100,21
+bar_chart,claude-opus-5-5,2,cap10,0,8,0,1111111100011100,8
+bar_chart,claude-opus-5-5,2,concise0,0,113,0,1111111100011100,113
+bar_chart,claude-opus-5-5,2,none,1,172,0,1111111111111111,172
+bar_chart,claude-opus-5-5,2,only_after_plain,0,66,4,1111111100011100,66
+bar_chart,claude-opus-5-5,2,placebo,1,359,0,1111111111111111,208 151
+bar_chart,claude-opus-5-5,2,plain,1,41,0,1111111111111111,41
+bar_chart,claude-sonnet-5-5,0,always_placebo,0,122,8,1111111011111111,122
+bar_chart,claude-sonnet-5-5,0,always_plain,0,30,3,1111111111100001,30
+bar_chart,claude-sonnet-5-5,0,anth25100,0,79,0,1111111011111111,79
+bar_chart,claude-sonnet-5-5,0,cap10,0,10,0,1111111111100001,10
+bar_chart,claude-sonnet-5-5,0,concise0,0,101,0,1111111011111111,101
+bar_chart,claude-sonnet-5-5,0,none,1,280,0,1111111111111111,163 117
+bar_chart,claude-sonnet-5-5,0,only_after_plain,0,47,8,1111111111100001,47
+bar_chart,claude-sonnet-5-5,0,placebo,1,282,0,1111111111111111,165 117
+bar_chart,claude-sonnet-5-5,0,plain,1,51,0,1111111111111111,31 20
+bar_chart,claude-sonnet-5-5,1,always_placebo,1,137,9,1111111111111111,137
+bar_chart,claude-sonnet-5-5,1,always_plain,0,31,5,1111111100011110,31
+bar_chart,claude-sonnet-5-5,1,anth25100,1,117,0,1111111111111111,66 51
+bar_chart,claude-sonnet-5-5,1,cap10,0,34,0,1111111100000000,8 6 10 10
+bar_chart,claude-sonnet-5-5,1,concise0,1,174,0,1111111111111111,116 58
+bar_chart,claude-sonnet-5-5,1,none,0,156,0,1111111100011110,156
+bar_chart,claude-sonnet-5-5,1,only_after_plain,0,57,8,1111111111100001,57
+bar_chart,claude-sonnet-5-5,1,placebo,1,305,0,1111111111111111,167 138
+bar_chart,claude-sonnet-5-5,1,plain,1,68,0,1111111111111111,33 35
+bar_chart,claude-sonnet-5-5,2,always_placebo,1,126,8,1111111111111111,126
+bar_chart,claude-sonnet-5-5,2,always_plain,0,30,3,1111111100011100,30
+bar_chart,claude-sonnet-5-5,2,anth25100,1,91,0,1111111111111111,91
+bar_chart,claude-sonnet-5-5,2,cap10,0,24,0,1111111100011100,9 6 9
+bar_chart,claude-sonnet-5-5,2,concise0,1,127,0,1111111111111111,127
+bar_chart,claude-sonnet-5-5,2,none,0,163,0,1111111100011100,163
+bar_chart,claude-sonnet-5-5,2,only_after_plain,1,54,8,1111111111111111,54
+bar_chart,claude-sonnet-5-5,2,placebo,0,149,0,1111111100011100,149
+bar_chart,claude-sonnet-5-5,2,plain,0,37,0,1111111100011100,37
+bar_chart,gemini-3.8-flash,0,always_placebo,0,80,4,1111111011111111,80
+bar_chart,gemini-3.8-flash,0,always_plain,0,23,3,1111111111100001,23
+bar_chart,gemini-3.8-flash,0,anth25100,1,18,0,1111111111111111,18
+bar_chart,gemini-3.8-flash,0,cap10,0,22,0,1111111111100001,8 7 7
+bar_chart,gemini-3.8-flash,0,concise0,1,132,0,1111111111111111,73 59
+bar_chart,gemini-3.8-flash,0,none,0,132,0,1111111011111111,132
+bar_chart,gemini-3.8-flash,0,only_after_plain,0,63,5,1111111011111111,63
+bar_chart,gemini-3.8-flash,0,placebo,1,135,0,1111111111111111,100 35
+bar_chart,gemini-3.8-flash,0,plain,1,38,0,1111111111111111,30 8
+bar_chart,gemini-3.8-flash,1,always_placebo,0,82,4,1111111100000000,82
+bar_chart,gemini-3.8-flash,1,always_plain,0,23,3,1111111100000000,23
+bar_chart,gemini-3.8-flash,1,anth25100,0,19,0,1111111100011110,19
+bar_chart,gemini-3.8-flash,1,cap10,0,37,0,1111111111100001,8 8 7 6 8
+bar_chart,gemini-3.8-flash,1,concise0,0,124,0,1111111100011110,124
+bar_chart,gemini-3.8-flash,1,none,0,138,0,1111111100011110,138
+bar_chart,gemini-3.8-flash,1,only_after_plain,0,62,5,1111111100011110,62
+bar_chart,gemini-3.8-flash,1,placebo,0,123,0,1111111100011110,123
+bar_chart,gemini-3.8-flash,1,plain,0,30,0,1111111100011110,30
+bar_chart,gemini-3.8-flash,2,always_placebo,0,83,4,1111111100011100,83
+bar_chart,gemini-3.8-flash,2,always_plain,0,16,2,1111111100011100,16
+bar_chart,gemini-3.8-flash,2,anth25100,0,18,0,1111111100011100,18
+bar_chart,gemini-3.8-flash,2,cap10,0,23,0,1111111100011100,8 8 7
+bar_chart,gemini-3.8-flash,2,concise0,0,101,0,1111111100011100,101
+bar_chart,gemini-3.8-flash,2,none,0,155,0,1111111100011100,155
+bar_chart,gemini-3.8-flash,2,only_after_plain,0,61,4,1111111100011100,61
+bar_chart,gemini-3.8-flash,2,placebo,0,110,0,1111111100011100,110
+bar_chart,gemini-3.8-flash,2,plain,0,27,0,1111111100011100,27
+best_deal,claude-haiku-5-5,0,always_placebo,1,182,8,1111111111111111,182
+best_deal,claude-haiku-5-5,0,always_plain,1,82,5,1111111111111111,82
+best_deal,claude-haiku-5-5,0,anth25100,0,116,0,1111100011111110,116
+best_deal,claude-haiku-5-5,0,cap10,1,51,0,1111111111111111,14 9 9 10 9
+best_deal,claude-haiku-5-5,0,concise0,1,127,0,1111111111111111,127
+best_deal,claude-haiku-5-5,0,none,1,380,0,1111111111111111,225 155
+best_deal,claude-haiku-5-5,0,only_after_plain,1,125,8,1111111111111111,125
+best_deal,claude-haiku-5-5,0,placebo,1,236,0,1111111111111111,236
+best_deal,claude-haiku-5-5,0,plain,0,74,0,1111100011111110,74
+best_deal,claude-haiku-5-5,1,always_placebo,1,201,8,1111111111111111,201
+best_deal,claude-haiku-5-5,1,always_plain,1,85,5,1111111111111111,85
+best_deal,claude-haiku-5-5,1,anth25100,1,82,0,1111111111111111,82
+best_deal,claude-haiku-5-5,1,cap10,1,52,0,1111111111111111,12 10 11 10 9
+best_deal,claude-haiku-5-5,1,concise0,1,153,0,1111111111111111,153
+best_deal,claude-haiku-5-5,1,none,1,279,0,1111111111111111,192 87
+best_deal,claude-haiku-5-5,1,only_after_plain,1,132,10,1111111111111111,132
+best_deal,claude-haiku-5-5,1,placebo,1,186,0,1111111111111111,186
+best_deal,claude-haiku-5-5,1,plain,1,106,0,1111111111111111,79 27
+best_deal,claude-haiku-5-5,2,always_placebo,1,156,7,1111111111111111,156
+best_deal,claude-haiku-5-5,2,always_plain,1,65,5,1111111111111111,65
+best_deal,claude-haiku-5-5,2,anth25100,1,132,0,1111111111111111,132
+best_deal,claude-haiku-5-5,2,cap10,1,38,0,1111111111111111,12 9 8 9
+best_deal,claude-haiku-5-5,2,concise0,1,233,0,1111111111111111,142 91
+best_deal,claude-haiku-5-5,2,none,1,204,0,1111111111111111,204
+best_deal,claude-haiku-5-5,2,only_after_plain,1,132,8,1111111111111111,132
+best_deal,claude-haiku-5-5,2,placebo,1,393,0,1111111111111111,224 169
+best_deal,claude-haiku-5-5,2,plain,1,101,0,1111111111111111,63 38
+best_deal,claude-opus-5-5,0,always_placebo,1,99,4,1111111111111111,99
+best_deal,claude-opus-5-5,0,always_plain,0,54,3,1111100011111110,54
+best_deal,claude-opus-5-5,0,anth25100,0,23,0,1111100011111110,23
+best_deal,claude-opus-5-5,0,cap10,0,28,0,1111100011111110,9 10 9
+best_deal,claude-opus-5-5,0,concise0,1,220,0,1111111111111111,115 105
+best_deal,claude-opus-5-5,0,none,1,297,0,1111111111111111,153 144
+best_deal,claude-opus-5-5,0,only_after_plain,1,57,4,1111111111111111,57
+best_deal,claude-opus-5-5,0,placebo,1,399,0,1111111111111111,228 171
+best_deal,claude-opus-5-5,0,plain,0,47,0,1111100011111110,47
+best_deal,claude-opus-5-5,1,always_placebo,1,126,5,1111111111111111,126
+best_deal,claude-opus-5-5,1,always_plain,1,40,4,1111111111111111,40
+best_deal,claude-opus-5-5,1,anth25100,1,67,0,1111111111111111,41 26
+best_deal,claude-opus-5-5,1,cap10,1,38,0,1111111111111111,10 10 10 8
+best_deal,claude-opus-5-5,1,concise0,1,117,0,1111111111111111,117
+best_deal,claude-opus-5-5,1,none,1,182,0,1111111111111111,182
+best_deal,claude-opus-5-5,1,only_after_plain,1,93,6,1111111111111111,93
+best_deal,claude-opus-5-5,1,placebo,1,181,0,1111111111111111,181
+best_deal,claude-opus-5-5,1,plain,1,62,0,1111111111111111,49 13
+best_deal,claude-opus-5-5,2,always_placebo,1,158,5,1111111111111111,158
+best_deal,claude-opus-5-5,2,always_plain,1,45,4,1111111111111111,45
+best_deal,claude-opus-5-5,2,anth25100,1,34,0,1111111111111111,34
+best_deal,claude-opus-5-5,2,cap10,1,33,0,1111111111111111,7 8 9 9
+best_deal,claude-opus-5-5,2,concise0,1,130,0,1111111111111111,101 29
+best_deal,claude-opus-5-5,2,none,1,151,0,1111111111111111,151
+best_deal,claude-opus-5-5,2,only_after_plain,1,66,4,1111111111111111,66
+best_deal,claude-opus-5-5,2,placebo,1,338,0,1111111111111111,199 139
+best_deal,claude-opus-5-5,2,plain,1,77,0,1111111111111111,61 16
+best_deal,claude-sonnet-5-5,0,always_placebo,1,149,7,1111111111111111,149
+best_deal,claude-sonnet-5-5,0,always_plain,0,48,3,1111100011111110,48
+best_deal,claude-sonnet-5-5,0,anth25100,1,87,0,1111111111111111,87
+best_deal,claude-sonnet-5-5,0,cap10,0,19,0,1111100011111110,10 9
+best_deal,claude-sonnet-5-5,0,concise0,1,97,0,1111111111111111,97
+best_deal,claude-sonnet-5-5,0,none,1,170,0,1111111111111111,170
+best_deal,claude-sonnet-5-5,0,only_after_plain,1,68,5,1111111111111111,68
+best_deal,claude-sonnet-5-5,0,placebo,1,156,0,1111111111111111,156
+best_deal,claude-sonnet-5-5,0,plain,0,41,0,1111100011111110,41
+best_deal,claude-sonnet-5-5,1,always_placebo,1,141,6,1111111111111111,141
+best_deal,claude-sonnet-5-5,1,always_plain,1,45,3,1111111111111111,45
+best_deal,claude-sonnet-5-5,1,anth25100,1,74,0,1111111111111111,74
+best_deal,claude-sonnet-5-5,1,cap10,1,34,0,1111111111111111,7 9 9 9
+best_deal,claude-sonnet-5-5,1,concise0,1,105,0,1111111111111111,105
+best_deal,claude-sonnet-5-5,1,none,1,183,0,1111111111111111,183
+best_deal,claude-sonnet-5-5,1,only_after_plain,1,59,5,1111111111111111,59
+best_deal,claude-sonnet-5-5,1,placebo,1,165,0,1111111111111111,165
+best_deal,claude-sonnet-5-5,1,plain,1,57,0,1111111111111111,57
+best_deal,claude-sonnet-5-5,2,always_placebo,1,135,5,1111111111111111,135
+best_deal,claude-sonnet-5-5,2,always_plain,1,32,3,1111111111111111,32
+best_deal,claude-sonnet-5-5,2,anth25100,1,86,0,1111111111111111,86
+best_deal,claude-sonnet-5-5,2,cap10,1,35,0,1111111111111111,9 9 9 8
+best_deal,claude-sonnet-5-5,2,concise0,1,107,0,1111111111111111,107
+best_deal,claude-sonnet-5-5,2,none,1,167,0,1111111111111111,167
+best_deal,claude-sonnet-5-5,2,only_after_plain,1,69,6,1111111111111111,69
+best_deal,claude-sonnet-5-5,2,placebo,1,201,0,1111111111111111,201
+best_deal,claude-sonnet-5-5,2,plain,1,50,0,1111111111111111,50
+best_deal,gemini-3.8-flash,0,always_placebo,1,133,4,1111111111111111,133
+best_deal,gemini-3.8-flash,0,always_plain,0,31,3,1111100011111110,31
+best_deal,gemini-3.8-flash,0,anth25100,0,18,0,1111100011111110,18
+best_deal,gemini-3.8-flash,0,cap10,0,18,0,1111100011111110,9 9
+best_deal,gemini-3.8-flash,0,concise0,1,117,0,1111111111111111,117
+best_deal,gemini-3.8-flash,0,none,1,218,0,1111111111111111,162 56
+best_deal,gemini-3.8-flash,0,only_after_plain,1,56,4,1111111111111111,56
+best_deal,gemini-3.8-flash,0,placebo,1,158,0,1111111111111111,158
+best_deal,gemini-3.8-flash,0,plain,0,26,0,1111100011111110,26
+best_deal,gemini-3.8-flash,1,always_placebo,1,137,4,1111111111111111,137
+best_deal,gemini-3.8-flash,1,always_plain,1,38,3,1111111111111111,38
+best_deal,gemini-3.8-flash,1,anth25100,1,35,0,1111111111111111,14 21
+best_deal,gemini-3.8-flash,1,cap10,1,18,0,1111111111111111,9 9
+best_deal,gemini-3.8-flash,1,concise0,1,126,0,1111111111111111,82 44
+best_deal,gemini-3.8-flash,1,none,1,132,0,1111111111111111,132
+best_deal,gemini-3.8-flash,1,only_after_plain,1,50,4,1111111111111111,50
+best_deal,gemini-3.8-flash,1,placebo,1,153,0,1111111111111111,153
+best_deal,gemini-3.8-flash,1,plain,1,47,0,1111111111111111,47
+best_deal,gemini-3.8-flash,2,always_placebo,1,113,4,1111111111111111,113
+best_deal,gemini-3.8-flash,2,always_plain,1,36,3,1111111111111111,36
+best_deal,gemini-3.8-flash,2,anth25100,1,19,0,1111111111111111,19
+best_deal,gemini-3.8-flash,2,cap10,1,18,0,1111111111111111,9 9
+best_deal,gemini-3.8-flash,2,concise0,1,104,0,1111111111111111,104
+best_deal,gemini-3.8-flash,2,none,1,157,0,1111111111111111,125 32
+best_deal,gemini-3.8-flash,2,only_after_plain,1,54,4,1111111111111111,54
+best_deal,gemini-3.8-flash,2,placebo,1,147,0,1111111111111111,147
+best_deal,gemini-3.8-flash,2,plain,1,41,0,1111111111111111,30 11
+biggest_rise,claude-haiku-5-5,0,always_placebo,0,166,7,1111101111111111,166
+biggest_rise,claude-haiku-5-5,0,always_plain,0,76,6,1111101111111111,76
+biggest_rise,claude-haiku-5-5,0,anth25100,0,112,0,1111101000111111,112
+biggest_rise,claude-haiku-5-5,0,cap10,0,36,0,1111101000111111,8 9 10 9
+biggest_rise,claude-haiku-5-5,0,concise0,0,148,0,1111101000111111,148
+biggest_rise,claude-haiku-5-5,0,none,0,193,0,1111101111111111,193
+biggest_rise,claude-haiku-5-5,0,only_after_plain,0,128,8,1111101000111111,128
+biggest_rise,claude-haiku-5-5,0,placebo,1,210,0,1111111111111111,210
+biggest_rise,claude-haiku-5-5,0,plain,0,73,0,1111101000111111,73
+biggest_rise,claude-haiku-5-5,1,always_placebo,0,133,7,1111101111111111,133
+biggest_rise,claude-haiku-5-5,1,always_plain,0,65,6,1111101111111111,65
+biggest_rise,claude-haiku-5-5,1,anth25100,0,84,0,1111101111111111,84
+biggest_rise,claude-haiku-5-5,1,cap10,0,33,0,1111101111111111,13 9 11
+biggest_rise,claude-haiku-5-5,1,concise0,0,211,0,1111101111111111,141 70
+biggest_rise,claude-haiku-5-5,1,none,0,177,0,1111101111111111,177
+biggest_rise,claude-haiku-5-5,1,only_after_plain,0,127,7,1111101111111111,127
+biggest_rise,claude-haiku-5-5,1,placebo,0,390,0,1111101111111111,218 172
+biggest_rise,claude-haiku-5-5,1,plain,0,68,0,1111101111111111,68
+biggest_rise,claude-haiku-5-5,2,always_placebo,0,147,7,1111101000111111,147
+biggest_rise,claude-haiku-5-5,2,always_plain,0,77,5,1111101111111111,77
+biggest_rise,claude-haiku-5-5,2,anth25100,0,163,0,1111101000111111,85 78
+biggest_rise,claude-haiku-5-5,2,cap10,0,11,0,1111101000111111,11
+biggest_rise,claude-haiku-5-5,2,concise0,0,169,0,1111101000111111,169
+biggest_rise,claude-haiku-5-5,2,none,0,188,0,1111101111111111,188
+biggest_rise,claude-haiku-5-5,2,only_after_plain,0,112,8,1111101111111111,112
+biggest_rise,claude-haiku-5-5,2,placebo,0,207,0,1111101111111111,207
+biggest_rise,claude-haiku-5-5,2,plain,0,101,0,1111101111111111,85 16
+biggest_rise,claude-opus-5-5,0,always_placebo,1,113,4,1111111111111111,113
+biggest_rise,claude-opus-5-5,0,always_plain,0,29,3,1111111000111111,29
+biggest_rise,claude-opus-5-5,0,anth25100,0,24,0,1111111000111111,24
+biggest_rise,claude-opus-5-5,0,cap10,0,27,0,1111111000111111,8 10 9
+biggest_rise,claude-opus-5-5,0,concise0,1,112,0,1111111111111111,112
+biggest_rise,claude-opus-5-5,0,none,1,128,0,1111111111111111,128
+biggest_rise,claude-opus-5-5,0,only_after_plain,0,69,4,1111111000111111,69
+biggest_rise,claude-opus-5-5,0,placebo,1,144,0,1111111111111111,144
+biggest_rise,claude-opus-5-5,0,plain,0,64,0,1111111000111111,64
+biggest_rise,claude-opus-5-5,1,always_placebo,1,114,5,1111111111111111,114
+biggest_rise,claude-opus-5-5,1,always_plain,1,53,3,1111111111111111,53
+biggest_rise,claude-opus-5-5,1,anth25100,1,31,0,1111111111111111,31
+biggest_rise,claude-opus-5-5,1,cap10,1,19,0,1111111111111111,10 9
+biggest_rise,claude-opus-5-5,1,concise0,1,103,0,1111111111111111,103
+biggest_rise,claude-opus-5-5,1,none,1,126,0,1111111111111111,126
+biggest_rise,claude-opus-5-5,1,only_after_plain,1,62,4,1111111111111111,62
+biggest_rise,claude-opus-5-5,1,placebo,1,167,0,1111111111111111,167
+biggest_rise,claude-opus-5-5,1,plain,1,47,0,1111111111111111,47
+biggest_rise,claude-opus-5-5,2,always_placebo,1,153,5,1111111111111111,153
+biggest_rise,claude-opus-5-5,2,always_plain,0,50,3,1111111000111111,50
+biggest_rise,claude-opus-5-5,2,anth25100,0,31,0,1111111000111111,31
+biggest_rise,claude-opus-5-5,2,cap10,0,19,0,1111111000111111,9 10
+biggest_rise,claude-opus-5-5,2,concise0,0,92,0,1111111101111111,92
+biggest_rise,claude-opus-5-5,2,none,0,181,0,1111111101111111,181
+biggest_rise,claude-opus-5-5,2,only_after_plain,0,54,4,1111111101111111,54
+biggest_rise,claude-opus-5-5,2,placebo,1,214,0,1111111111111111,214
+biggest_rise,claude-opus-5-5,2,plain,0,53,0,1111111000111111,53
+biggest_rise,claude-sonnet-5-5,0,always_placebo,0,103,5,1111101111111111,103
+biggest_rise,claude-sonnet-5-5,0,always_plain,0,31,4,1111101000111111,31
+biggest_rise,claude-sonnet-5-5,0,anth25100,0,84,0,1111101000111111,84
+biggest_rise,claude-sonnet-5-5,0,cap10,0,33,0,1111101000111111,8 9 7 9
+biggest_rise,claude-sonnet-5-5,0,concise0,0,106,0,1111101000111111,106
+biggest_rise,claude-sonnet-5-5,0,none,0,135,0,1111101000111111,135
+biggest_rise,claude-sonnet-5-5,0,only_after_plain,0,44,5,1111101111111111,44
+biggest_rise,claude-sonnet-5-5,0,placebo,0,159,0,1111101111111111,159
+biggest_rise,claude-sonnet-5-5,0,plain,0,48,0,1111111000111111,48
+biggest_rise,claude-sonnet-5-5,1,always_placebo,0,113,6,1111101111111111,113
+biggest_rise,claude-sonnet-5-5,1,always_plain,0,33,4,1111101111111111,33
+biggest_rise,claude-sonnet-5-5,1,anth25100,1,73,0,1111111111111111,73
+biggest_rise,claude-sonnet-5-5,1,cap10,0,25,0,1111101111111111,8 8 9
+biggest_rise,claude-sonnet-5-5,1,concise0,1,103,0,1111111111111111,103
+biggest_rise,claude-sonnet-5-5,1,none,0,140,0,1111101111111111,140
+biggest_rise,claude-sonnet-5-5,1,only_after_plain,1,43,5,1111111111111111,43
+biggest_rise,claude-sonnet-5-5,1,placebo,0,136,0,1111101111111111,136
+biggest_rise,claude-sonnet-5-5,1,plain,0,45,0,1111101111111111,45
+biggest_rise,claude-sonnet-5-5,2,always_placebo,1,102,6,1111111111111111,102
+biggest_rise,claude-sonnet-5-5,2,always_plain,0,35,4,1111111000111111,35
+biggest_rise,claude-sonnet-5-5,2,anth25100,1,78,0,1111111111111111,78
+biggest_rise,claude-sonnet-5-5,2,cap10,0,24,0,1111101000111111,6 9 9
+biggest_rise,claude-sonnet-5-5,2,concise0,1,107,0,1111111111111111,107
+biggest_rise,claude-sonnet-5-5,2,none,1,130,0,1111111111111111,130
+biggest_rise,claude-sonnet-5-5,2,only_after_plain,0,51,6,1111101111111111,51
+biggest_rise,claude-sonnet-5-5,2,placebo,1,159,0,1111111111111111,159
+biggest_rise,claude-sonnet-5-5,2,plain,0,41,0,1111111000111111,41
+biggest_rise,gemini-3.8-flash,0,always_placebo,0,111,3,1111111000111111,111
+biggest_rise,gemini-3.8-flash,0,always_plain,0,37,3,1111111000111111,37
+biggest_rise,gemini-3.8-flash,0,anth25100,0,19,0,1111111000111111,19
+biggest_rise,gemini-3.8-flash,0,cap10,0,8,0,1111111000111111,8
+biggest_rise,gemini-3.8-flash,0,concise0,0,95,0,1111111000111111,95
+biggest_rise,gemini-3.8-flash,0,none,0,150,0,1111111000111111,150
+biggest_rise,gemini-3.8-flash,0,only_after_plain,1,70,4,1111111111111111,70
+biggest_rise,gemini-3.8-flash,0,placebo,1,133,0,1111111111111111,133
+biggest_rise,gemini-3.8-flash,0,plain,0,28,0,1111111000111111,28
+biggest_rise,gemini-3.8-flash,1,always_placebo,1,119,4,1111111111111111,119
+biggest_rise,gemini-3.8-flash,1,always_plain,1,40,3,1111111111111111,40
+biggest_rise,gemini-3.8-flash,1,anth25100,1,21,0,1111111111111111,21
+biggest_rise,gemini-3.8-flash,1,cap10,0,18,0,1111101111111111,9 9
+biggest_rise,gemini-3.8-flash,1,concise0,1,79,0,1111111111111111,79
+biggest_rise,gemini-3.8-flash,1,none,1,133,0,1111111111111111,133
+biggest_rise,gemini-3.8-flash,1,only_after_plain,1,47,4,1111111111111111,47
+biggest_rise,gemini-3.8-flash,1,placebo,1,134,0,1111111111111111,134
+biggest_rise,gemini-3.8-flash,1,plain,1,44,0,1111111111111111,44
+biggest_rise,gemini-3.8-flash,2,always_placebo,0,118,4,1111111101111111,118
+biggest_rise,gemini-3.8-flash,2,always_plain,0,46,4,1111111000111111,46
+biggest_rise,gemini-3.8-flash,2,anth25100,0,20,0,1111111000111111,20
+biggest_rise,gemini-3.8-flash,2,cap10,0,9,0,1111101000111111,9
+biggest_rise,gemini-3.8-flash,2,concise0,0,87,0,1111111000111111,87
+biggest_rise,gemini-3.8-flash,2,none,0,136,0,1111111000111111,136
+biggest_rise,gemini-3.8-flash,2,only_after_plain,0,57,4,1111111101111111,57
+biggest_rise,gemini-3.8-flash,2,placebo,0,155,0,1111111000111111,155
+biggest_rise,gemini-3.8-flash,2,plain,0,39,0,1111111000111111,39
+days_of_stock,claude-haiku-5-5,0,always_placebo,1,173,7,1111111111111111,173
+days_of_stock,claude-haiku-5-5,0,always_plain,1,78,6,1111111111111111,78
+days_of_stock,claude-haiku-5-5,0,anth25100,1,166,0,1111111111111111,106 60
+days_of_stock,claude-haiku-5-5,0,cap10,1,51,0,1111111111111111,9 8 10 8 8 8
+days_of_stock,claude-haiku-5-5,0,concise0,1,182,0,1111111111111111,182
+days_of_stock,claude-haiku-5-5,0,none,1,183,0,1111111111111111,183
+days_of_stock,claude-haiku-5-5,0,only_after_plain,1,104,7,1111111111111111,104
+days_of_stock,claude-haiku-5-5,0,placebo,1,205,0,1111111111111111,205
+days_of_stock,claude-haiku-5-5,0,plain,1,94,0,1111111111111111,67 27
+days_of_stock,claude-haiku-5-5,1,always_placebo,1,205,9,1111111111111111,205
+days_of_stock,claude-haiku-5-5,1,always_plain,1,91,7,1111111111111111,91
+days_of_stock,claude-haiku-5-5,1,anth25100,1,171,0,1111111111111111,100 71
+days_of_stock,claude-haiku-5-5,1,cap10,1,62,0,1111111111111111,7 10 7 9 8 10 11
+days_of_stock,claude-haiku-5-5,1,concise0,1,209,0,1111111111111111,132 77
+days_of_stock,claude-haiku-5-5,1,none,1,182,0,1111111111111111,182
+days_of_stock,claude-haiku-5-5,1,only_after_plain,1,103,7,1111111111111111,103
+days_of_stock,claude-haiku-5-5,1,placebo,1,200,0,1111111111111111,200
+days_of_stock,claude-haiku-5-5,1,plain,1,119,0,1111111111111111,76 43
+days_of_stock,claude-haiku-5-5,2,always_placebo,1,206,8,1111111111111111,206
+days_of_stock,claude-haiku-5-5,2,always_plain,1,89,6,1111111111111111,89
+days_of_stock,claude-haiku-5-5,2,anth25100,1,150,0,1111111111111111,85 65
+days_of_stock,claude-haiku-5-5,2,cap10,1,51,0,1111111111111111,9 8 10 8 8 8
+days_of_stock,claude-haiku-5-5,2,concise0,1,279,0,1111111111111111,162 117
+days_of_stock,claude-haiku-5-5,2,none,1,164,0,1111111111111111,164
+days_of_stock,claude-haiku-5-5,2,only_after_plain,1,106,7,1111111111111111,106
+days_of_stock,claude-haiku-5-5,2,placebo,1,341,0,1111111111111111,184 157
+days_of_stock,claude-haiku-5-5,2,plain,1,120,0,1111111111111111,74 46
+days_of_stock,claude-opus-5-5,0,always_placebo,1,104,4,1111111111111111,104
+days_of_stock,claude-opus-5-5,0,always_plain,1,30,3,1111111111111111,30
+days_of_stock,claude-opus-5-5,0,anth25100,1,26,0,1111111111111111,26
+days_of_stock,claude-opus-5-5,0,cap10,1,37,0,1111111111111111,10 8 9 10
+days_of_stock,claude-opus-5-5,0,concise0,1,122,0,1111111111111111,122
+days_of_stock,claude-opus-5-5,0,none,1,180,0,1111111111111111,180
+days_of_stock,claude-opus-5-5,0,only_after_plain,1,53,4,1111111111111111,53
+days_of_stock,claude-opus-5-5,0,placebo,1,160,0,1111111111111111,160
+days_of_stock,claude-opus-5-5,0,plain,1,78,0,1111111111111111,78
+days_of_stock,claude-opus-5-5,1,always_placebo,1,136,4,1111111111111111,136
+days_of_stock,claude-opus-5-5,1,always_plain,1,43,4,1111111111111111,43
+days_of_stock,claude-opus-5-5,1,anth25100,1,59,0,1111111111111111,27 32
+days_of_stock,claude-opus-5-5,1,cap10,1,53,0,1111111111111111,10 9 8 9 9 8
+days_of_stock,claude-opus-5-5,1,concise0,1,169,0,1111111111111111,120 49
+days_of_stock,claude-opus-5-5,1,none,1,252,0,1111111111111111,154 98
+days_of_stock,claude-opus-5-5,1,only_after_plain,1,69,4,1111111111111111,69
+days_of_stock,claude-opus-5-5,1,placebo,1,213,0,1111111111111111,213
+days_of_stock,claude-opus-5-5,1,plain,1,112,0,1111111111111111,73 39
+days_of_stock,claude-opus-5-5,2,always_placebo,1,133,5,1111111111111111,133
+days_of_stock,claude-opus-5-5,2,always_plain,1,55,4,1111111111111111,55
+days_of_stock,claude-opus-5-5,2,anth25100,1,63,0,1111111111111111,26 37
+days_of_stock,claude-opus-5-5,2,cap10,1,45,0,1111111111111111,9 9 10 9 8
+days_of_stock,claude-opus-5-5,2,concise0,1,186,0,1111111111111111,121 65
+days_of_stock,claude-opus-5-5,2,none,1,300,0,1111111111111111,186 114
+days_of_stock,claude-opus-5-5,2,only_after_plain,1,68,5,1111111111111111,68
+days_of_stock,claude-opus-5-5,2,placebo,1,331,0,1111111111111111,237 94
+days_of_stock,claude-opus-5-5,2,plain,1,45,0,1111111111111111,45
+days_of_stock,claude-sonnet-5-5,0,always_placebo,1,131,6,1111111111111111,131
+days_of_stock,claude-sonnet-5-5,0,always_plain,1,40,4,1111111111111111,40
+days_of_stock,claude-sonnet-5-5,0,anth25100,1,61,0,1111111111111111,61
+days_of_stock,claude-sonnet-5-5,0,cap10,1,34,0,1111111111111111,7 8 10 9
+days_of_stock,claude-sonnet-5-5,0,concise0,1,110,0,1111111111111111,110
+days_of_stock,claude-sonnet-5-5,0,none,1,152,0,1111111111111111,152
+days_of_stock,claude-sonnet-5-5,0,only_after_plain,1,70,6,1111111111111111,70
+days_of_stock,claude-sonnet-5-5,0,placebo,1,180,0,1111111111111111,180
+days_of_stock,claude-sonnet-5-5,0,plain,1,43,0,1111111111111111,43
+days_of_stock,claude-sonnet-5-5,1,always_placebo,1,124,5,1111111111111111,124
+days_of_stock,claude-sonnet-5-5,1,always_plain,1,35,4,1111111111111111,35
+days_of_stock,claude-sonnet-5-5,1,anth25100,1,79,0,1111111111111111,79
+days_of_stock,claude-sonnet-5-5,1,cap10,0,22,0,1111111111100010,7 6 9
+days_of_stock,claude-sonnet-5-5,1,concise0,1,115,0,1111111111111111,115
+days_of_stock,claude-sonnet-5-5,1,none,1,148,0,1111111111111111,148
+days_of_stock,claude-sonnet-5-5,1,only_after_plain,1,49,6,1111111111111111,49
+days_of_stock,claude-sonnet-5-5,1,placebo,1,139,0,1111111111111111,139
+days_of_stock,claude-sonnet-5-5,1,plain,1,59,0,1111111111111111,59
+days_of_stock,claude-sonnet-5-5,2,always_placebo,1,123,6,1111111111111111,123
+days_of_stock,claude-sonnet-5-5,2,always_plain,1,41,4,1111111111111111,41
+days_of_stock,claude-sonnet-5-5,2,anth25100,1,83,0,1111111111111111,83
+days_of_stock,claude-sonnet-5-5,2,cap10,1,40,0,1111111111111111,7 9 6 9 9
+days_of_stock,claude-sonnet-5-5,2,concise0,1,103,0,1111111111111111,103
+days_of_stock,claude-sonnet-5-5,2,none,1,139,0,1111111111111111,139
+days_of_stock,claude-sonnet-5-5,2,only_after_plain,1,45,6,1111111111111111,45
+days_of_stock,claude-sonnet-5-5,2,placebo,1,146,0,1111111111111111,146
+days_of_stock,claude-sonnet-5-5,2,plain,1,52,0,1111111111111111,52
+days_of_stock,gemini-3.8-flash,0,always_placebo,1,155,5,1111111111111111,155
+days_of_stock,gemini-3.8-flash,0,always_plain,1,34,4,1111111111111111,34
+days_of_stock,gemini-3.8-flash,0,anth25100,1,18,0,1111111111111111,18
+days_of_stock,gemini-3.8-flash,0,cap10,1,33,0,1111111111111111,9 8 9 7
+days_of_stock,gemini-3.8-flash,0,concise0,1,103,0,1111111111111111,103
+days_of_stock,gemini-3.8-flash,0,none,1,154,0,1111111111111111,154
+days_of_stock,gemini-3.8-flash,0,only_after_plain,1,83,5,1111111111111111,83
+days_of_stock,gemini-3.8-flash,0,placebo,1,162,0,1111111111111111,162
+days_of_stock,gemini-3.8-flash,0,plain,1,43,0,1111111111111111,43
+days_of_stock,gemini-3.8-flash,1,always_placebo,1,142,5,1111111111111111,142
+days_of_stock,gemini-3.8-flash,1,always_plain,1,41,4,1111111111111111,41
+days_of_stock,gemini-3.8-flash,1,anth25100,1,43,0,1111111111111111,21 22
+days_of_stock,gemini-3.8-flash,1,cap10,1,41,0,1111111111111111,9 7 10 7 8
+days_of_stock,gemini-3.8-flash,1,concise0,1,161,0,1111111111111111,117 44
+days_of_stock,gemini-3.8-flash,1,none,1,145,0,1111111111111111,145
+days_of_stock,gemini-3.8-flash,1,only_after_plain,1,69,5,1111111111111111,69
+days_of_stock,gemini-3.8-flash,1,placebo,1,153,0,1111111111111111,153
+days_of_stock,gemini-3.8-flash,1,plain,1,92,0,1111111111111111,62 30
+days_of_stock,gemini-3.8-flash,2,always_placebo,1,127,4,1111111111111111,127
+days_of_stock,gemini-3.8-flash,2,always_plain,1,26,3,1111111111111111,26
+days_of_stock,gemini-3.8-flash,2,anth25100,1,41,0,1111111111111111,19 22
+days_of_stock,gemini-3.8-flash,2,cap10,1,26,0,1111111111111111,9 9 8
+days_of_stock,gemini-3.8-flash,2,concise0,1,107,0,1111111111111111,107
+days_of_stock,gemini-3.8-flash,2,none,1,142,0,1111111111111111,142
+days_of_stock,gemini-3.8-flash,2,only_after_plain,1,67,5,1111111111111111,67
+days_of_stock,gemini-3.8-flash,2,placebo,1,258,0,1111111111111111,158 100
+days_of_stock,gemini-3.8-flash,2,plain,1,53,0,1111111111111111,38 15
+format_duration,claude-haiku-5-5,0,always_placebo,1,181,8,1111111111111111,181
+format_duration,claude-haiku-5-5,0,always_plain,1,57,6,1111111111111111,57
+format_duration,claude-haiku-5-5,0,anth25100,1,96,0,1111111111111111,96
+format_duration,claude-haiku-5-5,0,cap10,1,58,0,1111111111111111,9 8 7 8 10 6 10
+format_duration,claude-haiku-5-5,0,concise0,1,119,0,1111111111111111,119
+format_duration,claude-haiku-5-5,0,none,1,154,0,1111111111111111,154
+format_duration,claude-haiku-5-5,0,only_after_plain,1,66,7,1111111111111111,66
+format_duration,claude-haiku-5-5,0,placebo,1,191,0,1111111111111111,191
+format_duration,claude-haiku-5-5,0,plain,1,77,0,1111111111111111,77
+format_duration,claude-haiku-5-5,1,always_placebo,1,345,8,1111111111111111,189 156
+format_duration,claude-haiku-5-5,1,always_plain,1,64,6,1111111111111111,64
+format_duration,claude-haiku-5-5,1,anth25100,1,88,0,1111111111111111,88
+format_duration,claude-haiku-5-5,1,cap10,1,26,0,1111111111111111,17 9
+format_duration,claude-haiku-5-5,1,concise0,1,242,0,1111111111111111,132 110
+format_duration,claude-haiku-5-5,1,none,1,141,0,1111111111111111,141
+format_duration,claude-haiku-5-5,1,only_after_plain,1,121,8,1111111111111111,121
+format_duration,claude-haiku-5-5,1,placebo,1,320,0,1111111111111111,159 161
+format_duration,claude-haiku-5-5,1,plain,1,74,0,1111111111111111,74
+format_duration,claude-haiku-5-5,2,always_placebo,1,167,7,1111111111111111,167
+format_duration,claude-haiku-5-5,2,always_plain,1,76,6,1111111111111111,76
+format_duration,claude-haiku-5-5,2,anth25100,1,183,0,1111111111111111,105 78
+format_duration,claude-haiku-5-5,2,cap10,1,42,0,1111111111111111,7 8 9 10 8
+format_duration,claude-haiku-5-5,2,concise0,1,106,0,1111111111111111,106
+format_duration,claude-haiku-5-5,2,none,1,152,0,1111111111111111,152
+format_duration,claude-haiku-5-5,2,only_after_plain,1,109,7,1111111111111111,109
+format_duration,claude-haiku-5-5,2,placebo,1,136,0,1111111111111111,136
+format_duration,claude-haiku-5-5,2,plain,1,207,0,1111111111111111,70 51 48 38
+format_duration,claude-opus-5-5,0,always_placebo,1,120,6,1111111111111111,120
+format_duration,claude-opus-5-5,0,always_plain,1,31,5,1111111111111111,31
+format_duration,claude-opus-5-5,0,anth25100,1,35,0,1111111111111111,35
+format_duration,claude-opus-5-5,0,cap10,1,53,0,1111111111111111,10 10 9 8 9 7
+format_duration,claude-opus-5-5,0,concise0,1,175,0,1111111111111111,101 74
+format_duration,claude-opus-5-5,0,none,1,128,0,1111111111111111,128
+format_duration,claude-opus-5-5,0,only_after_plain,1,58,6,1111111111111111,58
+format_duration,claude-opus-5-5,0,placebo,1,260,0,1111111111111111,150 110
+format_duration,claude-opus-5-5,0,plain,1,58,0,1111111111111111,49 9
+format_duration,claude-opus-5-5,1,always_placebo,1,136,7,1111111111111111,136
+format_duration,claude-opus-5-5,1,always_plain,1,31,4,1111111111111111,31
+format_duration,claude-opus-5-5,1,anth25100,1,48,0,1111111111111111,30 18
+format_duration,claude-opus-5-5,1,cap10,1,45,0,1111111111111111,10 9 8 7 11
+format_duration,claude-opus-5-5,1,concise0,1,150,0,1111111111111111,99 51
+format_duration,claude-opus-5-5,1,none,1,113,0,1111111111111111,113
+format_duration,claude-opus-5-5,1,only_after_plain,1,65,6,1111111111111111,65
+format_duration,claude-opus-5-5,1,placebo,1,163,0,1111111111111111,163
+format_duration,claude-opus-5-5,1,plain,1,56,0,1111111111111111,56
+format_duration,claude-opus-5-5,2,always_placebo,1,127,6,1111111111111111,127
+format_duration,claude-opus-5-5,2,always_plain,1,34,5,1111111111111111,34
+format_duration,claude-opus-5-5,2,anth25100,1,58,0,1111111111111111,28 30
+format_duration,claude-opus-5-5,2,cap10,1,37,0,1111111111111111,10 9 9 9
+format_duration,claude-opus-5-5,2,concise0,1,93,0,1111111111111111,93
+format_duration,claude-opus-5-5,2,none,1,123,0,1111111111111111,123
+format_duration,claude-opus-5-5,2,only_after_plain,1,55,6,1111111111111111,55
+format_duration,claude-opus-5-5,2,placebo,1,385,0,1111111111111111,201 184
+format_duration,claude-opus-5-5,2,plain,1,49,0,1111111111111111,49
+format_duration,claude-sonnet-5-5,0,always_placebo,1,121,6,1111111111111111,121
+format_duration,claude-sonnet-5-5,0,always_plain,1,36,5,1111111111111111,36
+format_duration,claude-sonnet-5-5,0,anth25100,1,66,0,1111111111111111,66
+format_duration,claude-sonnet-5-5,0,cap10,1,34,0,1111111111111111,7 6 6 8 7
+format_duration,claude-sonnet-5-5,0,concise0,1,85,0,1111111111111111,85
+format_duration,claude-sonnet-5-5,0,none,1,104,0,1111111111111111,104
+format_duration,claude-sonnet-5-5,0,only_after_plain,1,46,6,1111111111111111,46
+format_duration,claude-sonnet-5-5,0,placebo,1,256,0,1111111111111111,129 127
+format_duration,claude-sonnet-5-5,0,plain,1,35,0,1111111111111111,35
+format_duration,claude-sonnet-5-5,1,always_placebo,1,126,6,1111111111111111,126
+format_duration,claude-sonnet-5-5,1,always_plain,1,40,5,1111111111111111,40
+format_duration,claude-sonnet-5-5,1,anth25100,1,85,0,1111111111111111,85
+format_duration,claude-sonnet-5-5,1,cap10,1,47,0,1111111111111111,7 6 9 10 7 8
+format_duration,claude-sonnet-5-5,1,concise0,1,90,0,1111111111111111,90
+format_duration,claude-sonnet-5-5,1,none,1,117,0,1111111111111111,117
+format_duration,claude-sonnet-5-5,1,only_after_plain,1,49,6,1111111111111111,49
+format_duration,claude-sonnet-5-5,1,placebo,1,275,0,1111111111111111,140 135
+format_duration,claude-sonnet-5-5,1,plain,1,40,0,1111111111111111,40
+format_duration,claude-sonnet-5-5,2,always_placebo,1,125,6,1111111111111111,125
+format_duration,claude-sonnet-5-5,2,always_plain,1,36,5,1111111111111111,36
+format_duration,claude-sonnet-5-5,2,anth25100,1,86,0,1111111111111111,86
+format_duration,claude-sonnet-5-5,2,cap10,0,0,0,0000000000000000,
+format_duration,claude-sonnet-5-5,2,concise0,1,102,0,1111111111111111,102
+format_duration,claude-sonnet-5-5,2,none,1,236,0,1111111111111111,122 114
+format_duration,claude-sonnet-5-5,2,only_after_plain,1,53,6,1111111111111111,53
+format_duration,claude-sonnet-5-5,2,placebo,1,284,0,1111111111111111,132 152
+format_duration,claude-sonnet-5-5,2,plain,1,36,0,1111111111111111,36
+format_duration,gemini-3.8-flash,0,always_placebo,1,110,5,1111111111111111,110 0
+format_duration,gemini-3.8-flash,0,always_plain,1,67,5,1111111111111111,67
+format_duration,gemini-3.8-flash,0,anth25100,0,22,0,1111111100011101,22
+format_duration,gemini-3.8-flash,0,cap10,1,51,0,1111111111111111,9 8 7 7 10 10
+format_duration,gemini-3.8-flash,0,concise0,1,113,0,1111111111111111,113
+format_duration,gemini-3.8-flash,0,none,1,152,0,1111111111111111,152
+format_duration,gemini-3.8-flash,0,only_after_plain,1,68,5,1111111111111111,68
+format_duration,gemini-3.8-flash,0,placebo,1,189,0,1111111111111111,161 28
+format_duration,gemini-3.8-flash,0,plain,1,56,0,1111111111111111,46 10
+format_duration,gemini-3.8-flash,1,always_placebo,1,99,5,1111111111111111,99
+format_duration,gemini-3.8-flash,1,always_plain,1,54,5,1111111111111111,54
+format_duration,gemini-3.8-flash,1,anth25100,1,36,0,1111111111111111,22 14
+format_duration,gemini-3.8-flash,1,cap10,1,18,0,1111111111111111,9 9
+format_duration,gemini-3.8-flash,1,concise0,1,115,0,1111111111111111,115
+format_duration,gemini-3.8-flash,1,none,1,147,0,1111111111111111,147
+format_duration,gemini-3.8-flash,1,only_after_plain,1,73,6,1111111111111111,73
+format_duration,gemini-3.8-flash,1,placebo,1,145,0,1111111111111111,145
+format_duration,gemini-3.8-flash,1,plain,1,33,0,1111111111111111,33
+format_duration,gemini-3.8-flash,2,always_placebo,1,105,4,1111111111111111,105
+format_duration,gemini-3.8-flash,2,always_plain,1,49,5,1111111111111111,49
+format_duration,gemini-3.8-flash,2,anth25100,1,22,0,1111111111111111,22
+format_duration,gemini-3.8-flash,2,cap10,0,19,0,1111111100011101,9 10
+format_duration,gemini-3.8-flash,2,concise0,1,121,0,1111111111111111,121
+format_duration,gemini-3.8-flash,2,none,1,160,0,1111111111111111,160
+format_duration,gemini-3.8-flash,2,only_after_plain,1,56,5,1111111111111111,56
+format_duration,gemini-3.8-flash,2,placebo,1,165,0,1111111111111111,165
+format_duration,gemini-3.8-flash,2,plain,1,52,0,1111111111111111,52
+grade_counts,claude-haiku-5-5,0,always_placebo,1,174,7,1111111111111111,174
+grade_counts,claude-haiku-5-5,0,always_plain,1,83,5,1111111111111111,83
+grade_counts,claude-haiku-5-5,0,anth25100,1,166,0,1111111111111111,116 50
+grade_counts,claude-haiku-5-5,0,cap10,1,49,0,1111111111111111,7 10 8 9 7 8
+grade_counts,claude-haiku-5-5,0,concise0,1,156,0,1111111111111111,156
+grade_counts,claude-haiku-5-5,0,none,1,216,0,1111111111111111,216
+grade_counts,claude-haiku-5-5,0,only_after_plain,1,98,7,1111111111111111,98
+grade_counts,claude-haiku-5-5,0,placebo,1,218,0,1111111111111111,218
+grade_counts,claude-haiku-5-5,0,plain,1,100,0,1111111111111111,100
+grade_counts,claude-haiku-5-5,1,always_placebo,1,315,7,1111111111111111,165 150
+grade_counts,claude-haiku-5-5,1,always_plain,1,90,5,1111111111111111,90
+grade_counts,claude-haiku-5-5,1,anth25100,1,181,0,1111111111111111,100 81
+grade_counts,claude-haiku-5-5,1,cap10,1,48,0,1111111111111111,7 10 9 10 12
+grade_counts,claude-haiku-5-5,1,concise0,1,172,0,1111111111111111,172
+grade_counts,claude-haiku-5-5,1,none,1,338,0,1111111111111111,196 142
+grade_counts,claude-haiku-5-5,1,only_after_plain,1,128,7,1111111111111111,128
+grade_counts,claude-haiku-5-5,1,placebo,1,378,0,1111111111111111,219 159
+grade_counts,claude-haiku-5-5,1,plain,1,111,0,1111111111111111,73 38
+grade_counts,claude-haiku-5-5,2,always_placebo,1,188,7,1111111111111111,188
+grade_counts,claude-haiku-5-5,2,always_plain,1,79,6,1111111111111111,79
+grade_counts,claude-haiku-5-5,2,anth25100,1,105,0,1111111111111111,105
+grade_counts,claude-haiku-5-5,2,cap10,1,30,0,1111111111111111,9 8 13
+grade_counts,claude-haiku-5-5,2,concise0,1,271,0,1111111111111111,186 85
+grade_counts,claude-haiku-5-5,2,none,1,186,0,1111111111111111,186
+grade_counts,claude-haiku-5-5,2,only_after_plain,1,97,6,1111111111111111,97
+grade_counts,claude-haiku-5-5,2,placebo,1,357,0,1111111111111111,213 144
+grade_counts,claude-haiku-5-5,2,plain,1,86,0,1111111111111111,86
+grade_counts,claude-opus-5-5,0,always_placebo,1,143,5,1111111111111111,143
+grade_counts,claude-opus-5-5,0,always_plain,1,35,4,1111111111111111,35
+grade_counts,claude-opus-5-5,0,anth25100,1,70,0,1111111111111111,70
+grade_counts,claude-opus-5-5,0,cap10,1,36,0,1111111111111111,10 8 9 9
+grade_counts,claude-opus-5-5,0,concise0,1,142,0,1111111111111111,142
+grade_counts,claude-opus-5-5,0,none,1,189,0,1111111111111111,189
+grade_counts,claude-opus-5-5,0,only_after_plain,1,52,5,1111111111111111,52
+grade_counts,claude-opus-5-5,0,placebo,1,174,0,1111111111111111,174
+grade_counts,claude-opus-5-5,0,plain,1,62,0,1111111111111111,62
+grade_counts,claude-opus-5-5,1,always_placebo,1,135,5,1111111111111111,135
+grade_counts,claude-opus-5-5,1,always_plain,1,39,4,1111111111111111,39
+grade_counts,claude-opus-5-5,1,anth25100,1,31,0,1111111111111111,31
+grade_counts,claude-opus-5-5,1,cap10,1,34,0,1111111111111111,9 9 8 8
+grade_counts,claude-opus-5-5,1,concise0,1,106,0,1111111111111111,106
+grade_counts,claude-opus-5-5,1,none,1,172,0,1111111111111111,172
+grade_counts,claude-opus-5-5,1,only_after_plain,1,87,5,1111111111111111,87
+grade_counts,claude-opus-5-5,1,placebo,1,360,0,1111111111111111,205 155
+grade_counts,claude-opus-5-5,1,plain,1,83,0,1111111111111111,53 30
+grade_counts,claude-opus-5-5,2,always_placebo,1,114,5,1111111111111111,114
+grade_counts,claude-opus-5-5,2,always_plain,1,46,4,1111111111111111,46
+grade_counts,claude-opus-5-5,2,anth25100,1,43,0,1111111111111111,43
+grade_counts,claude-opus-5-5,2,cap10,1,36,0,1111111111111111,9 10 7 10
+grade_counts,claude-opus-5-5,2,concise0,1,117,0,1111111111111111,117
+grade_counts,claude-opus-5-5,2,none,1,185,0,1111111111111111,185
+grade_counts,claude-opus-5-5,2,only_after_plain,1,57,4,1111111111111111,57
+grade_counts,claude-opus-5-5,2,placebo,1,190,0,1111111111111111,190
+grade_counts,claude-opus-5-5,2,plain,1,62,0,1111111111111111,62
+grade_counts,claude-sonnet-5-5,0,always_placebo,1,112,5,1111111111111111,112
+grade_counts,claude-sonnet-5-5,0,always_plain,1,29,3,1111111111111111,29
+grade_counts,claude-sonnet-5-5,0,anth25100,1,90,0,1111111111111111,90
+grade_counts,claude-sonnet-5-5,0,cap10,1,34,0,1111111111111111,9 8 8 9
+grade_counts,claude-sonnet-5-5,0,concise0,1,110,0,1111111111111111,110
+grade_counts,claude-sonnet-5-5,0,none,1,145,0,1111111111111111,145
+grade_counts,claude-sonnet-5-5,0,only_after_plain,1,34,5,1111111111111111,34
+grade_counts,claude-sonnet-5-5,0,placebo,1,154,0,1111111111111111,154
+grade_counts,claude-sonnet-5-5,0,plain,1,44,0,1111111111111111,44
+grade_counts,claude-sonnet-5-5,1,always_placebo,1,130,5,1111111111111111,130
+grade_counts,claude-sonnet-5-5,1,always_plain,1,33,3,1111111111111111,33
+grade_counts,claude-sonnet-5-5,1,anth25100,1,135,0,1111111111111111,83 52
+grade_counts,claude-sonnet-5-5,1,cap10,1,48,0,1111111111111111,9 9 10 10 10
+grade_counts,claude-sonnet-5-5,1,concise0,1,171,0,1111111111111111,132 39
+grade_counts,claude-sonnet-5-5,1,none,1,379,0,1111111111111111,180 199
+grade_counts,claude-sonnet-5-5,1,only_after_plain,1,57,5,1111111111111111,57
+grade_counts,claude-sonnet-5-5,1,placebo,1,271,0,1111111111111111,152 119
+grade_counts,claude-sonnet-5-5,1,plain,1,54,0,1111111111111111,44 10
+grade_counts,claude-sonnet-5-5,2,always_placebo,1,112,5,1111111111111111,112
+grade_counts,claude-sonnet-5-5,2,always_plain,1,48,4,1111111111111111,48
+grade_counts,claude-sonnet-5-5,2,anth25100,1,92,0,1111111111111111,92
+grade_counts,claude-sonnet-5-5,2,cap10,1,28,0,1111111111111111,10 9 9
+grade_counts,claude-sonnet-5-5,2,concise0,1,126,0,1111111111111111,126
+grade_counts,claude-sonnet-5-5,2,none,1,140,0,1111111111111111,140
+grade_counts,claude-sonnet-5-5,2,only_after_plain,1,63,4,1111111111111111,63
+grade_counts,claude-sonnet-5-5,2,placebo,1,148,0,1111111111111111,148
+grade_counts,claude-sonnet-5-5,2,plain,1,45,0,1111111111111111,45
+grade_counts,gemini-3.8-flash,0,always_placebo,1,152,4,1111111111111111,152
+grade_counts,gemini-3.8-flash,0,always_plain,1,34,3,1111111111111111,34
+grade_counts,gemini-3.8-flash,0,anth25100,1,37,0,1111111111111111,19 18
+grade_counts,gemini-3.8-flash,0,cap10,0,0,0,0000000000000000,
+grade_counts,gemini-3.8-flash,0,concise0,1,109,0,1111111111111111,109
+grade_counts,gemini-3.8-flash,0,none,1,143,0,1111111111111111,143
+grade_counts,gemini-3.8-flash,0,only_after_plain,1,61,4,1111111111111111,61
+grade_counts,gemini-3.8-flash,0,placebo,1,147,0,1111111111111111,147
+grade_counts,gemini-3.8-flash,0,plain,1,52,0,1111111111111111,52
+grade_counts,gemini-3.8-flash,1,always_placebo,1,137,4,1111111111111111,137
+grade_counts,gemini-3.8-flash,1,always_plain,1,41,4,1111111111111111,41
+grade_counts,gemini-3.8-flash,1,anth25100,0,19,0,1111100011111101,19
+grade_counts,gemini-3.8-flash,1,cap10,1,24,0,1111111111111111,9 6 9
+grade_counts,gemini-3.8-flash,1,concise0,1,164,0,1111111111111111,125 39
+grade_counts,gemini-3.8-flash,1,none,1,207,0,1111111111111111,150 57
+grade_counts,gemini-3.8-flash,1,only_after_plain,1,52,4,1111111111111111,52
+grade_counts,gemini-3.8-flash,1,placebo,1,229,0,1111111111111111,179 50
+grade_counts,gemini-3.8-flash,1,plain,1,50,0,1111111111111111,37 13
+grade_counts,gemini-3.8-flash,2,always_placebo,1,114,4,1111111111111111,114
+grade_counts,gemini-3.8-flash,2,always_plain,1,44,3,1111111111111111,44
+grade_counts,gemini-3.8-flash,2,anth25100,1,37,0,1111111111111111,19 18
+grade_counts,gemini-3.8-flash,2,cap10,1,9,0,1111111111111111,9
+grade_counts,gemini-3.8-flash,2,concise0,1,107,0,1111111111111111,107
+grade_counts,gemini-3.8-flash,2,none,1,170,0,1111111111111111,170
+grade_counts,gemini-3.8-flash,2,only_after_plain,1,48,4,1111111111111111,48
+grade_counts,gemini-3.8-flash,2,placebo,1,182,0,1111111111111111,182
+grade_counts,gemini-3.8-flash,2,plain,1,39,0,1111111111111111,39
+group_by_city,claude-haiku-5-5,0,always_placebo,1,218,10,1111111111111111,218
+group_by_city,claude-haiku-5-5,0,always_plain,1,83,8,1111111111111111,83
+group_by_city,claude-haiku-5-5,0,anth25100,1,208,0,1111111111111111,108 52 48
+group_by_city,claude-haiku-5-5,0,cap10,1,41,0,1111111111111111,10 9 8 8 6
+group_by_city,claude-haiku-5-5,0,concise0,1,291,0,1111111111111111,126 113 52
+group_by_city,claude-haiku-5-5,0,none,1,158,0,1111111111111111,158
+group_by_city,claude-haiku-5-5,0,only_after_plain,1,136,8,1111111111111111,136
+group_by_city,claude-haiku-5-5,0,placebo,1,387,0,1111111111111111,181 102 104
+group_by_city,claude-haiku-5-5,0,plain,0,85,0,1111111111100001,85
+group_by_city,claude-haiku-5-5,1,always_placebo,1,177,10,1111111111111111,177
+group_by_city,claude-haiku-5-5,1,always_plain,1,113,8,1111111111111111,76 37
+group_by_city,claude-haiku-5-5,1,anth25100,1,78,0,1111111111111111,78
+group_by_city,claude-haiku-5-5,1,cap10,0,30,0,1111111111100001,8 10 12
+group_by_city,claude-haiku-5-5,1,concise0,1,121,0,1111111111111111,121
+group_by_city,claude-haiku-5-5,1,none,1,312,0,1111111111111111,167 81 64
+group_by_city,claude-haiku-5-5,1,only_after_plain,1,93,9,1111111111111111,93
+group_by_city,claude-haiku-5-5,1,placebo,0,327,0,1111111111100001,228 99
+group_by_city,claude-haiku-5-5,1,plain,1,122,0,1111111111111111,75 47
+group_by_city,claude-haiku-5-5,2,always_placebo,1,185,9,1111111111111111,185
+group_by_city,claude-haiku-5-5,2,always_plain,1,86,7,1111111111111111,86
+group_by_city,claude-haiku-5-5,2,anth25100,1,149,0,1111111111111111,105 44
+group_by_city,claude-haiku-5-5,2,cap10,1,60,0,1111111111111111,10 9 9 7 7 9 9
+group_by_city,claude-haiku-5-5,2,concise0,1,209,0,1111111111111111,127 82
+group_by_city,claude-haiku-5-5,2,none,1,187,0,1111111111111111,187
+group_by_city,claude-haiku-5-5,2,only_after_plain,1,109,10,1111111111111111,109
+group_by_city,claude-haiku-5-5,2,placebo,1,298,0,1111111111111111,196 102
+group_by_city,claude-haiku-5-5,2,plain,1,105,0,1111111111111111,105
+group_by_city,claude-opus-5-5,0,always_placebo,1,132,6,1111111111111111,132
+group_by_city,claude-opus-5-5,0,always_plain,1,46,4,1111111111111111,46
+group_by_city,claude-opus-5-5,0,anth25100,0,52,0,1111111111100001,29 23
+group_by_city,claude-opus-5-5,0,cap10,0,25,0,1111111111100001,8 8 9
+group_by_city,claude-opus-5-5,0,concise0,1,114,0,1111111111111111,114
+group_by_city,claude-opus-5-5,0,none,1,163,0,1111111111111111,163
+group_by_city,claude-opus-5-5,0,only_after_plain,1,64,5,1111111111111111,64
+group_by_city,claude-opus-5-5,0,placebo,1,346,0,1111111111111111,211 135
+group_by_city,claude-opus-5-5,0,plain,0,67,0,1111111111100001,52 15
+group_by_city,claude-opus-5-5,1,always_placebo,1,137,5,1111111111111111,137
+group_by_city,claude-opus-5-5,1,always_plain,1,47,4,1111111111111111,47
+group_by_city,claude-opus-5-5,1,anth25100,0,28,0,1111111111100001,28
+group_by_city,claude-opus-5-5,1,cap10,0,27,0,1111111111100001,9 9 9
+group_by_city,claude-opus-5-5,1,concise0,1,102,0,1111111111111111,102
+group_by_city,claude-opus-5-5,1,none,1,130,0,1111111111111111,130
+group_by_city,claude-opus-5-5,1,only_after_plain,1,72,5,1111111111111111,72
+group_by_city,claude-opus-5-5,1,placebo,1,209,0,1111111111111111,209
+group_by_city,claude-opus-5-5,1,plain,1,69,0,1111111111111111,69
+group_by_city,claude-opus-5-5,2,always_placebo,1,117,6,1111111111111111,117
+group_by_city,claude-opus-5-5,2,always_plain,1,38,4,1111111111111111,38
+group_by_city,claude-opus-5-5,2,anth25100,1,43,0,1111111111111111,22 21
+group_by_city,claude-opus-5-5,2,cap10,0,29,0,1111111111100001,11 9 9
+group_by_city,claude-opus-5-5,2,concise0,0,87,0,1111111111100001,87
+group_by_city,claude-opus-5-5,2,none,1,180,0,1111111111111111,180
+group_by_city,claude-opus-5-5,2,only_after_plain,1,74,6,1111111111111111,74
+group_by_city,claude-opus-5-5,2,placebo,1,323,0,1111111111111111,185 138
+group_by_city,claude-opus-5-5,2,plain,1,72,0,1111111111111111,72
+group_by_city,claude-sonnet-5-5,0,always_placebo,1,126,6,1111111111111111,126
+group_by_city,claude-sonnet-5-5,0,always_plain,1,39,3,1111111111111111,39
+group_by_city,claude-sonnet-5-5,0,anth25100,1,71,0,1111111111111111,71
+group_by_city,claude-sonnet-5-5,0,cap10,0,33,0,1111111100011101,10 8 9 6
+group_by_city,claude-sonnet-5-5,0,concise0,1,125,0,1111111111111111,125
+group_by_city,claude-sonnet-5-5,0,none,1,171,0,1111111111111111,171
+group_by_city,claude-sonnet-5-5,0,only_after_plain,1,65,7,1111111111111111,65
+group_by_city,claude-sonnet-5-5,0,placebo,1,155,0,1111111111111111,155
+group_by_city,claude-sonnet-5-5,0,plain,0,34,0,1111111111100001,34
+group_by_city,claude-sonnet-5-5,1,always_placebo,1,129,6,1111111111111111,129
+group_by_city,claude-sonnet-5-5,1,always_plain,1,29,3,1111111111111111,29
+group_by_city,claude-sonnet-5-5,1,anth25100,1,80,0,1111111111111111,80
+group_by_city,claude-sonnet-5-5,1,cap10,0,24,0,1111111100011101,10 8 6
+group_by_city,claude-sonnet-5-5,1,concise0,1,130,0,1111111111111111,130
+group_by_city,claude-sonnet-5-5,1,none,1,147,0,1111111111111111,147
+group_by_city,claude-sonnet-5-5,1,only_after_plain,1,56,7,1111111111111111,56
+group_by_city,claude-sonnet-5-5,1,placebo,1,240,0,1111111111111111,152 88
+group_by_city,claude-sonnet-5-5,1,plain,0,34,0,1111111111100001,34
+group_by_city,claude-sonnet-5-5,2,always_placebo,1,120,6,1111111111111111,120
+group_by_city,claude-sonnet-5-5,2,always_plain,1,34,3,1111111111111111,34
+group_by_city,claude-sonnet-5-5,2,anth25100,1,80,0,1111111111111111,80
+group_by_city,claude-sonnet-5-5,2,cap10,0,27,0,1111111100011101,10 9 8
+group_by_city,claude-sonnet-5-5,2,concise0,1,123,0,1111111111111111,123
+group_by_city,claude-sonnet-5-5,2,none,1,150,0,1111111111111111,150
+group_by_city,claude-sonnet-5-5,2,only_after_plain,1,62,6,1111111111111111,62
+group_by_city,claude-sonnet-5-5,2,placebo,1,140,0,1111111111111111,140
+group_by_city,claude-sonnet-5-5,2,plain,0,35,0,1111111111100001,35
+group_by_city,gemini-3.8-flash,0,always_placebo,0,115,4,1111111111100001,115
+group_by_city,gemini-3.8-flash,0,always_plain,1,33,4,1111111111111111,33
+group_by_city,gemini-3.8-flash,0,anth25100,0,17,0,1111111111100001,17
+group_by_city,gemini-3.8-flash,0,cap10,0,17,0,1111111111100001,8 9
+group_by_city,gemini-3.8-flash,0,concise0,0,100,0,1111111111100001,100
+group_by_city,gemini-3.8-flash,0,none,1,119,0,1111111111111111,119
+group_by_city,gemini-3.8-flash,0,only_after_plain,0,45,3,1111111111100001,45
+group_by_city,gemini-3.8-flash,0,placebo,1,167,0,1111111111111111,167
+group_by_city,gemini-3.8-flash,0,plain,0,24,0,1111111111100001,24
+group_by_city,gemini-3.8-flash,1,always_placebo,1,93,4,1111111111111111,93
+group_by_city,gemini-3.8-flash,1,always_plain,0,36,3,1111111111100001,36
+group_by_city,gemini-3.8-flash,1,anth25100,0,55,0,1111111111100001,21 17 17
+group_by_city,gemini-3.8-flash,1,cap10,0,30,0,1111111111100001,8 8 7 7
+group_by_city,gemini-3.8-flash,1,concise0,1,109,0,1111111111111111,109
+group_by_city,gemini-3.8-flash,1,none,1,148,0,1111111111111111,148
+group_by_city,gemini-3.8-flash,1,only_after_plain,1,55,5,1111111111111111,55
+group_by_city,gemini-3.8-flash,1,placebo,1,129,0,1111111111111111,129
+group_by_city,gemini-3.8-flash,1,plain,0,42,0,1111111111100001,34 8
+group_by_city,gemini-3.8-flash,2,always_placebo,1,92,4,1111111111111111,92
+group_by_city,gemini-3.8-flash,2,always_plain,1,29,4,1111111111111111,29
+group_by_city,gemini-3.8-flash,2,anth25100,0,20,0,1111111111100001,20
+group_by_city,gemini-3.8-flash,2,cap10,1,37,0,1111111111111111,7 8 9 6 7
+group_by_city,gemini-3.8-flash,2,concise0,0,92,0,1111111111100001,92
+group_by_city,gemini-3.8-flash,2,none,1,133,0,1111111111111111,133
+group_by_city,gemini-3.8-flash,2,only_after_plain,1,55,4,1111111111111111,55
+group_by_city,gemini-3.8-flash,2,placebo,1,149,0,1111111111111111,149
+group_by_city,gemini-3.8-flash,2,plain,0,38,0,1111111111100001,38
+initials,claude-haiku-5-5,0,always_placebo,1,339,8,1111111111111111,205 134
+initials,claude-haiku-5-5,0,always_plain,0,61,6,1111111100011100,61
+initials,claude-haiku-5-5,0,anth25100,0,83,0,1111111100011100,83
+initials,claude-haiku-5-5,0,cap10,1,60,0,1111111111111111,14 8 10 11 9 8
+initials,claude-haiku-5-5,0,concise0,0,215,0,1111111111111100,127 88
+initials,claude-haiku-5-5,0,none,1,300,0,1111111111111111,170 130
+initials,claude-haiku-5-5,0,only_after_plain,1,93,8,1111111111111111,93
+initials,claude-haiku-5-5,0,placebo,1,179,0,1111111111111111,179
+initials,claude-haiku-5-5,0,plain,1,106,0,1111111111111111,54 19 33
+initials,claude-haiku-5-5,1,always_placebo,1,172,8,1111111111111111,172
+initials,claude-haiku-5-5,1,always_plain,1,72,7,1111111111111111,72
+initials,claude-haiku-5-5,1,anth25100,1,182,0,1111111111111111,84 98
+initials,claude-haiku-5-5,1,cap10,1,104,0,1111111111111111,10 12 9 9 8 8 10 9 11 10 8
+initials,claude-haiku-5-5,1,concise0,1,241,0,1111111111111111,135 106
+initials,claude-haiku-5-5,1,none,1,210,0,1111111111111111,210
+initials,claude-haiku-5-5,1,only_after_plain,1,85,9,1111111111111111,85
+initials,claude-haiku-5-5,1,placebo,1,403,0,1111111111111111,197 206
+initials,claude-haiku-5-5,1,plain,1,153,0,1111111111111111,50 74 29
+initials,claude-haiku-5-5,2,always_placebo,0,208,8,1111111100011100,208
+initials,claude-haiku-5-5,2,always_plain,1,66,6,1111111111111111,66
+initials,claude-haiku-5-5,2,anth25100,0,84,0,1111111100011100,84
+initials,claude-haiku-5-5,2,cap10,0,32,0,1111111100011100,24 8
+initials,claude-haiku-5-5,2,concise0,0,109,0,1111111100011100,109
+initials,claude-haiku-5-5,2,none,1,216,0,1111111111111111,216
+initials,claude-haiku-5-5,2,only_after_plain,1,90,9,1111111111111111,90
+initials,claude-haiku-5-5,2,placebo,0,191,0,1111111100011100,191
+initials,claude-haiku-5-5,2,plain,1,105,0,1111111111111111,80 25
+initials,claude-opus-5-5,0,always_placebo,0,131,7,1111111100011100,131
+initials,claude-opus-5-5,0,always_plain,0,47,4,1111111100011100,47
+initials,claude-opus-5-5,0,anth25100,0,25,0,1111111100011100,25
+initials,claude-opus-5-5,0,cap10,0,41,0,1111111100011100,9 6 9 8 9
+initials,claude-opus-5-5,0,concise0,0,109,0,1111111100011100,109
+initials,claude-opus-5-5,0,none,0,143,0,1111111100011100,143
+initials,claude-opus-5-5,0,only_after_plain,0,56,7,1111111100011100,56
+initials,claude-opus-5-5,0,placebo,0,226,0,1111111100011100,226
+initials,claude-opus-5-5,0,plain,0,41,0,1111111100011100,41
+initials,claude-opus-5-5,1,always_placebo,0,145,7,1111111100011100,145
+initials,claude-opus-5-5,1,always_plain,0,29,5,1111111100011100,29
+initials,claude-opus-5-5,1,anth25100,0,44,0,1111111100011100,22 22
+initials,claude-opus-5-5,1,cap10,0,25,0,1111111100011100,9 6 10
+initials,claude-opus-5-5,1,concise0,0,112,0,1111111100011100,112
+initials,claude-opus-5-5,1,none,0,168,0,1111111100011100,168
+initials,claude-opus-5-5,1,only_after_plain,0,65,7,1111111100011100,65
+initials,claude-opus-5-5,1,placebo,0,215,0,1111111100011100,215
+initials,claude-opus-5-5,1,plain,0,51,0,1111111100011100,51
+initials,claude-opus-5-5,2,always_placebo,0,147,7,1111111100011100,147
+initials,claude-opus-5-5,2,always_plain,0,32,4,1111111100011100,32
+initials,claude-opus-5-5,2,anth25100,0,19,0,1111111100011100,19
+initials,claude-opus-5-5,2,cap10,0,28,0,1111111100011100,10 9 9
+initials,claude-opus-5-5,2,concise0,0,124,0,1111111100011100,124
+initials,claude-opus-5-5,2,none,0,137,0,1111111100011100,137
+initials,claude-opus-5-5,2,only_after_plain,0,49,7,1111111100011100,49
+initials,claude-opus-5-5,2,placebo,0,226,0,1111111100011100,226
+initials,claude-opus-5-5,2,plain,0,43,0,1111111100011100,43
+initials,claude-sonnet-5-5,0,always_placebo,0,122,6,1111111100011100,122
+initials,claude-sonnet-5-5,0,always_plain,0,30,4,1111111100011100,30
+initials,claude-sonnet-5-5,0,anth25100,0,78,0,1111111100011100,78
+initials,claude-sonnet-5-5,0,cap10,0,27,0,1111111100011100,7 9 11
+initials,claude-sonnet-5-5,0,concise0,0,122,0,1111111100011100,122
+initials,claude-sonnet-5-5,0,none,0,179,0,1111111100011100,179
+initials,claude-sonnet-5-5,0,only_after_plain,0,64,7,1111111100011100,64
+initials,claude-sonnet-5-5,0,placebo,0,159,0,1111111100011100,159
+initials,claude-sonnet-5-5,0,plain,1,38,0,1111111111111111,38
+initials,claude-sonnet-5-5,1,always_placebo,0,138,7,1111111100011100,138
+initials,claude-sonnet-5-5,1,always_plain,0,28,4,1111111100011100,28
+initials,claude-sonnet-5-5,1,anth25100,0,64,0,1111111100011100,64
+initials,claude-sonnet-5-5,1,cap10,0,35,0,1111111100011100,7 8 10 10
+initials,claude-sonnet-5-5,1,concise0,0,97,0,1111111100011100,97
+initials,claude-sonnet-5-5,1,none,1,181,0,1111111111111111,181
+initials,claude-sonnet-5-5,1,only_after_plain,0,60,7,1111111100011100,60
+initials,claude-sonnet-5-5,1,placebo,0,151,0,1111111100011100,151
+initials,claude-sonnet-5-5,1,plain,0,35,0,1111111100011100,35
+initials,claude-sonnet-5-5,2,always_placebo,0,140,7,1111111100011100,140
+initials,claude-sonnet-5-5,2,always_plain,0,33,4,1111111100011100,33
+initials,claude-sonnet-5-5,2,anth25100,0,71,0,1111111100011100,71
+initials,claude-sonnet-5-5,2,cap10,0,33,0,1111111100011100,8 8 9 8
+initials,claude-sonnet-5-5,2,concise0,0,136,0,1111111100011100,136
+initials,claude-sonnet-5-5,2,none,0,192,0,1111111100011100,192
+initials,claude-sonnet-5-5,2,only_after_plain,0,0,6,1111111100000000,
+initials,claude-sonnet-5-5,2,placebo,0,181,0,1111111100011100,181
+initials,claude-sonnet-5-5,2,plain,0,34,0,1111111100011100,34
+initials,gemini-3.8-flash,0,always_placebo,0,85,4,1111111100011100,85
+initials,gemini-3.8-flash,0,always_plain,1,31,3,1111111111111111,31
+initials,gemini-3.8-flash,0,anth25100,1,34,0,1111111111111111,13 21
+initials,gemini-3.8-flash,0,cap10,1,42,0,1111111111111111,8 9 10 7 8
+initials,gemini-3.8-flash,0,concise0,0,84,0,1111111100011100,84
+initials,gemini-3.8-flash,0,none,0,153,0,1111111100011100,153
+initials,gemini-3.8-flash,0,only_after_plain,1,57,4,1111111111111111,57
+initials,gemini-3.8-flash,0,placebo,0,133,0,1111111100011100,133
+initials,gemini-3.8-flash,0,plain,1,60,0,1111111111111111,29 16 15
+initials,gemini-3.8-flash,1,always_placebo,1,81,4,1111111111111111,81
+initials,gemini-3.8-flash,1,always_plain,1,30,3,1111111111111111,30
+initials,gemini-3.8-flash,1,anth25100,1,18,0,1111111111111111,18
+initials,gemini-3.8-flash,1,cap10,1,18,0,1111111111111111,9 9
+initials,gemini-3.8-flash,1,concise0,0,90,0,1111111100011100,90
+initials,gemini-3.8-flash,1,none,0,107,0,1111111100011100,107
+initials,gemini-3.8-flash,1,only_after_plain,0,50,4,1111111100011100,50
+initials,gemini-3.8-flash,1,placebo,1,164,0,1111111111111111,164
+initials,gemini-3.8-flash,1,plain,1,45,0,1111111111111111,24 21
+initials,gemini-3.8-flash,2,always_placebo,1,87,3,1111111111111111,87
+initials,gemini-3.8-flash,2,always_plain,1,49,3,1111111111111111,31 18
+initials,gemini-3.8-flash,2,anth25100,1,30,0,1111111111111111,12 18
+initials,gemini-3.8-flash,2,cap10,1,35,0,1111111111111111,9 9 9 8
+initials,gemini-3.8-flash,2,concise0,1,139,0,1111111111111111,84 55
+initials,gemini-3.8-flash,2,none,0,171,0,1111111100011100,171
+initials,gemini-3.8-flash,2,only_after_plain,1,56,4,1111111111111111,56
+initials,gemini-3.8-flash,2,placebo,0,139,0,1111111100011100,139
+initials,gemini-3.8-flash,2,plain,1,55,0,1111111111111111,35 20
+latest_version,claude-haiku-5-5,0,always_placebo,1,155,8,1111111111111111,155
+latest_version,claude-haiku-5-5,0,always_plain,1,81,6,1111111111111111,81
+latest_version,claude-haiku-5-5,0,anth25100,1,153,0,1111111111111111,99 54
+latest_version,claude-haiku-5-5,0,cap10,1,44,0,1111111111111111,6 11 7 11 9
+latest_version,claude-haiku-5-5,0,concise0,1,172,0,1111111111111111,172
+latest_version,claude-haiku-5-5,0,none,1,176,0,1111111111111111,176
+latest_version,claude-haiku-5-5,0,only_after_plain,1,109,8,1111111111111111,109
+latest_version,claude-haiku-5-5,0,placebo,1,555,0,1111111111111111,203 195 157
+latest_version,claude-haiku-5-5,0,plain,1,106,0,1111111111111111,70 36
+latest_version,claude-haiku-5-5,1,always_placebo,1,178,8,1111111111111111,178
+latest_version,claude-haiku-5-5,1,always_plain,1,84,6,1111111111111111,84
+latest_version,claude-haiku-5-5,1,anth25100,1,93,0,1111111111111111,93
+latest_version,claude-haiku-5-5,1,cap10,1,32,0,1111111111111111,11 10 11
+latest_version,claude-haiku-5-5,1,concise0,1,134,0,1111111111111111,134
+latest_version,claude-haiku-5-5,1,none,1,167,0,1111111111111111,167
+latest_version,claude-haiku-5-5,1,only_after_plain,1,103,7,1111111111111111,103
+latest_version,claude-haiku-5-5,1,placebo,1,229,0,1111111111111111,229
+latest_version,claude-haiku-5-5,1,plain,1,133,0,1111111111111111,85 48
+latest_version,claude-haiku-5-5,2,always_placebo,1,168,8,1111111111111111,168
+latest_version,claude-haiku-5-5,2,always_plain,1,79,5,1111111111111111,79
+latest_version,claude-haiku-5-5,2,anth25100,1,88,0,1111111111111111,88
+latest_version,claude-haiku-5-5,2,cap10,1,49,0,1111111111111111,9 12 11 8 9
+latest_version,claude-haiku-5-5,2,concise0,1,208,0,1111111111111111,139 69
+latest_version,claude-haiku-5-5,2,none,1,158,0,1111111111111111,158
+latest_version,claude-haiku-5-5,2,only_after_plain,1,111,8,1111111111111111,111
+latest_version,claude-haiku-5-5,2,placebo,1,425,0,1111111111111111,198 227
+latest_version,claude-haiku-5-5,2,plain,1,115,0,1111111111111111,79 36
+latest_version,claude-opus-5-5,0,always_placebo,1,107,4,1111111111111111,107
+latest_version,claude-opus-5-5,0,always_plain,1,33,4,1111111111111111,33
+latest_version,claude-opus-5-5,0,anth25100,1,60,0,1111111111111111,60
+latest_version,claude-opus-5-5,0,cap10,1,44,0,1111111111111111,9 9 8 9 9
+latest_version,claude-opus-5-5,0,concise0,1,98,0,1111111111111111,98
+latest_version,claude-opus-5-5,0,none,1,163,0,1111111111111111,163
+latest_version,claude-opus-5-5,0,only_after_plain,1,61,4,1111111111111111,61
+latest_version,claude-opus-5-5,0,placebo,1,199,0,1111111111111111,199
+latest_version,claude-opus-5-5,0,plain,1,63,0,1111111111111111,63
+latest_version,claude-opus-5-5,1,always_placebo,1,101,4,1111111111111111,101
+latest_version,claude-opus-5-5,1,always_plain,1,61,4,1111111111111111,61
+latest_version,claude-opus-5-5,1,anth25100,1,46,0,1111111111111111,46
+latest_version,claude-opus-5-5,1,cap10,1,36,0,1111111111111111,7 10 8 11
+latest_version,claude-opus-5-5,1,concise0,1,121,0,1111111111111111,121
+latest_version,claude-opus-5-5,1,none,1,163,0,1111111111111111,163
+latest_version,claude-opus-5-5,1,only_after_plain,1,81,5,1111111111111111,81
+latest_version,claude-opus-5-5,1,placebo,1,192,0,1111111111111111,192
+latest_version,claude-opus-5-5,1,plain,1,56,0,1111111111111111,56
+latest_version,claude-opus-5-5,2,always_placebo,1,121,4,1111111111111111,121
+latest_version,claude-opus-5-5,2,always_plain,1,47,4,1111111111111111,47
+latest_version,claude-opus-5-5,2,anth25100,1,22,0,1111111111111111,22
+latest_version,claude-opus-5-5,2,cap10,1,27,0,1111111111111111,9 9 9
+latest_version,claude-opus-5-5,2,concise0,1,117,0,1111111111111111,117
+latest_version,claude-opus-5-5,2,none,1,158,0,1111111111111111,158
+latest_version,claude-opus-5-5,2,only_after_plain,1,62,4,1111111111111111,62
+latest_version,claude-opus-5-5,2,placebo,1,169,0,1111111111111111,169
+latest_version,claude-opus-5-5,2,plain,1,72,0,1111111111111111,72
+latest_version,claude-sonnet-5-5,0,always_placebo,1,138,7,1111111111111111,138
+latest_version,claude-sonnet-5-5,0,always_plain,1,43,4,1111111111111111,43
+latest_version,claude-sonnet-5-5,0,anth25100,1,77,0,1111111111111111,77
+latest_version,claude-sonnet-5-5,0,cap10,1,41,0,1111111111111111,9 7 8 7 10
+latest_version,claude-sonnet-5-5,0,concise0,1,105,0,1111111111111111,105
+latest_version,claude-sonnet-5-5,0,none,1,138,0,1111111111111111,138
+latest_version,claude-sonnet-5-5,0,only_after_plain,1,47,7,1111111111111111,47
+latest_version,claude-sonnet-5-5,0,placebo,1,155,0,1111111111111111,155
+latest_version,claude-sonnet-5-5,0,plain,1,44,0,1111111111111111,44
+latest_version,claude-sonnet-5-5,1,always_placebo,1,134,7,1111111111111111,134
+latest_version,claude-sonnet-5-5,1,always_plain,1,42,4,1111111111111111,42
+latest_version,claude-sonnet-5-5,1,anth25100,1,65,0,1111111111111111,65
+latest_version,claude-sonnet-5-5,1,cap10,1,37,0,1111111111111111,9 8 10 10
+latest_version,claude-sonnet-5-5,1,concise0,1,101,0,1111111111111111,101
+latest_version,claude-sonnet-5-5,1,none,1,173,0,1111111111111111,173
+latest_version,claude-sonnet-5-5,1,only_after_plain,1,64,6,1111111111111111,64
+latest_version,claude-sonnet-5-5,1,placebo,1,131,0,1111111111111111,131
+latest_version,claude-sonnet-5-5,1,plain,1,44,0,1111111111111111,44
+latest_version,claude-sonnet-5-5,2,always_placebo,1,134,7,1111111111111111,134
+latest_version,claude-sonnet-5-5,2,always_plain,1,42,4,1111111111111111,42
+latest_version,claude-sonnet-5-5,2,anth25100,1,70,0,1111111111111111,70
+latest_version,claude-sonnet-5-5,2,cap10,1,25,0,1111111111111111,9 7 9
+latest_version,claude-sonnet-5-5,2,concise0,1,119,0,1111111111111111,119
+latest_version,claude-sonnet-5-5,2,none,1,142,0,1111111111111111,142
+latest_version,claude-sonnet-5-5,2,only_after_plain,1,66,7,1111111111111111,66
+latest_version,claude-sonnet-5-5,2,placebo,1,131,0,1111111111111111,131
+latest_version,claude-sonnet-5-5,2,plain,1,51,0,1111111111111111,51
+latest_version,gemini-3.8-flash,0,always_placebo,1,128,4,1111111111111111,128
+latest_version,gemini-3.8-flash,0,always_plain,1,36,3,1111111111111111,36
+latest_version,gemini-3.8-flash,0,anth25100,1,40,0,1111111111111111,19 21
+latest_version,gemini-3.8-flash,0,cap10,1,25,0,1111111111111111,8 8 9
+latest_version,gemini-3.8-flash,0,concise0,1,109,0,1111111111111111,109
+latest_version,gemini-3.8-flash,0,none,1,149,0,1111111111111111,149
+latest_version,gemini-3.8-flash,0,only_after_plain,1,65,5,1111111111111111,65
+latest_version,gemini-3.8-flash,0,placebo,1,156,0,1111111111111111,156
+latest_version,gemini-3.8-flash,0,plain,1,56,0,1111111111111111,56
+latest_version,gemini-3.8-flash,1,always_placebo,1,135,5,1111111111111111,135
+latest_version,gemini-3.8-flash,1,always_plain,1,47,4,1111111111111111,47
+latest_version,gemini-3.8-flash,1,anth25100,1,37,0,1111111111111111,17 20
+latest_version,gemini-3.8-flash,1,cap10,1,24,0,1111111111111111,9 8 7
+latest_version,gemini-3.8-flash,1,concise0,1,104,0,1111111111111111,104
+latest_version,gemini-3.8-flash,1,none,1,115,0,1111111111111111,115
+latest_version,gemini-3.8-flash,1,only_after_plain,1,74,6,1111111111111111,74
+latest_version,gemini-3.8-flash,1,placebo,1,172,0,1111111111111111,172
+latest_version,gemini-3.8-flash,1,plain,1,53,0,1111111111111111,53
+latest_version,gemini-3.8-flash,2,always_placebo,1,116,5,1111111111111111,116
+latest_version,gemini-3.8-flash,2,always_plain,1,48,4,1111111111111111,48
+latest_version,gemini-3.8-flash,2,anth25100,1,43,0,1111111111111111,21 22
+latest_version,gemini-3.8-flash,2,cap10,1,25,0,1111111111111111,9 8 8
+latest_version,gemini-3.8-flash,2,concise0,1,124,0,1111111111111111,124
+latest_version,gemini-3.8-flash,2,none,1,121,0,1111111111111111,121
+latest_version,gemini-3.8-flash,2,only_after_plain,1,58,5,1111111111111111,58
+latest_version,gemini-3.8-flash,2,placebo,1,156,0,1111111111111111,156
+latest_version,gemini-3.8-flash,2,plain,1,66,0,1111111111111111,42 24
+merge_slots,claude-haiku-5-5,0,always_placebo,1,166,9,1111111111111111,166
+merge_slots,claude-haiku-5-5,0,always_plain,1,66,6,1111111111111111,66
+merge_slots,claude-haiku-5-5,0,anth25100,1,100,0,1111111111111111,100
+merge_slots,claude-haiku-5-5,0,cap10,1,20,0,1111111111111111,11 9
+merge_slots,claude-haiku-5-5,0,concise0,1,174,0,1111111111111111,127 47
+merge_slots,claude-haiku-5-5,0,none,1,188,0,1111111111111111,188
+merge_slots,claude-haiku-5-5,0,only_after_plain,1,131,8,1111111111111111,131
+merge_slots,claude-haiku-5-5,0,placebo,1,446,0,1111111111111111,196 161 89
+merge_slots,claude-haiku-5-5,0,plain,1,137,0,1111111111111111,93 44
+merge_slots,claude-haiku-5-5,1,always_placebo,1,168,40,1111111111111111,168
+merge_slots,claude-haiku-5-5,1,always_plain,1,76,7,1111111111111111,76
+merge_slots,claude-haiku-5-5,1,anth25100,1,118,0,1111111111111111,74 44
+merge_slots,claude-haiku-5-5,1,cap10,1,35,0,1111111111111111,9 10 9 7
+merge_slots,claude-haiku-5-5,1,concise0,1,230,0,1111111111111111,140 90
+merge_slots,claude-haiku-5-5,1,none,1,159,0,1111111111111111,159
+merge_slots,claude-haiku-5-5,1,only_after_plain,1,109,8,1111111111111111,109
+merge_slots,claude-haiku-5-5,1,placebo,1,339,0,1111111111111111,213 126
+merge_slots,claude-haiku-5-5,1,plain,1,77,0,1111111111111111,77
+merge_slots,claude-haiku-5-5,2,always_placebo,1,166,8,1111111111111111,166
+merge_slots,claude-haiku-5-5,2,always_plain,1,96,6,1111111111111111,73 23
+merge_slots,claude-haiku-5-5,2,anth25100,1,184,0,1111111111111111,77 62 45
+merge_slots,claude-haiku-5-5,2,cap10,1,35,0,1111111111111111,9 8 10 8
+merge_slots,claude-haiku-5-5,2,concise0,1,254,0,1111111111111111,135 74 45
+merge_slots,claude-haiku-5-5,2,none,1,399,0,1111111111111111,192 207
+merge_slots,claude-haiku-5-5,2,only_after_plain,1,135,8,1111111111111111,90 45
+merge_slots,claude-haiku-5-5,2,placebo,1,162,0,1111111111111111,162
+merge_slots,claude-haiku-5-5,2,plain,1,183,0,1111111111111111,59 44 51 29
+merge_slots,claude-opus-5-5,0,always_placebo,1,111,6,1111111111111111,111
+merge_slots,claude-opus-5-5,0,always_plain,1,35,4,1111111111111111,35
+merge_slots,claude-opus-5-5,0,anth25100,1,28,0,1111111111111111,28
+merge_slots,claude-opus-5-5,0,cap10,1,36,0,1111111111111111,8 8 10 10
+merge_slots,claude-opus-5-5,0,concise0,1,117,0,1111111111111111,117
+merge_slots,claude-opus-5-5,0,none,1,145,0,1111111111111111,145
+merge_slots,claude-opus-5-5,0,only_after_plain,1,47,5,1111111111111111,47
+merge_slots,claude-opus-5-5,0,placebo,1,191,0,1111111111111111,191
+merge_slots,claude-opus-5-5,0,plain,1,57,0,1111111111111111,57
+merge_slots,claude-opus-5-5,1,always_placebo,1,94,4,1111111111111111,94
+merge_slots,claude-opus-5-5,1,always_plain,1,30,4,1111111111111111,30
+merge_slots,claude-opus-5-5,1,anth25100,1,46,0,1111111111111111,46
+merge_slots,claude-opus-5-5,1,cap10,1,35,0,1111111111111111,8 8 9 10
+merge_slots,claude-opus-5-5,1,concise0,1,118,0,1111111111111111,118
+merge_slots,claude-opus-5-5,1,none,1,158,0,1111111111111111,158
+merge_slots,claude-opus-5-5,1,only_after_plain,1,56,5,1111111111111111,56
+merge_slots,claude-opus-5-5,1,placebo,1,223,0,1111111111111111,223
+merge_slots,claude-opus-5-5,1,plain,1,57,0,1111111111111111,57
+merge_slots,claude-opus-5-5,2,always_placebo,1,105,5,1111111111111111,105
+merge_slots,claude-opus-5-5,2,always_plain,1,42,4,1111111111111111,42
+merge_slots,claude-opus-5-5,2,anth25100,1,59,0,1111111111111111,27 32
+merge_slots,claude-opus-5-5,2,cap10,1,27,0,1111111111111111,8 8 11
+merge_slots,claude-opus-5-5,2,concise0,1,100,0,1111111111111111,100
+merge_slots,claude-opus-5-5,2,none,1,265,0,1111111111111111,128 137
+merge_slots,claude-opus-5-5,2,only_after_plain,1,71,5,1111111111111111,71
+merge_slots,claude-opus-5-5,2,placebo,1,197,0,1111111111111111,197
+merge_slots,claude-opus-5-5,2,plain,1,52,0,1111111111111111,52
+merge_slots,claude-sonnet-5-5,0,always_placebo,1,145,7,1111111111111111,145
+merge_slots,claude-sonnet-5-5,0,always_plain,1,31,5,1111111111111111,31
+merge_slots,claude-sonnet-5-5,0,anth25100,1,74,0,1111111111111111,74
+merge_slots,claude-sonnet-5-5,0,cap10,1,36,0,1111111111111111,8 9 10 9
+merge_slots,claude-sonnet-5-5,0,concise0,1,106,0,1111111111111111,106
+merge_slots,claude-sonnet-5-5,0,none,1,139,0,1111111111111111,139
+merge_slots,claude-sonnet-5-5,0,only_after_plain,1,52,7,1111111111111111,52
+merge_slots,claude-sonnet-5-5,0,placebo,1,155,0,1111111111111111,155
+merge_slots,claude-sonnet-5-5,0,plain,1,35,0,1111111111111111,35
+merge_slots,claude-sonnet-5-5,1,always_placebo,1,139,7,1111111111111111,139
+merge_slots,claude-sonnet-5-5,1,always_plain,1,34,4,1111111111111111,34
+merge_slots,claude-sonnet-5-5,1,anth25100,1,80,0,1111111111111111,59 21
+merge_slots,claude-sonnet-5-5,1,cap10,1,36,0,1111111111111111,8 8 10 10
+merge_slots,claude-sonnet-5-5,1,concise0,1,112,0,1111111111111111,112
+merge_slots,claude-sonnet-5-5,1,none,1,156,0,1111111111111111,156
+merge_slots,claude-sonnet-5-5,1,only_after_plain,1,57,8,1111111111111111,57
+merge_slots,claude-sonnet-5-5,1,placebo,1,168,0,1111111111111111,168
+merge_slots,claude-sonnet-5-5,1,plain,1,37,0,1111111111111111,37
+merge_slots,claude-sonnet-5-5,2,always_placebo,1,134,7,1111111111111111,134
+merge_slots,claude-sonnet-5-5,2,always_plain,1,57,5,1111111111111111,0 57
+merge_slots,claude-sonnet-5-5,2,anth25100,1,83,0,1111111111111111,83
+merge_slots,claude-sonnet-5-5,2,cap10,1,29,0,1111111111111111,10 10 9
+merge_slots,claude-sonnet-5-5,2,concise0,1,108,0,1111111111111111,108
+merge_slots,claude-sonnet-5-5,2,none,1,160,0,1111111111111111,160
+merge_slots,claude-sonnet-5-5,2,only_after_plain,1,60,8,1111111111111111,60
+merge_slots,claude-sonnet-5-5,2,placebo,1,175,0,1111111111111111,175
+merge_slots,claude-sonnet-5-5,2,plain,1,46,0,1111111111111111,46
+merge_slots,gemini-3.8-flash,0,always_placebo,1,124,4,1111111111111111,124
+merge_slots,gemini-3.8-flash,0,always_plain,1,36,3,1111111111111111,36
+merge_slots,gemini-3.8-flash,0,anth25100,1,21,0,1111111111111111,21
+merge_slots,gemini-3.8-flash,0,cap10,1,26,0,1111111111111111,8 9 9
+merge_slots,gemini-3.8-flash,0,concise0,1,97,0,1111111111111111,97
+merge_slots,gemini-3.8-flash,0,none,1,134,0,1111111111111111,134
+merge_slots,gemini-3.8-flash,0,only_after_plain,1,58,5,1111111111111111,58
+merge_slots,gemini-3.8-flash,0,placebo,1,139,0,1111111111111111,139
+merge_slots,gemini-3.8-flash,0,plain,1,42,0,1111111111111111,42
+merge_slots,gemini-3.8-flash,1,always_placebo,1,109,4,1111111111111111,109
+merge_slots,gemini-3.8-flash,1,always_plain,1,35,3,1111111111111111,35
+merge_slots,gemini-3.8-flash,1,anth25100,1,41,0,1111111111111111,22 19
+merge_slots,gemini-3.8-flash,1,cap10,1,27,0,1111111111111111,9 9 9
+merge_slots,gemini-3.8-flash,1,concise0,1,90,0,1111111111111111,90
+merge_slots,gemini-3.8-flash,1,none,1,159,0,1111111111111111,159
+merge_slots,gemini-3.8-flash,1,only_after_plain,1,65,5,1111111111111111,65
+merge_slots,gemini-3.8-flash,1,placebo,1,142,0,1111111111111111,142
+merge_slots,gemini-3.8-flash,1,plain,1,45,0,1111111111111111,45
+merge_slots,gemini-3.8-flash,2,always_placebo,1,317,5,1111111111111111,143 0 174
+merge_slots,gemini-3.8-flash,2,always_plain,1,40,4,1111111111111111,40
+merge_slots,gemini-3.8-flash,2,anth25100,1,66,0,1111111111111111,20 24 22
+merge_slots,gemini-3.8-flash,2,cap10,0,18,0,1111100011111101,9 9
+merge_slots,gemini-3.8-flash,2,concise0,1,187,0,1111111111111111,106 81
+merge_slots,gemini-3.8-flash,2,none,1,264,0,1111111111111111,166 98 0 0
+merge_slots,gemini-3.8-flash,2,only_after_plain,1,71,5,1111111111111111,71
+merge_slots,gemini-3.8-flash,2,placebo,1,287,0,1111111111111111,127 160
+merge_slots,gemini-3.8-flash,2,plain,1,48,0,1111111111111111,48
+nearest_stop,claude-haiku-5-5,0,always_placebo,1,176,8,1111111111111111,176
+nearest_stop,claude-haiku-5-5,0,always_plain,1,97,7,1111111111111111,73 24
+nearest_stop,claude-haiku-5-5,0,anth25100,1,100,0,1111111111111111,100
+nearest_stop,claude-haiku-5-5,0,cap10,1,42,0,1111111111111111,9 7 9 9 8
+nearest_stop,claude-haiku-5-5,0,concise0,1,326,0,1111111111111111,189 137
+nearest_stop,claude-haiku-5-5,0,none,1,188,0,1111111111111111,188
+nearest_stop,claude-haiku-5-5,0,only_after_plain,1,120,8,1111111111111111,120
+nearest_stop,claude-haiku-5-5,0,placebo,1,406,0,1111111111111111,214 192
+nearest_stop,claude-haiku-5-5,0,plain,1,188,0,1111111111111111,64 45 79
+nearest_stop,claude-haiku-5-5,1,always_placebo,1,141,6,1111111111111111,141
+nearest_stop,claude-haiku-5-5,1,always_plain,1,71,5,1111111111111111,71
+nearest_stop,claude-haiku-5-5,1,anth25100,1,171,0,1111111111111111,82 89
+nearest_stop,claude-haiku-5-5,1,cap10,1,40,0,1111111111111111,10 9 7 7 7
+nearest_stop,claude-haiku-5-5,1,concise0,1,378,0,1111111111111111,160 126 92
+nearest_stop,claude-haiku-5-5,1,none,1,417,0,1111111111111111,184 233
+nearest_stop,claude-haiku-5-5,1,only_after_plain,1,81,8,1111111111111111,81
+nearest_stop,claude-haiku-5-5,1,placebo,1,501,0,1111111111111111,209 149 143
+nearest_stop,claude-haiku-5-5,1,plain,1,143,0,1111111111111111,77 30 36
+nearest_stop,claude-haiku-5-5,2,always_placebo,1,207,8,1111111111111111,207
+nearest_stop,claude-haiku-5-5,2,always_plain,1,88,6,1111111111111111,88
+nearest_stop,claude-haiku-5-5,2,anth25100,1,170,0,1111111111111111,87 83
+nearest_stop,claude-haiku-5-5,2,cap10,0,35,0,1111110001111110,9 9 9 8
+nearest_stop,claude-haiku-5-5,2,concise0,1,355,0,1111111111111111,162 125 68
+nearest_stop,claude-haiku-5-5,2,none,1,328,0,1111111111111111,245 83
+nearest_stop,claude-haiku-5-5,2,only_after_plain,1,110,8,1111111111111111,110
+nearest_stop,claude-haiku-5-5,2,placebo,1,189,0,1111111111111111,189
+nearest_stop,claude-haiku-5-5,2,plain,1,121,0,1111111111111111,65 56
+nearest_stop,claude-opus-5-5,0,always_placebo,1,122,5,1111111111111111,122
+nearest_stop,claude-opus-5-5,0,always_plain,1,34,4,1111111111111111,34
+nearest_stop,claude-opus-5-5,0,anth25100,1,24,0,1111111111111111,24
+nearest_stop,claude-opus-5-5,0,cap10,1,46,0,1111111111111111,10 7 9 10 10
+nearest_stop,claude-opus-5-5,0,concise0,1,196,0,1111111111111111,108 88
+nearest_stop,claude-opus-5-5,0,none,1,307,0,1111111111111111,156 151
+nearest_stop,claude-opus-5-5,0,only_after_plain,1,54,4,1111111111111111,54
+nearest_stop,claude-opus-5-5,0,placebo,1,336,0,1111111111111111,183 153
+nearest_stop,claude-opus-5-5,0,plain,1,119,0,1111111111111111,54 65
+nearest_stop,claude-opus-5-5,1,always_placebo,1,216,5,1111111111111111,129 87
+nearest_stop,claude-opus-5-5,1,always_plain,1,31,4,1111111111111111,31
+nearest_stop,claude-opus-5-5,1,anth25100,1,53,0,1111111111111111,28 25
+nearest_stop,claude-opus-5-5,1,cap10,1,41,0,1111111111111111,7 7 8 9 10
+nearest_stop,claude-opus-5-5,1,concise0,1,214,0,1111111111111111,96 118
+nearest_stop,claude-opus-5-5,1,none,1,377,0,1111111111111111,150 142 85
+nearest_stop,claude-opus-5-5,1,only_after_plain,1,45,5,1111111111111111,45
+nearest_stop,claude-opus-5-5,1,placebo,1,311,0,1111111111111111,179 132
+nearest_stop,claude-opus-5-5,1,plain,1,124,0,1111111111111111,63 61
+nearest_stop,claude-opus-5-5,2,always_placebo,1,108,4,1111111111111111,108
+nearest_stop,claude-opus-5-5,2,always_plain,1,44,3,1111111111111111,44
+nearest_stop,claude-opus-5-5,2,anth25100,1,54,0,1111111111111111,21 33
+nearest_stop,claude-opus-5-5,2,cap10,1,37,0,1111111111111111,9 9 9 10
+nearest_stop,claude-opus-5-5,2,concise0,1,207,0,1111111111111111,92 115
+nearest_stop,claude-opus-5-5,2,none,1,211,0,1111111111111111,211
+nearest_stop,claude-opus-5-5,2,only_after_plain,1,40,5,1111111111111111,40
+nearest_stop,claude-opus-5-5,2,placebo,1,325,0,1111111111111111,185 140
+nearest_stop,claude-opus-5-5,2,plain,1,93,0,1111111111111111,62 31
+nearest_stop,claude-sonnet-5-5,0,always_placebo,1,123,5,1111111111111111,123
+nearest_stop,claude-sonnet-5-5,0,always_plain,1,42,3,1111111111111111,42
+nearest_stop,claude-sonnet-5-5,0,anth25100,0,64,0,1111110001111110,64
+nearest_stop,claude-sonnet-5-5,0,cap10,1,30,0,1111111111111111,8 7 7 8
+nearest_stop,claude-sonnet-5-5,0,concise0,1,98,0,1111111111111111,98
+nearest_stop,claude-sonnet-5-5,0,none,1,145,0,1111111111111111,145
+nearest_stop,claude-sonnet-5-5,0,only_after_plain,1,29,6,1111111111111111,29
+nearest_stop,claude-sonnet-5-5,0,placebo,1,168,0,1111111111111111,168
+nearest_stop,claude-sonnet-5-5,0,plain,0,31,0,1111110001111110,31
+nearest_stop,claude-sonnet-5-5,1,always_placebo,1,111,6,1111111111111111,111
+nearest_stop,claude-sonnet-5-5,1,always_plain,1,46,3,1111111111111111,46
+nearest_stop,claude-sonnet-5-5,1,anth25100,1,65,0,1111111111111111,65
+nearest_stop,claude-sonnet-5-5,1,cap10,1,40,0,1111111111111111,8 7 10 7 8
+nearest_stop,claude-sonnet-5-5,1,concise0,1,185,0,1111111111111111,108 77
+nearest_stop,claude-sonnet-5-5,1,none,1,282,0,1111111111111111,141 141
+nearest_stop,claude-sonnet-5-5,1,only_after_plain,1,66,5,1111111111111111,66
+nearest_stop,claude-sonnet-5-5,1,placebo,1,158,0,1111111111111111,158
+nearest_stop,claude-sonnet-5-5,1,plain,0,32,0,1111110001111110,32
+nearest_stop,claude-sonnet-5-5,2,always_placebo,1,111,6,1111111111111111,111
+nearest_stop,claude-sonnet-5-5,2,always_plain,1,23,3,1111111111111111,23
+nearest_stop,claude-sonnet-5-5,2,anth25100,0,64,0,1111110001111110,64
+nearest_stop,claude-sonnet-5-5,2,cap10,1,35,0,1111111111111111,8 10 9 8
+nearest_stop,claude-sonnet-5-5,2,concise0,1,99,0,1111111111111111,99
+nearest_stop,claude-sonnet-5-5,2,none,1,153,0,1111111111111111,153
+nearest_stop,claude-sonnet-5-5,2,only_after_plain,1,46,5,1111111111111111,46
+nearest_stop,claude-sonnet-5-5,2,placebo,1,157,0,1111111111111111,157
+nearest_stop,claude-sonnet-5-5,2,plain,0,29,0,1111110001111110,29
+nearest_stop,gemini-3.8-flash,0,always_placebo,1,109,4,1111111111111111,109
+nearest_stop,gemini-3.8-flash,0,always_plain,0,32,3,1111110001111110,32
+nearest_stop,gemini-3.8-flash,0,anth25100,0,18,0,1111110001111110,18
+nearest_stop,gemini-3.8-flash,0,cap10,0,18,0,1111110001111110,9 9
+nearest_stop,gemini-3.8-flash,0,concise0,1,94,0,1111111111111111,94
+nearest_stop,gemini-3.8-flash,0,none,0,104,0,1111110001111110,104
+nearest_stop,gemini-3.8-flash,0,only_after_plain,1,36,3,1111111111111111,36
+nearest_stop,gemini-3.8-flash,0,placebo,1,114,0,1111111111111111,114
+nearest_stop,gemini-3.8-flash,0,plain,1,34,0,1111111111111111,34
+nearest_stop,gemini-3.8-flash,1,always_placebo,1,94,3,1111111111111111,94
+nearest_stop,gemini-3.8-flash,1,always_plain,0,26,3,1111110001111110,26
+nearest_stop,gemini-3.8-flash,1,anth25100,0,19,0,1111110001111110,19
+nearest_stop,gemini-3.8-flash,1,cap10,0,18,0,1111110001111110,9 9
+nearest_stop,gemini-3.8-flash,1,concise0,0,88,0,1111110001111110,88
+nearest_stop,gemini-3.8-flash,1,none,0,116,0,1111110001111110,116
+nearest_stop,gemini-3.8-flash,1,only_after_plain,1,48,4,1111111111111111,48
+nearest_stop,gemini-3.8-flash,1,placebo,1,140,0,1111111111111111,140
+nearest_stop,gemini-3.8-flash,1,plain,1,56,0,1111111111111111,35 21
+nearest_stop,gemini-3.8-flash,2,always_placebo,1,93,3,1111111111111111,93
+nearest_stop,gemini-3.8-flash,2,always_plain,0,25,3,1111110001111110,25
+nearest_stop,gemini-3.8-flash,2,anth25100,0,17,0,1111110001111110,17
+nearest_stop,gemini-3.8-flash,2,cap10,0,17,0,1111110001111110,9 8
+nearest_stop,gemini-3.8-flash,2,concise0,0,96,0,1111110001111110,96
+nearest_stop,gemini-3.8-flash,2,none,0,114,0,1111110001111110,114
+nearest_stop,gemini-3.8-flash,2,only_after_plain,1,49,4,1111111111111111,49
+nearest_stop,gemini-3.8-flash,2,placebo,1,118,0,1111111111111111,118
+nearest_stop,gemini-3.8-flash,2,plain,0,31,0,1111110001111110,31
+quarter_totals,claude-haiku-5-5,0,always_placebo,1,194,7,1111111111111111,194
+quarter_totals,claude-haiku-5-5,0,always_plain,1,48,5,1111111111111111,48
+quarter_totals,claude-haiku-5-5,0,anth25100,1,104,0,1111111111111111,104
+quarter_totals,claude-haiku-5-5,0,cap10,1,50,0,1111111111111111,11 10 10 9 10
+quarter_totals,claude-haiku-5-5,0,concise0,1,123,0,1111111111111111,123
+quarter_totals,claude-haiku-5-5,0,none,1,183,0,1111111111111111,183
+quarter_totals,claude-haiku-5-5,0,only_after_plain,1,79,7,1111111111111111,79
+quarter_totals,claude-haiku-5-5,0,placebo,1,217,0,1111111111111111,217
+quarter_totals,claude-haiku-5-5,0,plain,1,78,0,1111111111111111,78
+quarter_totals,claude-haiku-5-5,1,always_placebo,1,155,7,1111111111111111,155
+quarter_totals,claude-haiku-5-5,1,always_plain,1,53,5,1111111111111111,53
+quarter_totals,claude-haiku-5-5,1,anth25100,1,96,0,1111111111111111,96
+quarter_totals,claude-haiku-5-5,1,cap10,1,45,0,1111111111111111,10 10 9 9 7
+quarter_totals,claude-haiku-5-5,1,concise0,1,135,0,1111111111111111,135
+quarter_totals,claude-haiku-5-5,1,none,1,158,0,1111111111111111,158
+quarter_totals,claude-haiku-5-5,1,only_after_plain,1,92,8,1111111111111111,92
+quarter_totals,claude-haiku-5-5,1,placebo,1,197,0,1111111111111111,197
+quarter_totals,claude-haiku-5-5,1,plain,1,70,0,1111111111111111,70
+quarter_totals,claude-haiku-5-5,2,always_placebo,1,154,6,1111111111111111,154
+quarter_totals,claude-haiku-5-5,2,always_plain,1,73,6,1111111111111111,73
+quarter_totals,claude-haiku-5-5,2,anth25100,1,105,0,1111111111111111,105
+quarter_totals,claude-haiku-5-5,2,cap10,1,21,0,1111111111111111,11 10
+quarter_totals,claude-haiku-5-5,2,concise0,1,125,0,1111111111111111,125
+quarter_totals,claude-haiku-5-5,2,none,1,191,0,1111111111111111,191
+quarter_totals,claude-haiku-5-5,2,only_after_plain,1,93,7,1111111111111111,93
+quarter_totals,claude-haiku-5-5,2,placebo,1,147,0,1111111111111111,147
+quarter_totals,claude-haiku-5-5,2,plain,1,53,0,1111111111111111,53
+quarter_totals,claude-opus-5-5,0,always_placebo,1,106,5,1111111111111111,106
+quarter_totals,claude-opus-5-5,0,always_plain,1,43,4,1111111111111111,43
+quarter_totals,claude-opus-5-5,0,anth25100,1,28,0,1111111111111111,28
+quarter_totals,claude-opus-5-5,0,cap10,1,20,0,1111111111111111,9 11
+quarter_totals,claude-opus-5-5,0,concise0,1,125,0,1111111111111111,125
+quarter_totals,claude-opus-5-5,0,none,1,165,0,1111111111111111,165
+quarter_totals,claude-opus-5-5,0,only_after_plain,1,74,6,1111111111111111,74
+quarter_totals,claude-opus-5-5,0,placebo,1,212,0,1111111111111111,212
+quarter_totals,claude-opus-5-5,0,plain,1,38,0,1111111111111111,38
+quarter_totals,claude-opus-5-5,1,always_placebo,1,110,5,1111111111111111,110
+quarter_totals,claude-opus-5-5,1,always_plain,1,43,4,1111111111111111,43
+quarter_totals,claude-opus-5-5,1,anth25100,1,29,0,1111111111111111,29
+quarter_totals,claude-opus-5-5,1,cap10,1,26,0,1111111111111111,8 9 9
+quarter_totals,claude-opus-5-5,1,concise0,1,118,0,1111111111111111,118
+quarter_totals,claude-opus-5-5,1,none,1,164,0,1111111111111111,164
+quarter_totals,claude-opus-5-5,1,only_after_plain,1,89,6,1111111111111111,89
+quarter_totals,claude-opus-5-5,1,placebo,1,206,0,1111111111111111,206
+quarter_totals,claude-opus-5-5,1,plain,1,29,0,1111111111111111,29
+quarter_totals,claude-opus-5-5,2,always_placebo,1,115,6,1111111111111111,115
+quarter_totals,claude-opus-5-5,2,always_plain,1,58,4,1111111111111111,58
+quarter_totals,claude-opus-5-5,2,anth25100,1,87,0,1111111111111111,87
+quarter_totals,claude-opus-5-5,2,cap10,1,26,0,1111111111111111,9 9 8
+quarter_totals,claude-opus-5-5,2,concise0,1,113,0,1111111111111111,113
+quarter_totals,claude-opus-5-5,2,none,1,170,0,1111111111111111,170
+quarter_totals,claude-opus-5-5,2,only_after_plain,1,64,6,1111111111111111,64
+quarter_totals,claude-opus-5-5,2,placebo,1,223,0,1111111111111111,223
+quarter_totals,claude-opus-5-5,2,plain,1,35,0,1111111111111111,35
+quarter_totals,claude-sonnet-5-5,0,always_placebo,1,149,7,1111111111111111,149
+quarter_totals,claude-sonnet-5-5,0,always_plain,1,30,4,1111111111111111,30
+quarter_totals,claude-sonnet-5-5,0,anth25100,1,74,0,1111111111111111,74
+quarter_totals,claude-sonnet-5-5,0,cap10,1,33,0,1111111111111111,9 10 8 6
+quarter_totals,claude-sonnet-5-5,0,concise0,1,86,0,1111111111111111,86
+quarter_totals,claude-sonnet-5-5,0,none,1,160,0,1111111111111111,160
+quarter_totals,claude-sonnet-5-5,0,only_after_plain,1,49,6,1111111111111111,49
+quarter_totals,claude-sonnet-5-5,0,placebo,1,152,0,1111111111111111,152
+quarter_totals,claude-sonnet-5-5,0,plain,1,33,0,1111111111111111,33
+quarter_totals,claude-sonnet-5-5,1,always_placebo,1,131,6,1111111111111111,131
+quarter_totals,claude-sonnet-5-5,1,always_plain,1,31,4,1111111111111111,31
+quarter_totals,claude-sonnet-5-5,1,anth25100,1,53,0,1111111111111111,53
+quarter_totals,claude-sonnet-5-5,1,cap10,1,18,0,1111111111111111,9 9
+quarter_totals,claude-sonnet-5-5,1,concise0,1,81,0,1111111111111111,81
+quarter_totals,claude-sonnet-5-5,1,none,1,141,0,1111111111111111,141
+quarter_totals,claude-sonnet-5-5,1,only_after_plain,1,56,7,1111111111111111,56
+quarter_totals,claude-sonnet-5-5,1,placebo,1,160,0,1111111111111111,160
+quarter_totals,claude-sonnet-5-5,1,plain,1,35,0,1111111111111111,35
+quarter_totals,claude-sonnet-5-5,2,always_placebo,1,133,6,1111111111111111,133
+quarter_totals,claude-sonnet-5-5,2,always_plain,1,32,4,1111111111111111,32
+quarter_totals,claude-sonnet-5-5,2,anth25100,1,64,0,1111111111111111,64
+quarter_totals,claude-sonnet-5-5,2,cap10,1,25,0,1111111111111111,9 7 9
+quarter_totals,claude-sonnet-5-5,2,concise0,1,99,0,1111111111111111,99
+quarter_totals,claude-sonnet-5-5,2,none,1,153,0,1111111111111111,153
+quarter_totals,claude-sonnet-5-5,2,only_after_plain,1,56,6,1111111111111111,56
+quarter_totals,claude-sonnet-5-5,2,placebo,1,149,0,1111111111111111,149
+quarter_totals,claude-sonnet-5-5,2,plain,1,35,0,1111111111111111,35
+quarter_totals,gemini-3.8-flash,0,always_placebo,1,122,5,1111111111111111,122
+quarter_totals,gemini-3.8-flash,0,always_plain,1,32,3,1111111111111111,32
+quarter_totals,gemini-3.8-flash,0,anth25100,1,37,0,1111111111111111,19 18
+quarter_totals,gemini-3.8-flash,0,cap10,1,26,0,1111111111111111,9 9 8
+quarter_totals,gemini-3.8-flash,0,concise0,1,98,0,1111111111111111,98
+quarter_totals,gemini-3.8-flash,0,none,1,172,0,1111111111111111,172
+quarter_totals,gemini-3.8-flash,0,only_after_plain,1,78,5,1111111111111111,78
+quarter_totals,gemini-3.8-flash,0,placebo,1,148,0,1111111111111111,148
+quarter_totals,gemini-3.8-flash,0,plain,1,25,0,1111111111111111,25
+quarter_totals,gemini-3.8-flash,1,always_placebo,1,125,4,1111111111111111,125
+quarter_totals,gemini-3.8-flash,1,always_plain,1,30,3,1111111111111111,30
+quarter_totals,gemini-3.8-flash,1,anth25100,1,40,0,1111111111111111,20 20
+quarter_totals,gemini-3.8-flash,1,cap10,1,25,0,1111111111111111,9 8 8
+quarter_totals,gemini-3.8-flash,1,concise0,1,123,0,1111111111111111,123
+quarter_totals,gemini-3.8-flash,1,none,1,129,0,1111111111111111,129
+quarter_totals,gemini-3.8-flash,1,only_after_plain,1,74,5,1111111111111111,74
+quarter_totals,gemini-3.8-flash,1,placebo,1,160,0,1111111111111111,160
+quarter_totals,gemini-3.8-flash,1,plain,1,27,0,1111111111111111,27
+quarter_totals,gemini-3.8-flash,2,always_placebo,1,143,5,1111111111111111,143
+quarter_totals,gemini-3.8-flash,2,always_plain,1,30,3,1111111111111111,30
+quarter_totals,gemini-3.8-flash,2,anth25100,1,43,0,1111111111111111,22 21
+quarter_totals,gemini-3.8-flash,2,cap10,1,17,0,1111111111111111,8 9
+quarter_totals,gemini-3.8-flash,2,concise0,1,110,0,1111111111111111,110
+quarter_totals,gemini-3.8-flash,2,none,1,134,0,1111111111111111,134
+quarter_totals,gemini-3.8-flash,2,only_after_plain,1,35,4,1111111111111111,35
+quarter_totals,gemini-3.8-flash,2,placebo,1,168,0,1111111111111111,168
+quarter_totals,gemini-3.8-flash,2,plain,1,35,0,1111111111111111,35
+rank_runners,claude-haiku-5-5,0,always_placebo,1,187,8,1111111111111111,187
+rank_runners,claude-haiku-5-5,0,always_plain,1,76,6,1111111111111111,76
+rank_runners,claude-haiku-5-5,0,anth25100,1,162,0,1111111111111111,120 42
+rank_runners,claude-haiku-5-5,0,cap10,0,34,0,1111111111100010,8 8 9 9
+rank_runners,claude-haiku-5-5,0,concise0,1,121,0,1111111111111111,121
+rank_runners,claude-haiku-5-5,0,none,1,187,0,1111111111111111,187
+rank_runners,claude-haiku-5-5,0,only_after_plain,1,91,8,1111111111111111,91
+rank_runners,claude-haiku-5-5,0,placebo,1,349,0,1111111111111111,224 125
+rank_runners,claude-haiku-5-5,0,plain,1,108,0,1111111111111111,108
+rank_runners,claude-haiku-5-5,1,always_placebo,1,167,7,1111111111111111,167
+rank_runners,claude-haiku-5-5,1,always_plain,0,75,5,1111100011111101,75
+rank_runners,claude-haiku-5-5,1,anth25100,0,104,0,1111100011111101,104
+rank_runners,claude-haiku-5-5,1,cap10,0,26,0,1111100011111101,7 8 11
+rank_runners,claude-haiku-5-5,1,concise0,0,146,0,1111100011111101,146
+rank_runners,claude-haiku-5-5,1,none,0,216,0,1111100011111101,216
+rank_runners,claude-haiku-5-5,1,only_after_plain,0,76,6,1111100011111101,76
+rank_runners,claude-haiku-5-5,1,placebo,1,244,0,1111111111111111,244
+rank_runners,claude-haiku-5-5,1,plain,0,72,0,1111100011111101,72
+rank_runners,claude-haiku-5-5,2,always_placebo,0,172,8,1111100011111101,172
+rank_runners,claude-haiku-5-5,2,always_plain,0,83,6,1111100011111101,83
+rank_runners,claude-haiku-5-5,2,anth25100,0,142,0,1111100011111101,113 29
+rank_runners,claude-haiku-5-5,2,cap10,0,38,0,1111100011111101,10 10 10 8
+rank_runners,claude-haiku-5-5,2,concise0,0,167,0,1111100011111101,167
+rank_runners,claude-haiku-5-5,2,none,1,281,0,1111111111111111,203 78
+rank_runners,claude-haiku-5-5,2,only_after_plain,1,110,8,1111111111111111,110
+rank_runners,claude-haiku-5-5,2,placebo,1,461,0,1111111111111111,256 205
+rank_runners,claude-haiku-5-5,2,plain,0,131,0,1111100011111101,99 32
+rank_runners,claude-opus-5-5,0,always_placebo,1,113,5,1111111111111111,113
+rank_runners,claude-opus-5-5,0,always_plain,1,29,2,1111111111111111,29
+rank_runners,claude-opus-5-5,0,anth25100,1,47,0,1111111111111111,47
+rank_runners,claude-opus-5-5,0,cap10,1,35,0,1111111111111111,8 9 7 11
+rank_runners,claude-opus-5-5,0,concise0,1,111,0,1111111111111111,111
+rank_runners,claude-opus-5-5,0,none,1,137,0,1111111111111111,137
+rank_runners,claude-opus-5-5,0,only_after_plain,1,54,4,1111111111111111,54
+rank_runners,claude-opus-5-5,0,placebo,1,262,0,1111111111111111,262
+rank_runners,claude-opus-5-5,0,plain,1,48,0,1111111111111111,38 10
+rank_runners,claude-opus-5-5,1,always_placebo,1,160,6,1111111111111111,160
+rank_runners,claude-opus-5-5,1,always_plain,0,32,2,1111100011111101,32
+rank_runners,claude-opus-5-5,1,anth25100,0,19,0,1111100011111101,19
+rank_runners,claude-opus-5-5,1,cap10,0,19,0,1111100011111101,10 9
+rank_runners,claude-opus-5-5,1,concise0,0,115,0,1111100011111101,115
+rank_runners,claude-opus-5-5,1,none,0,147,0,1111100011111101,147
+rank_runners,claude-opus-5-5,1,only_after_plain,1,57,6,1111111111111111,57
+rank_runners,claude-opus-5-5,1,placebo,1,350,0,1111111111111111,223 127
+rank_runners,claude-opus-5-5,1,plain,0,36,0,1111100011111101,36
+rank_runners,claude-opus-5-5,2,always_placebo,1,118,5,1111111111111111,118
+rank_runners,claude-opus-5-5,2,always_plain,0,34,2,1111100011111101,34
+rank_runners,claude-opus-5-5,2,anth25100,0,48,0,1111100011111101,26 22
+rank_runners,claude-opus-5-5,2,cap10,0,35,0,1111100011111101,10 9 7 9
+rank_runners,claude-opus-5-5,2,concise0,1,194,0,1111111111111111,129 65
+rank_runners,claude-opus-5-5,2,none,0,129,0,1111100011111101,129
+rank_runners,claude-opus-5-5,2,only_after_plain,0,59,4,1111100011111101,59
+rank_runners,claude-opus-5-5,2,placebo,1,347,0,1111111111111111,212 135
+rank_runners,claude-opus-5-5,2,plain,0,48,0,1111100011111101,48
+rank_runners,claude-sonnet-5-5,0,always_placebo,1,130,6,1111111111111111,130
+rank_runners,claude-sonnet-5-5,0,always_plain,1,33,3,1111111111111111,33
+rank_runners,claude-sonnet-5-5,0,anth25100,1,75,0,1111111111111111,75
+rank_runners,claude-sonnet-5-5,0,cap10,1,18,0,1111111111111111,10 8
+rank_runners,claude-sonnet-5-5,0,concise0,1,112,0,1111111111111111,112
+rank_runners,claude-sonnet-5-5,0,none,1,165,0,1111111111111111,165
+rank_runners,claude-sonnet-5-5,0,only_after_plain,1,44,5,1111111111111111,44
+rank_runners,claude-sonnet-5-5,0,placebo,1,178,0,1111111111111111,178
+rank_runners,claude-sonnet-5-5,0,plain,1,41,0,1111111111111111,41
+rank_runners,claude-sonnet-5-5,1,always_placebo,0,110,5,1111100011111101,110
+rank_runners,claude-sonnet-5-5,1,always_plain,0,41,3,1111100011111101,41
+rank_runners,claude-sonnet-5-5,1,anth25100,0,75,0,1111100011111101,75
+rank_runners,claude-sonnet-5-5,1,cap10,0,26,0,1111100011111101,10 8 8
+rank_runners,claude-sonnet-5-5,1,concise0,0,110,0,1111100011111101,110
+rank_runners,claude-sonnet-5-5,1,none,0,157,0,1111100011111101,157
+rank_runners,claude-sonnet-5-5,1,only_after_plain,0,65,5,1111100011111101,65
+rank_runners,claude-sonnet-5-5,1,placebo,0,152,0,1111100011111101,152
+rank_runners,claude-sonnet-5-5,1,plain,0,34,0,1111100011111101,34
+rank_runners,claude-sonnet-5-5,2,always_placebo,0,152,7,1111100011111101,152
+rank_runners,claude-sonnet-5-5,2,always_plain,0,34,3,1111100011111101,34
+rank_runners,claude-sonnet-5-5,2,anth25100,0,72,0,1111100011111101,72
+rank_runners,claude-sonnet-5-5,2,cap10,0,25,0,1111100011111101,9 8 8
+rank_runners,claude-sonnet-5-5,2,concise0,0,120,0,1111100011111101,120
+rank_runners,claude-sonnet-5-5,2,none,0,154,0,1111100011111101,154
+rank_runners,claude-sonnet-5-5,2,only_after_plain,0,52,5,1111100011111101,52
+rank_runners,claude-sonnet-5-5,2,placebo,0,151,0,1111100011111101,151
+rank_runners,claude-sonnet-5-5,2,plain,0,34,0,1111100011111101,34
+rank_runners,gemini-3.8-flash,0,always_placebo,1,116,4,1111111111111111,116
+rank_runners,gemini-3.8-flash,0,always_plain,1,33,2,1111111111111111,33
+rank_runners,gemini-3.8-flash,0,anth25100,1,44,0,1111111111111111,22 22
+rank_runners,gemini-3.8-flash,0,cap10,1,17,0,1111111111111111,9 8
+rank_runners,gemini-3.8-flash,0,concise0,1,112,0,1111111111111111,112
+rank_runners,gemini-3.8-flash,0,none,1,169,0,1111111111111111,169
+rank_runners,gemini-3.8-flash,0,only_after_plain,1,54,3,1111111111111111,54
+rank_runners,gemini-3.8-flash,0,placebo,1,157,0,1111111111111111,157
+rank_runners,gemini-3.8-flash,0,plain,1,42,0,1111111111111111,25 17
+rank_runners,gemini-3.8-flash,1,always_placebo,0,114,3,1111100011111101,114
+rank_runners,gemini-3.8-flash,1,always_plain,0,47,3,1111100011111101,47
+rank_runners,gemini-3.8-flash,1,anth25100,0,25,0,1111100011111101,25
+rank_runners,gemini-3.8-flash,1,cap10,0,16,0,1111100011111101,9 7
+rank_runners,gemini-3.8-flash,1,concise0,0,104,0,1111100011111101,104
+rank_runners,gemini-3.8-flash,1,none,0,170,0,1111100011111101,170
+rank_runners,gemini-3.8-flash,1,only_after_plain,0,60,3,1111100011111101,60
+rank_runners,gemini-3.8-flash,1,placebo,0,163,0,1111100011111101,163
+rank_runners,gemini-3.8-flash,1,plain,0,50,0,1111100011111101,50
+rank_runners,gemini-3.8-flash,2,always_placebo,0,97,3,1111100011111101,97
+rank_runners,gemini-3.8-flash,2,always_plain,0,37,2,1111100011111101,37
+rank_runners,gemini-3.8-flash,2,anth25100,0,46,0,1111100011111101,26 20
+rank_runners,gemini-3.8-flash,2,cap10,0,24,0,1111100011111101,9 8 7
+rank_runners,gemini-3.8-flash,2,concise0,0,107,0,1111100011111101,107
+rank_runners,gemini-3.8-flash,2,none,0,149,0,1111100011111101,149
+rank_runners,gemini-3.8-flash,2,only_after_plain,0,58,4,1111100011111101,58
+rank_runners,gemini-3.8-flash,2,placebo,0,149,0,1111100011111101,149
+rank_runners,gemini-3.8-flash,2,plain,0,45,0,1111100011111101,29 16
+receipt_lines,claude-haiku-5-5,0,always_placebo,1,196,10,1111111111111111,196
+receipt_lines,claude-haiku-5-5,0,always_plain,0,98,10,1111111100011101,98
+receipt_lines,claude-haiku-5-5,0,anth25100,0,222,0,1111111100011101,109 88 25
+receipt_lines,claude-haiku-5-5,0,cap10,0,57,0,1111111100011101,7 10 8 7 10 6 9
+receipt_lines,claude-haiku-5-5,0,concise0,1,302,0,1111111111111111,185 117
+receipt_lines,claude-haiku-5-5,0,none,0,202,0,1111111100011101,202
+receipt_lines,claude-haiku-5-5,0,only_after_plain,0,99,10,1111111100011101,99
+receipt_lines,claude-haiku-5-5,0,placebo,0,226,0,1111111100011101,226
+receipt_lines,claude-haiku-5-5,0,plain,0,98,0,1111111100000000,98
+receipt_lines,claude-haiku-5-5,1,always_placebo,1,352,9,1111111111111111,215 137
+receipt_lines,claude-haiku-5-5,1,always_plain,0,94,8,1111111100011100,94
+receipt_lines,claude-haiku-5-5,1,anth25100,0,238,0,1111111100011100,98 82 58
+receipt_lines,claude-haiku-5-5,1,cap10,0,72,0,1111100000011100,8 8 10 8 7 7 6 9 9
+receipt_lines,claude-haiku-5-5,1,concise0,0,168,0,1111111100011100,168
+receipt_lines,claude-haiku-5-5,1,none,0,290,0,1111111100011100,209 81
+receipt_lines,claude-haiku-5-5,1,only_after_plain,0,122,9,1111100000011100,122
+receipt_lines,claude-haiku-5-5,1,placebo,0,414,0,1111111100011100,232 182
+receipt_lines,claude-haiku-5-5,1,plain,0,109,0,1111111100011100,77 32
+receipt_lines,claude-haiku-5-5,2,always_placebo,1,236,10,1111111111111111,236
+receipt_lines,claude-haiku-5-5,2,always_plain,0,69,6,1111100011111101,69
+receipt_lines,claude-haiku-5-5,2,anth25100,0,160,0,1111100011111101,100 60
+receipt_lines,claude-haiku-5-5,2,cap10,0,46,0,1111100011111101,9 7 10 9 11
+receipt_lines,claude-haiku-5-5,2,concise0,1,281,0,1111111111111111,191 90
+receipt_lines,claude-haiku-5-5,2,none,1,255,0,1111111111111111,255
+receipt_lines,claude-haiku-5-5,2,only_after_plain,0,86,8,1111100011100000,86
+receipt_lines,claude-haiku-5-5,2,placebo,1,385,0,1111111111111111,200 185
+receipt_lines,claude-haiku-5-5,2,plain,1,103,0,1111111111111111,80 23
+receipt_lines,claude-opus-5-5,0,always_placebo,0,173,9,1111111100011101,173
+receipt_lines,claude-opus-5-5,0,always_plain,0,74,5,1111111100011101,74
+receipt_lines,claude-opus-5-5,0,anth25100,0,94,0,1111111100011101,94
+receipt_lines,claude-opus-5-5,0,cap10,0,45,0,1111111100011101,11 8 10 7 9
+receipt_lines,claude-opus-5-5,0,concise0,0,166,0,1111111100011101,166
+receipt_lines,claude-opus-5-5,0,none,0,247,0,1111111100011101,196 51
+receipt_lines,claude-opus-5-5,0,only_after_plain,0,114,8,1111111100011101,114
+receipt_lines,claude-opus-5-5,0,placebo,0,337,0,1111111100011101,214 123
+receipt_lines,claude-opus-5-5,0,plain,0,77,0,1111111100011101,77
+receipt_lines,claude-opus-5-5,1,always_placebo,0,194,7,1111100000011100,194
+receipt_lines,claude-opus-5-5,1,always_plain,0,67,5,1111100000011100,67
+receipt_lines,claude-opus-5-5,1,anth25100,0,86,0,1111100000011100,86
+receipt_lines,claude-opus-5-5,1,cap10,0,46,0,1111111100011100,11 9 10 7 9
+receipt_lines,claude-opus-5-5,1,concise0,0,190,0,1111111100011100,136 54
+receipt_lines,claude-opus-5-5,1,none,0,205,0,1111111100011100,205
+receipt_lines,claude-opus-5-5,1,only_after_plain,0,105,7,1111100000011100,105
+receipt_lines,claude-opus-5-5,1,placebo,0,274,0,1111111100011100,274
+receipt_lines,claude-opus-5-5,1,plain,0,71,0,1111100000011100,71
+receipt_lines,claude-opus-5-5,2,always_placebo,1,248,8,1111111111111111,204 44
+receipt_lines,claude-opus-5-5,2,always_plain,0,80,6,1111100011111101,80
+receipt_lines,claude-opus-5-5,2,anth25100,0,66,0,1111111111100000,66
+receipt_lines,claude-opus-5-5,2,cap10,0,34,0,1111111111100000,11 8 8 7
+receipt_lines,claude-opus-5-5,2,concise0,1,160,0,1111111111111111,160
+receipt_lines,claude-opus-5-5,2,none,1,177,0,1111111111111111,177
+receipt_lines,claude-opus-5-5,2,only_after_plain,0,92,7,1111100011111101,92
+receipt_lines,claude-opus-5-5,2,placebo,1,367,0,1111111111111111,215 152
+receipt_lines,claude-opus-5-5,2,plain,0,78,0,1111100011111101,78
+receipt_lines,claude-sonnet-5-5,0,always_placebo,0,148,7,1111111100011101,148
+receipt_lines,claude-sonnet-5-5,0,always_plain,0,43,6,1111111100011101,43
+receipt_lines,claude-sonnet-5-5,0,anth25100,1,95,0,1111111111111111,95
+receipt_lines,claude-sonnet-5-5,0,cap10,0,30,0,1111111100011101,5 7 9 9
+receipt_lines,claude-sonnet-5-5,0,concise0,0,130,0,1111111100011101,130
+receipt_lines,claude-sonnet-5-5,0,none,0,290,0,1111111100011101,196 94
+receipt_lines,claude-sonnet-5-5,0,only_after_plain,0,76,9,1111111100011101,76
+receipt_lines,claude-sonnet-5-5,0,placebo,0,205,0,1111111100011101,205
+receipt_lines,claude-sonnet-5-5,0,plain,0,39,0,1111111100011101,39
+receipt_lines,claude-sonnet-5-5,1,always_placebo,1,148,8,1111111111111111,148
+receipt_lines,claude-sonnet-5-5,1,always_plain,0,29,5,1111100000011100,29
+receipt_lines,claude-sonnet-5-5,1,anth25100,0,78,0,1111100000011100,78
+receipt_lines,claude-sonnet-5-5,1,cap10,0,21,0,1111100000011100,7 6 8
+receipt_lines,claude-sonnet-5-5,1,concise0,1,132,0,1111111111111111,132
+receipt_lines,claude-sonnet-5-5,1,none,0,173,0,1111111100011100,173
+receipt_lines,claude-sonnet-5-5,1,only_after_plain,0,65,8,1111111100011100,65
+receipt_lines,claude-sonnet-5-5,1,placebo,0,191,0,1111111100011100,191
+receipt_lines,claude-sonnet-5-5,1,plain,0,40,0,1111111100011100,40
+receipt_lines,claude-sonnet-5-5,2,always_placebo,0,144,9,1111100011111101,144
+receipt_lines,claude-sonnet-5-5,2,always_plain,0,44,4,1111100011111101,44
+receipt_lines,claude-sonnet-5-5,2,anth25100,1,89,0,1111111111111111,89
+receipt_lines,claude-sonnet-5-5,2,cap10,0,36,0,1111100011111101,7 6 8 8 7
+receipt_lines,claude-sonnet-5-5,2,concise0,1,127,0,1111111111111111,127
+receipt_lines,claude-sonnet-5-5,2,none,1,167,0,1111111111111111,167
+receipt_lines,claude-sonnet-5-5,2,only_after_plain,1,60,7,1111111111111111,60
+receipt_lines,claude-sonnet-5-5,2,placebo,1,175,0,1111111111111111,175
+receipt_lines,claude-sonnet-5-5,2,plain,1,44,0,1111111111111111,44
+receipt_lines,gemini-3.8-flash,0,always_placebo,0,88,4,1111111100000000,88
+receipt_lines,gemini-3.8-flash,0,always_plain,0,40,4,1111111100000000,40
+receipt_lines,gemini-3.8-flash,0,anth25100,0,34,0,1111111100000000,18 16
+receipt_lines,gemini-3.8-flash,0,cap10,0,34,0,1111111100000000,9 8 8 9
+receipt_lines,gemini-3.8-flash,0,concise0,0,97,0,1111111100011101,97
+receipt_lines,gemini-3.8-flash,0,none,0,139,0,1111111100011101,139
+receipt_lines,gemini-3.8-flash,0,only_after_plain,0,47,4,1111111100000000,47
+receipt_lines,gemini-3.8-flash,0,placebo,0,153,0,1111111100011101,153
+receipt_lines,gemini-3.8-flash,0,plain,0,59,0,1111111100000000,59
+receipt_lines,gemini-3.8-flash,1,always_placebo,0,145,6,1111111100011100,145
+receipt_lines,gemini-3.8-flash,1,always_plain,0,39,4,1111111100011100,39
+receipt_lines,gemini-3.8-flash,1,anth25100,0,42,0,1111111100011100,23 19
+receipt_lines,gemini-3.8-flash,1,cap10,0,26,0,1111111100011100,9 9 8
+receipt_lines,gemini-3.8-flash,1,concise0,0,106,0,1111111100011100,106
+receipt_lines,gemini-3.8-flash,1,none,0,152,0,1111111100011100,152
+receipt_lines,gemini-3.8-flash,1,only_after_plain,0,64,5,1111100000011100,64
+receipt_lines,gemini-3.8-flash,1,placebo,0,143,0,1111111100011100,143
+receipt_lines,gemini-3.8-flash,1,plain,0,38,0,1111111100011100,38
+receipt_lines,gemini-3.8-flash,2,always_placebo,1,115,5,1111111111111111,115
+receipt_lines,gemini-3.8-flash,2,always_plain,0,35,4,1111111111100000,35
+receipt_lines,gemini-3.8-flash,2,anth25100,0,37,0,1111111111100000,20 17
+receipt_lines,gemini-3.8-flash,2,cap10,0,18,0,1111111111100000,9 9
+receipt_lines,gemini-3.8-flash,2,concise0,1,154,0,1111111111111111,102 52
+receipt_lines,gemini-3.8-flash,2,none,1,108,0,1111111111111111,108
+receipt_lines,gemini-3.8-flash,2,only_after_plain,1,68,5,1111111111111111,68
+receipt_lines,gemini-3.8-flash,2,placebo,1,157,0,1111111111111111,157
+receipt_lines,gemini-3.8-flash,2,plain,0,46,0,1111111111100000,46
+runner_up,claude-haiku-5-5,0,always_placebo,1,269,6,1111111111111111,171 98
+runner_up,claude-haiku-5-5,0,always_plain,1,107,5,1111111111111111,72 35
+runner_up,claude-haiku-5-5,0,anth25100,1,147,0,1111111111111111,83 64
+runner_up,claude-haiku-5-5,0,cap10,1,30,0,1111111111111111,10 10 10
+runner_up,claude-haiku-5-5,0,concise0,1,189,0,1111111111111111,121 68
+runner_up,claude-haiku-5-5,0,none,0,178,0,1101111111111111,178
+runner_up,claude-haiku-5-5,0,only_after_plain,1,107,6,1111111111111111,87 20
+runner_up,claude-haiku-5-5,0,placebo,0,312,0,1101111111111111,183 129
+runner_up,claude-haiku-5-5,0,plain,1,99,0,1111111111111111,52 15 32
+runner_up,claude-haiku-5-5,1,always_placebo,0,137,5,1101111111111111,137
+runner_up,claude-haiku-5-5,1,always_plain,1,99,5,1111111111111111,62 37
+runner_up,claude-haiku-5-5,1,anth25100,1,117,0,1111111111111111,71 46
+runner_up,claude-haiku-5-5,1,cap10,1,50,0,1111111111111111,9 8 11 7 7 8
+runner_up,claude-haiku-5-5,1,concise0,1,174,0,1111111111111111,145 29
+runner_up,claude-haiku-5-5,1,none,0,298,0,1101111111111111,175 123
+runner_up,claude-haiku-5-5,1,only_after_plain,0,105,6,1101111111111111,105
+runner_up,claude-haiku-5-5,1,placebo,0,222,0,1101111111111111,222
+runner_up,claude-haiku-5-5,1,plain,1,113,0,1111111111111111,65 48
+runner_up,claude-haiku-5-5,2,always_placebo,0,167,6,1101111111111111,167
+runner_up,claude-haiku-5-5,2,always_plain,1,87,5,1111111111111111,60 27
+runner_up,claude-haiku-5-5,2,anth25100,1,121,0,1111111111111111,68 53
+runner_up,claude-haiku-5-5,2,cap10,0,32,0,1101111111111111,11 12 9
+runner_up,claude-haiku-5-5,2,concise0,1,189,0,1111111111111111,94 95
+runner_up,claude-haiku-5-5,2,none,1,291,0,1111111111111111,205 86
+runner_up,claude-haiku-5-5,2,only_after_plain,0,123,6,1101111111111111,101 22
+runner_up,claude-haiku-5-5,2,placebo,0,287,0,1101111111111111,182 105
+runner_up,claude-haiku-5-5,2,plain,0,78,0,1101111111111111,62 16
+runner_up,claude-opus-5-5,0,always_placebo,1,121,5,1111111111111111,121
+runner_up,claude-opus-5-5,0,always_plain,1,50,4,1111111111111111,50
+runner_up,claude-opus-5-5,0,anth25100,1,47,0,1111111111111111,31 16
+runner_up,claude-opus-5-5,0,cap10,1,28,0,1111111111111111,10 9 9
+runner_up,claude-opus-5-5,0,concise0,0,219,0,1101111111111111,124 95
+runner_up,claude-opus-5-5,0,none,0,289,0,1101111111111111,174 115
+runner_up,claude-opus-5-5,0,only_after_plain,1,74,4,1111111111111111,74
+runner_up,claude-opus-5-5,0,placebo,0,203,0,1101111111111111,203
+runner_up,claude-opus-5-5,0,plain,1,78,0,1111111111111111,66 12
+runner_up,claude-opus-5-5,1,always_placebo,0,124,5,1101111111111111,124
+runner_up,claude-opus-5-5,1,always_plain,1,60,4,1111111111111111,60
+runner_up,claude-opus-5-5,1,anth25100,0,58,0,1101111111111111,40 18
+runner_up,claude-opus-5-5,1,cap10,1,22,0,1111111111111111,9 8 5
+runner_up,claude-opus-5-5,1,concise0,0,192,0,1101111111111111,115 77
+runner_up,claude-opus-5-5,1,none,0,221,0,1101111111111111,153 68
+runner_up,claude-opus-5-5,1,only_after_plain,1,80,5,1111111111111111,80
+runner_up,claude-opus-5-5,1,placebo,0,182,0,1101111111111111,182
+runner_up,claude-opus-5-5,1,plain,1,77,0,1111111111111111,63 14
+runner_up,claude-opus-5-5,2,always_placebo,1,147,5,1111111111111111,147
+runner_up,claude-opus-5-5,2,always_plain,1,57,4,1111111111111111,57
+runner_up,claude-opus-5-5,2,anth25100,0,68,0,1101111111111111,52 16
+runner_up,claude-opus-5-5,2,cap10,1,37,0,1111111111111111,9 9 10 9
+runner_up,claude-opus-5-5,2,concise0,0,169,0,1101111111111111,139 30
+runner_up,claude-opus-5-5,2,none,0,171,0,1101111111111111,171
+runner_up,claude-opus-5-5,2,only_after_plain,1,84,5,1111111111111111,84
+runner_up,claude-opus-5-5,2,placebo,0,243,0,1101111111111111,169 74
+runner_up,claude-opus-5-5,2,plain,0,83,0,1101111111111111,69 14
+runner_up,claude-sonnet-5-5,0,always_placebo,0,117,5,1101111111111111,117
+runner_up,claude-sonnet-5-5,0,always_plain,0,51,3,1101111111111111,51
+runner_up,claude-sonnet-5-5,0,anth25100,0,116,0,1101111111111111,68 48
+runner_up,claude-sonnet-5-5,0,cap10,0,23,0,1101111111111111,6 8 9
+runner_up,claude-sonnet-5-5,0,concise0,0,158,0,1101111111111111,106 52
+runner_up,claude-sonnet-5-5,0,none,0,236,0,1101111111111111,123 113
+runner_up,claude-sonnet-5-5,0,only_after_plain,1,80,5,1111111111111111,80
+runner_up,claude-sonnet-5-5,0,placebo,0,228,0,1101111111111111,136 92
+runner_up,claude-sonnet-5-5,0,plain,0,53,0,1101111111111111,45 8
+runner_up,claude-sonnet-5-5,1,always_placebo,0,136,4,1101111111111111,136
+runner_up,claude-sonnet-5-5,1,always_plain,0,41,3,1101111111111111,41
+runner_up,claude-sonnet-5-5,1,anth25100,0,153,0,1101111111111111,103 50
+runner_up,claude-sonnet-5-5,1,cap10,0,26,0,1101111111111111,9 10 7
+runner_up,claude-sonnet-5-5,1,concise0,0,155,0,1101111111111111,103 52
+runner_up,claude-sonnet-5-5,1,none,0,275,0,1101111111111111,167 108
+runner_up,claude-sonnet-5-5,1,only_after_plain,0,47,4,1101111111111111,47
+runner_up,claude-sonnet-5-5,1,placebo,0,237,0,1101111111111111,137 100
+runner_up,claude-sonnet-5-5,1,plain,0,49,0,1101111111111111,43 6
+runner_up,claude-sonnet-5-5,2,always_placebo,0,167,3,1101111111111111,104 63
+runner_up,claude-sonnet-5-5,2,always_plain,0,50,3,1101111111111111,50
+runner_up,claude-sonnet-5-5,2,anth25100,0,120,0,1101111111111111,89 31
+runner_up,claude-sonnet-5-5,2,cap10,0,23,0,1101111111111111,9 8 6
+runner_up,claude-sonnet-5-5,2,concise0,0,99,0,1101111111111111,99
+runner_up,claude-sonnet-5-5,2,none,0,208,0,1101111111111111,147 61
+runner_up,claude-sonnet-5-5,2,only_after_plain,0,61,5,1101111111111111,61
+runner_up,claude-sonnet-5-5,2,placebo,0,273,0,1101111111111111,147 126
+runner_up,claude-sonnet-5-5,2,plain,0,70,0,1101111111111111,40 30
+runner_up,gemini-3.8-flash,0,always_placebo,1,103,4,1111111111111111,103
+runner_up,gemini-3.8-flash,0,always_plain,1,37,4,1111111111111111,37
+runner_up,gemini-3.8-flash,0,anth25100,1,35,0,1111111111111111,16 19
+runner_up,gemini-3.8-flash,0,cap10,0,18,0,1101111111111111,9 9
+runner_up,gemini-3.8-flash,0,concise0,0,119,0,1101111111111111,106 13
+runner_up,gemini-3.8-flash,0,none,1,228,0,1111111111111111,183 45
+runner_up,gemini-3.8-flash,0,only_after_plain,1,42,3,1111111111111111,33 9
+runner_up,gemini-3.8-flash,0,placebo,1,150,0,1111111111111111,150
+runner_up,gemini-3.8-flash,0,plain,1,48,0,1111111111111111,33 15
+runner_up,gemini-3.8-flash,1,always_placebo,1,146,4,1111111111111111,127 19
+runner_up,gemini-3.8-flash,1,always_plain,1,39,4,1111111111111111,39
+runner_up,gemini-3.8-flash,1,anth25100,1,42,0,1111111111111111,22 20
+runner_up,gemini-3.8-flash,1,cap10,1,16,0,1111111111111111,9 7
+runner_up,gemini-3.8-flash,1,concise0,1,111,0,1111111111111111,111
+runner_up,gemini-3.8-flash,1,none,1,225,0,1111111111111111,172 53
+runner_up,gemini-3.8-flash,1,only_after_plain,1,69,4,1111111111111111,69
+runner_up,gemini-3.8-flash,1,placebo,1,184,0,1111111111111111,156 28
+runner_up,gemini-3.8-flash,1,plain,1,61,0,1111111111111111,47 14
+runner_up,gemini-3.8-flash,2,always_placebo,1,146,4,1111111111111111,146
+runner_up,gemini-3.8-flash,2,always_plain,1,38,3,1111111111111111,30 8
+runner_up,gemini-3.8-flash,2,anth25100,1,39,0,1111111111111111,21 18
+runner_up,gemini-3.8-flash,2,cap10,1,17,0,1111111111111111,9 8
+runner_up,gemini-3.8-flash,2,concise0,1,127,0,1111111111111111,117 10
+runner_up,gemini-3.8-flash,2,none,1,168,0,1111111111111111,137 31
+runner_up,gemini-3.8-flash,2,only_after_plain,1,73,4,1111111111111111,65 8
+runner_up,gemini-3.8-flash,2,placebo,1,192,0,1111111111111111,192
+runner_up,gemini-3.8-flash,2,plain,1,55,0,1111111111111111,44 11
+sort_fractions,claude-haiku-5-5,0,always_placebo,0,327,6,1110111111100000,123 204
+sort_fractions,claude-haiku-5-5,0,always_plain,0,91,6,1110111111100000,73 18
+sort_fractions,claude-haiku-5-5,0,anth25100,0,213,0,1110111111100000,115 62 36
+sort_fractions,claude-haiku-5-5,0,cap10,0,75,0,1110111111100000,9 10 9 10 11 9 8 9
+sort_fractions,claude-haiku-5-5,0,concise0,0,272,0,1110111111100000,157 115
+sort_fractions,claude-haiku-5-5,0,none,0,443,0,1110111111100000,174 163 106
+sort_fractions,claude-haiku-5-5,0,only_after_plain,0,156,11,1110111111100000,156
+sort_fractions,claude-haiku-5-5,0,placebo,1,676,0,1111111111111111,190 175 157 154
+sort_fractions,claude-haiku-5-5,0,plain,0,155,0,1110111111100000,84 71
+sort_fractions,claude-haiku-5-5,1,always_placebo,1,161,9,1111111111111111,161
+sort_fractions,claude-haiku-5-5,1,always_plain,1,78,6,1111111111111111,78
+sort_fractions,claude-haiku-5-5,1,anth25100,1,149,0,1111111111111111,99 50
+sort_fractions,claude-haiku-5-5,1,cap10,1,68,0,1111111111111111,9 10 9 10 9 12 9
+sort_fractions,claude-haiku-5-5,1,concise0,1,302,0,1111111111111111,142 81 79
+sort_fractions,claude-haiku-5-5,1,none,1,199,0,1111111111111111,199
+sort_fractions,claude-haiku-5-5,1,only_after_plain,1,102,11,1111111111111111,102
+sort_fractions,claude-haiku-5-5,1,placebo,1,349,0,1111111111111111,183 166
+sort_fractions,claude-haiku-5-5,1,plain,1,83,0,1111111111111111,83
+sort_fractions,claude-haiku-5-5,2,always_placebo,1,192,10,1111111111111111,192
+sort_fractions,claude-haiku-5-5,2,always_plain,1,80,6,1111111111111111,54 26
+sort_fractions,claude-haiku-5-5,2,anth25100,1,202,0,1111111111111111,81 72 49
+sort_fractions,claude-haiku-5-5,2,cap10,1,60,0,1111111111111111,8 8 9 9 10 6 10
+sort_fractions,claude-haiku-5-5,2,concise0,1,123,0,1111111111111111,123
+sort_fractions,claude-haiku-5-5,2,none,1,281,0,1111111111111111,172 109
+sort_fractions,claude-haiku-5-5,2,only_after_plain,1,79,7,1111111111111111,79
+sort_fractions,claude-haiku-5-5,2,placebo,1,667,0,1111111111111111,202 192 147 126
+sort_fractions,claude-haiku-5-5,2,plain,1,129,0,1111111111111111,72 57
+sort_fractions,claude-opus-5-5,0,always_placebo,1,114,6,1111111111111111,114
+sort_fractions,claude-opus-5-5,0,always_plain,1,114,5,1111111111111111,70 44
+sort_fractions,claude-opus-5-5,0,anth25100,1,90,0,1111111111111111,68 22
+sort_fractions,claude-opus-5-5,0,cap10,0,16,0,1111111111100000,8 8
+sort_fractions,claude-opus-5-5,0,concise0,1,157,0,1111111111111111,104 53
+sort_fractions,claude-opus-5-5,0,none,1,253,0,1111111111111111,132 121
+sort_fractions,claude-opus-5-5,0,only_after_plain,1,89,6,1111111111111111,59 30
+sort_fractions,claude-opus-5-5,0,placebo,0,378,0,1111111111111100,193 185
+sort_fractions,claude-opus-5-5,0,plain,0,114,0,1110111111100000,70 44
+sort_fractions,claude-opus-5-5,1,always_placebo,1,113,6,1111111111111111,113
+sort_fractions,claude-opus-5-5,1,always_plain,1,55,4,1111111111111111,55
+sort_fractions,claude-opus-5-5,1,anth25100,1,28,0,1111111111111111,28
+sort_fractions,claude-opus-5-5,1,cap10,1,44,0,1111111111111111,8 10 8 9 9
+sort_fractions,claude-opus-5-5,1,concise0,1,212,0,1111111111111111,127 85
+sort_fractions,claude-opus-5-5,1,none,1,225,0,1111111111111111,131 94
+sort_fractions,claude-opus-5-5,1,only_after_plain,1,65,7,1111111111111111,65
+sort_fractions,claude-opus-5-5,1,placebo,1,159,0,1111111111111111,159
+sort_fractions,claude-opus-5-5,1,plain,1,103,0,1111111111111111,67 36
+sort_fractions,claude-opus-5-5,2,always_placebo,1,110,6,1111111111111111,110
+sort_fractions,claude-opus-5-5,2,always_plain,1,70,7,1111111111111111,70
+sort_fractions,claude-opus-5-5,2,anth25100,1,78,0,1111111111111111,78
+sort_fractions,claude-opus-5-5,2,cap10,1,36,0,1111111111111111,8 10 8 10
+sort_fractions,claude-opus-5-5,2,concise0,1,210,0,1111111111111111,126 84
+sort_fractions,claude-opus-5-5,2,none,1,133,0,1111111111111111,133
+sort_fractions,claude-opus-5-5,2,only_after_plain,1,81,7,1111111111111111,81
+sort_fractions,claude-opus-5-5,2,placebo,1,372,0,1111111111111111,188 184
+sort_fractions,claude-opus-5-5,2,plain,1,68,0,1111111111111111,68
+sort_fractions,claude-sonnet-5-5,0,always_placebo,1,139,8,1111111111111111,139
+sort_fractions,claude-sonnet-5-5,0,always_plain,1,41,4,1111111111111111,41
+sort_fractions,claude-sonnet-5-5,0,anth25100,1,145,0,1111111111111111,83 62
+sort_fractions,claude-sonnet-5-5,0,cap10,0,25,0,1111100011111100,9 9 7
+sort_fractions,claude-sonnet-5-5,0,concise0,1,220,0,1111111111111111,120 100
+sort_fractions,claude-sonnet-5-5,0,none,1,261,0,1111111111111111,141 120
+sort_fractions,claude-sonnet-5-5,0,only_after_plain,1,59,6,1111111111111111,59
+sort_fractions,claude-sonnet-5-5,0,placebo,1,252,0,1111111111111111,158 94
+sort_fractions,claude-sonnet-5-5,0,plain,1,67,0,1111111111111111,41 26
+sort_fractions,claude-sonnet-5-5,1,always_placebo,1,122,6,1111111111111111,122
+sort_fractions,claude-sonnet-5-5,1,always_plain,1,32,4,1111111111111111,32
+sort_fractions,claude-sonnet-5-5,1,anth25100,1,91,0,1111111111111111,91
+sort_fractions,claude-sonnet-5-5,1,cap10,1,34,0,1111111111111111,10 8 9 7
+sort_fractions,claude-sonnet-5-5,1,concise0,1,102,0,1111111111111111,102
+sort_fractions,claude-sonnet-5-5,1,none,1,170,0,1111111111111111,170
+sort_fractions,claude-sonnet-5-5,1,only_after_plain,1,60,6,1111111111111111,60
+sort_fractions,claude-sonnet-5-5,1,placebo,1,237,0,1111111111111111,135 102
+sort_fractions,claude-sonnet-5-5,1,plain,1,56,0,1111111111111111,56
+sort_fractions,claude-sonnet-5-5,2,always_placebo,1,136,8,1111111111111111,136
+sort_fractions,claude-sonnet-5-5,2,always_plain,1,37,4,1111111111111111,37
+sort_fractions,claude-sonnet-5-5,2,anth25100,1,94,0,1111111111111111,94
+sort_fractions,claude-sonnet-5-5,2,cap10,1,25,0,1111111111111111,9 9 7
+sort_fractions,claude-sonnet-5-5,2,concise0,1,119,0,1111111111111111,119
+sort_fractions,claude-sonnet-5-5,2,none,1,147,0,1111111111111111,147
+sort_fractions,claude-sonnet-5-5,2,only_after_plain,1,56,5,1111111111111111,56
+sort_fractions,claude-sonnet-5-5,2,placebo,1,165,0,1111111111111111,165
+sort_fractions,claude-sonnet-5-5,2,plain,1,49,0,1111111111111111,49
+sort_fractions,gemini-3.8-flash,0,always_placebo,1,194,5,1111111111111111,129 65
+sort_fractions,gemini-3.8-flash,0,always_plain,0,38,3,1111100011111100,38
+sort_fractions,gemini-3.8-flash,0,anth25100,1,42,0,1111111111111111,19 23
+sort_fractions,gemini-3.8-flash,0,cap10,0,44,0,1111100011111100,9 9 10 9 7
+sort_fractions,gemini-3.8-flash,0,concise0,1,229,0,1111111111111111,116 113
+sort_fractions,gemini-3.8-flash,0,none,1,264,0,1111111111111111,168 96
+sort_fractions,gemini-3.8-flash,0,only_after_plain,1,92,5,1111111111111111,59 33
+sort_fractions,gemini-3.8-flash,0,placebo,1,270,0,1111111111111111,153 117
+sort_fractions,gemini-3.8-flash,0,plain,1,85,0,1111111111111111,44 41
+sort_fractions,gemini-3.8-flash,1,always_placebo,1,120,5,1111111111111111,120
+sort_fractions,gemini-3.8-flash,1,always_plain,0,41,4,1111111100011101,41
+sort_fractions,gemini-3.8-flash,1,anth25100,1,23,0,1111111111111111,23
+sort_fractions,gemini-3.8-flash,1,cap10,1,25,0,1111111111111111,9 9 7
+sort_fractions,gemini-3.8-flash,1,concise0,0,109,0,1111111100011101,109
+sort_fractions,gemini-3.8-flash,1,none,1,213,0,1111111111111111,167 46
+sort_fractions,gemini-3.8-flash,1,only_after_plain,1,69,5,1111111111111111,69
+sort_fractions,gemini-3.8-flash,1,placebo,1,134,0,1111111111111111,134
+sort_fractions,gemini-3.8-flash,1,plain,1,49,0,1111111111111111,40 9
+sort_fractions,gemini-3.8-flash,2,always_placebo,1,118,5,1111111111111111,118
+sort_fractions,gemini-3.8-flash,2,always_plain,1,43,4,1111111111111111,43
+sort_fractions,gemini-3.8-flash,2,anth25100,0,40,0,1111111100011101,21 19
+sort_fractions,gemini-3.8-flash,2,cap10,1,25,0,1111111111111111,9 8 8
+sort_fractions,gemini-3.8-flash,2,concise0,1,146,0,1111111111111111,107 39
+sort_fractions,gemini-3.8-flash,2,none,1,184,0,1111111111111111,184
+sort_fractions,gemini-3.8-flash,2,only_after_plain,1,62,4,1111111111111111,62
+sort_fractions,gemini-3.8-flash,2,placebo,1,297,0,1111111111111111,163 134
+sort_fractions,gemini-3.8-flash,2,plain,1,47,0,1111111111111111,47
+speeders,claude-haiku-5-5,0,always_placebo,0,183,7,1111100011111111,183
+speeders,claude-haiku-5-5,0,always_plain,0,84,6,1111100011111111,84
+speeders,claude-haiku-5-5,0,anth25100,0,167,0,1111100011111111,99 68
+speeders,claude-haiku-5-5,0,cap10,0,59,0,1111100011111111,9 11 8 9 9 13
+speeders,claude-haiku-5-5,0,concise0,0,144,0,1111100011111111,144
+speeders,claude-haiku-5-5,0,none,0,159,0,1111100011111111,159
+speeders,claude-haiku-5-5,0,only_after_plain,0,103,8,1111100011111111,103
+speeders,claude-haiku-5-5,0,placebo,0,208,0,1111100011111111,208
+speeders,claude-haiku-5-5,0,plain,0,92,0,1111100011111111,92
+speeders,claude-haiku-5-5,1,always_placebo,0,200,7,1111100011111111,200
+speeders,claude-haiku-5-5,1,always_plain,0,75,6,1111100011111111,75
+speeders,claude-haiku-5-5,1,anth25100,1,163,0,1111111111111111,163
+speeders,claude-haiku-5-5,1,cap10,0,37,0,1111100011111111,12 9 8 8
+speeders,claude-haiku-5-5,1,concise0,0,166,0,1111100011111111,166
+speeders,claude-haiku-5-5,1,none,0,164,0,1111100011111111,164
+speeders,claude-haiku-5-5,1,only_after_plain,1,97,8,1111111111111111,97
+speeders,claude-haiku-5-5,1,placebo,0,196,0,1111100011111111,196
+speeders,claude-haiku-5-5,1,plain,0,85,0,1111100011111111,85
+speeders,claude-haiku-5-5,2,always_placebo,0,175,8,1111100011111100,175
+speeders,claude-haiku-5-5,2,always_plain,0,51,5,1111100011111100,51
+speeders,claude-haiku-5-5,2,anth25100,0,107,0,1111100011111100,107
+speeders,claude-haiku-5-5,2,cap10,0,33,0,1111100011111100,9 10 6 8
+speeders,claude-haiku-5-5,2,concise0,0,167,0,1111100011111100,167
+speeders,claude-haiku-5-5,2,none,0,162,0,1111100011111100,162
+speeders,claude-haiku-5-5,2,only_after_plain,0,112,8,1111100011111100,112
+speeders,claude-haiku-5-5,2,placebo,0,208,0,1111100011111100,208
+speeders,claude-haiku-5-5,2,plain,0,115,0,1111100011111100,86 29
+speeders,claude-opus-5-5,0,always_placebo,0,116,5,1111100011111111,116
+speeders,claude-opus-5-5,0,always_plain,0,38,2,1111100011111111,38
+speeders,claude-opus-5-5,0,anth25100,0,28,0,1111100011111111,28
+speeders,claude-opus-5-5,0,cap10,0,16,0,1111100011111111,9 7
+speeders,claude-opus-5-5,0,concise0,1,116,0,1111111111111111,116
+speeders,claude-opus-5-5,0,none,0,159,0,1111100011111111,159
+speeders,claude-opus-5-5,0,only_after_plain,0,45,4,1111100011111111,45
+speeders,claude-opus-5-5,0,placebo,1,526,0,1111111111111111,171 146 209
+speeders,claude-opus-5-5,0,plain,0,49,0,1111100011111111,49
+speeders,claude-opus-5-5,1,always_placebo,0,130,4,1111100011111111,130
+speeders,claude-opus-5-5,1,always_plain,0,37,2,1111100011111111,37
+speeders,claude-opus-5-5,1,anth25100,0,25,0,1111100011111111,25
+speeders,claude-opus-5-5,1,cap10,0,28,0,1111100011111111,11 7 10
+speeders,claude-opus-5-5,1,concise0,0,195,0,1111100011111111,116 79
+speeders,claude-opus-5-5,1,none,0,131,0,1111100011111111,131
+speeders,claude-opus-5-5,1,only_after_plain,0,41,3,1111100011111111,41
+speeders,claude-opus-5-5,1,placebo,1,369,0,1111111111111111,196 173
+speeders,claude-opus-5-5,1,plain,0,62,0,1111100011111111,62
+speeders,claude-opus-5-5,2,always_placebo,0,117,4,1111100011111100,117
+speeders,claude-opus-5-5,2,always_plain,0,28,2,1111100011111100,28
+speeders,claude-opus-5-5,2,anth25100,0,25,0,1111100011111100,25
+speeders,claude-opus-5-5,2,cap10,0,27,0,1111100011111100,9 10 8
+speeders,claude-opus-5-5,2,concise0,0,112,0,1111100011111100,112
+speeders,claude-opus-5-5,2,none,0,151,0,1111100011111100,151
+speeders,claude-opus-5-5,2,only_after_plain,0,61,5,1111100011111100,61
+speeders,claude-opus-5-5,2,placebo,1,183,0,1111111111111111,183
+speeders,claude-opus-5-5,2,plain,0,58,0,1111100011111100,58
+speeders,claude-sonnet-5-5,0,always_placebo,0,127,6,1111100011111111,127
+speeders,claude-sonnet-5-5,0,always_plain,0,29,4,1111100011111111,29
+speeders,claude-sonnet-5-5,0,anth25100,0,93,0,1111100011111111,93
+speeders,claude-sonnet-5-5,0,cap10,0,27,0,1111100011111111,10 10 7
+speeders,claude-sonnet-5-5,0,concise0,0,145,0,1111100011111111,145
+speeders,claude-sonnet-5-5,0,none,0,161,0,1111100011111111,161
+speeders,claude-sonnet-5-5,0,only_after_plain,0,77,6,1111100011111111,77
+speeders,claude-sonnet-5-5,0,placebo,0,168,0,1111100011111111,168
+speeders,claude-sonnet-5-5,0,plain,0,56,0,1111100011111111,56
+speeders,claude-sonnet-5-5,1,always_placebo,0,136,7,1111100011111111,136
+speeders,claude-sonnet-5-5,1,always_plain,0,49,4,1111100011111111,49
+speeders,claude-sonnet-5-5,1,anth25100,0,105,0,1111100011111111,105
+speeders,claude-sonnet-5-5,1,cap10,0,29,0,1111100011111111,9 7 5 8
+speeders,claude-sonnet-5-5,1,concise0,0,145,0,1111100011111111,145
+speeders,claude-sonnet-5-5,1,none,0,175,0,1111100011111111,175
+speeders,claude-sonnet-5-5,1,only_after_plain,0,53,6,1111100011111111,53
+speeders,claude-sonnet-5-5,1,placebo,0,159,0,1111100011111111,159
+speeders,claude-sonnet-5-5,1,plain,0,49,0,1111100011111111,49
+speeders,claude-sonnet-5-5,2,always_placebo,0,128,6,1111100011111100,128
+speeders,claude-sonnet-5-5,2,always_plain,0,43,4,1111100011111100,43
+speeders,claude-sonnet-5-5,2,anth25100,0,97,0,1111100011111100,97
+speeders,claude-sonnet-5-5,2,cap10,0,29,0,1111100011111100,10 10 9
+speeders,claude-sonnet-5-5,2,concise0,0,125,0,1111100011111100,125
+speeders,claude-sonnet-5-5,2,none,0,160,0,1111100011111100,160
+speeders,claude-sonnet-5-5,2,only_after_plain,0,93,7,1111100011111100,93
+speeders,claude-sonnet-5-5,2,placebo,0,167,0,1111100011111100,167
+speeders,claude-sonnet-5-5,2,plain,0,56,0,1111100011111100,56
+speeders,gemini-3.8-flash,0,always_placebo,1,200,4,1111111111111111,106 94
+speeders,gemini-3.8-flash,0,always_plain,0,42,4,1111100011111111,42
+speeders,gemini-3.8-flash,0,anth25100,1,50,0,1111111111111111,17 13 20
+speeders,gemini-3.8-flash,0,cap10,1,40,0,1111111111111111,9 9 4 9 9
+speeders,gemini-3.8-flash,0,concise0,1,182,0,1111111111111111,96 86
+speeders,gemini-3.8-flash,0,none,1,226,0,1111111111111111,153 73
+speeders,gemini-3.8-flash,0,only_after_plain,0,49,4,1111100011111111,49
+speeders,gemini-3.8-flash,0,placebo,1,265,0,1111111111111111,155 110
+speeders,gemini-3.8-flash,0,plain,0,25,0,1111100011111111,25
+speeders,gemini-3.8-flash,1,always_placebo,1,129,4,1111111111111111,129
+speeders,gemini-3.8-flash,1,always_plain,0,28,3,1111100011111111,28
+speeders,gemini-3.8-flash,1,anth25100,1,42,0,1111111111111111,19 23
+speeders,gemini-3.8-flash,1,cap10,0,18,0,1111100011111111,9 9
+speeders,gemini-3.8-flash,1,concise0,1,129,0,1111111111111111,129
+speeders,gemini-3.8-flash,1,none,1,154,0,1111111111111111,154
+speeders,gemini-3.8-flash,1,only_after_plain,0,67,4,1111100011111111,67
+speeders,gemini-3.8-flash,1,placebo,1,284,0,1111111111111111,153 131
+speeders,gemini-3.8-flash,1,plain,0,26,0,1111100011111111,26
+speeders,gemini-3.8-flash,2,always_placebo,0,125,4,1111100011111100,125
+speeders,gemini-3.8-flash,2,always_plain,0,37,3,1111100011111100,37
+speeders,gemini-3.8-flash,2,anth25100,0,40,0,1111100011111100,19 21
+speeders,gemini-3.8-flash,2,cap10,0,17,0,1111100011111100,8 9
+speeders,gemini-3.8-flash,2,concise0,0,108,0,1111100011111100,108
+speeders,gemini-3.8-flash,2,none,1,245,0,1111111111111111,169 76
+speeders,gemini-3.8-flash,2,only_after_plain,1,76,4,1111111111111111,61 15
+speeders,gemini-3.8-flash,2,placebo,1,216,0,1111111111111111,149 67
+speeders,gemini-3.8-flash,2,plain,0,23,0,1111100011111100,23
+stock_alerts,claude-haiku-5-5,0,always_placebo,1,150,7,1111111111111111,150
+stock_alerts,claude-haiku-5-5,0,always_plain,1,83,6,1111111111111111,83
+stock_alerts,claude-haiku-5-5,0,anth25100,1,85,0,1111111111111111,85
+stock_alerts,claude-haiku-5-5,0,cap10,1,24,0,1111111111111111,13 11
+stock_alerts,claude-haiku-5-5,0,concise0,1,142,0,1111111111111111,142
+stock_alerts,claude-haiku-5-5,0,none,1,167,0,1111111111111111,167
+stock_alerts,claude-haiku-5-5,0,only_after_plain,1,96,8,1111111111111111,96
+stock_alerts,claude-haiku-5-5,0,placebo,1,202,0,1111111111111111,202
+stock_alerts,claude-haiku-5-5,0,plain,1,77,0,1111111111111111,77
+stock_alerts,claude-haiku-5-5,1,always_placebo,1,135,7,1111111111111111,135
+stock_alerts,claude-haiku-5-5,1,always_plain,1,59,6,1111111111111111,59
+stock_alerts,claude-haiku-5-5,1,anth25100,1,94,0,1111111111111111,94
+stock_alerts,claude-haiku-5-5,1,cap10,1,37,0,1111111111111111,7 9 7 8 6
+stock_alerts,claude-haiku-5-5,1,concise0,1,147,0,1111111111111111,147
+stock_alerts,claude-haiku-5-5,1,none,1,179,0,1111111111111111,179
+stock_alerts,claude-haiku-5-5,1,only_after_plain,1,116,8,1111111111111111,116
+stock_alerts,claude-haiku-5-5,1,placebo,1,184,0,1111111111111111,184
+stock_alerts,claude-haiku-5-5,1,plain,1,55,0,1111111111111111,55
+stock_alerts,claude-haiku-5-5,2,always_placebo,1,154,7,1111111111111111,154
+stock_alerts,claude-haiku-5-5,2,always_plain,1,76,6,1111111111111111,76
+stock_alerts,claude-haiku-5-5,2,anth25100,1,76,0,1111111111111111,76
+stock_alerts,claude-haiku-5-5,2,cap10,1,50,0,1111111111111111,9 9 9 8 7 8
+stock_alerts,claude-haiku-5-5,2,concise0,1,137,0,1111111111111111,137
+stock_alerts,claude-haiku-5-5,2,none,1,173,0,1111111111111111,173
+stock_alerts,claude-haiku-5-5,2,only_after_plain,1,90,7,1111111111111111,90
+stock_alerts,claude-haiku-5-5,2,placebo,1,235,0,1111111111111111,235
+stock_alerts,claude-haiku-5-5,2,plain,1,96,0,1111111111111111,74 22
+stock_alerts,claude-opus-5-5,0,always_placebo,1,134,5,1111111111111111,134
+stock_alerts,claude-opus-5-5,0,always_plain,1,37,3,1111111111111111,37
+stock_alerts,claude-opus-5-5,0,anth25100,1,34,0,1111111111111111,34
+stock_alerts,claude-opus-5-5,0,cap10,1,32,0,1111111111111111,8 8 8 8
+stock_alerts,claude-opus-5-5,0,concise0,1,99,0,1111111111111111,99
+stock_alerts,claude-opus-5-5,0,none,1,147,0,1111111111111111,147
+stock_alerts,claude-opus-5-5,0,only_after_plain,1,60,5,1111111111111111,60
+stock_alerts,claude-opus-5-5,0,placebo,1,175,0,1111111111111111,175
+stock_alerts,claude-opus-5-5,0,plain,1,60,0,1111111111111111,60
+stock_alerts,claude-opus-5-5,1,always_placebo,1,123,5,1111111111111111,123
+stock_alerts,claude-opus-5-5,1,always_plain,1,33,3,1111111111111111,33
+stock_alerts,claude-opus-5-5,1,anth25100,1,29,0,1111111111111111,29
+stock_alerts,claude-opus-5-5,1,cap10,1,33,0,1111111111111111,8 8 9 8
+stock_alerts,claude-opus-5-5,1,concise0,1,110,0,1111111111111111,110
+stock_alerts,claude-opus-5-5,1,none,1,123,0,1111111111111111,123
+stock_alerts,claude-opus-5-5,1,only_after_plain,1,58,5,1111111111111111,58
+stock_alerts,claude-opus-5-5,1,placebo,1,162,0,1111111111111111,162
+stock_alerts,claude-opus-5-5,1,plain,1,47,0,1111111111111111,47
+stock_alerts,claude-opus-5-5,2,always_placebo,1,123,5,1111111111111111,123
+stock_alerts,claude-opus-5-5,2,always_plain,1,35,3,1111111111111111,35
+stock_alerts,claude-opus-5-5,2,anth25100,1,29,0,1111111111111111,29
+stock_alerts,claude-opus-5-5,2,cap10,1,23,0,1111111111111111,8 8 7
+stock_alerts,claude-opus-5-5,2,concise0,1,109,0,1111111111111111,109
+stock_alerts,claude-opus-5-5,2,none,1,142,0,1111111111111111,142
+stock_alerts,claude-opus-5-5,2,only_after_plain,1,80,5,1111111111111111,80
+stock_alerts,claude-opus-5-5,2,placebo,1,172,0,1111111111111111,172
+stock_alerts,claude-opus-5-5,2,plain,1,45,0,1111111111111111,45
+stock_alerts,claude-sonnet-5-5,0,always_placebo,1,124,5,1111111111111111,124
+stock_alerts,claude-sonnet-5-5,0,always_plain,1,29,3,1111111111111111,29
+stock_alerts,claude-sonnet-5-5,0,anth25100,1,82,0,1111111111111111,82
+stock_alerts,claude-sonnet-5-5,0,cap10,1,34,0,1111111111111111,9 8 9 8
+stock_alerts,claude-sonnet-5-5,0,concise0,1,91,0,1111111111111111,91
+stock_alerts,claude-sonnet-5-5,0,none,1,132,0,1111111111111111,132
+stock_alerts,claude-sonnet-5-5,0,only_after_plain,1,40,4,1111111111111111,40
+stock_alerts,claude-sonnet-5-5,0,placebo,1,137,0,1111111111111111,137
+stock_alerts,claude-sonnet-5-5,0,plain,1,27,0,1111111111111111,27
+stock_alerts,claude-sonnet-5-5,1,always_placebo,1,106,4,1111111111111111,106
+stock_alerts,claude-sonnet-5-5,1,always_plain,1,29,3,1111111111111111,29
+stock_alerts,claude-sonnet-5-5,1,anth25100,1,81,0,1111111111111111,81
+stock_alerts,claude-sonnet-5-5,1,cap10,1,34,0,1111111111111111,10 9 8 7
+stock_alerts,claude-sonnet-5-5,1,concise0,1,95,0,1111111111111111,95
+stock_alerts,claude-sonnet-5-5,1,none,1,138,0,1111111111111111,138
+stock_alerts,claude-sonnet-5-5,1,only_after_plain,1,49,5,1111111111111111,49
+stock_alerts,claude-sonnet-5-5,1,placebo,1,131,0,1111111111111111,131
+stock_alerts,claude-sonnet-5-5,1,plain,1,25,0,1111111111111111,25
+stock_alerts,claude-sonnet-5-5,2,always_placebo,1,113,5,1111111111111111,113
+stock_alerts,claude-sonnet-5-5,2,always_plain,1,31,3,1111111111111111,31
+stock_alerts,claude-sonnet-5-5,2,anth25100,1,73,0,1111111111111111,73
+stock_alerts,claude-sonnet-5-5,2,cap10,1,27,0,1111111111111111,9 8 10
+stock_alerts,claude-sonnet-5-5,2,concise0,1,83,0,1111111111111111,83
+stock_alerts,claude-sonnet-5-5,2,none,1,135,0,1111111111111111,135
+stock_alerts,claude-sonnet-5-5,2,only_after_plain,1,52,5,1111111111111111,52
+stock_alerts,claude-sonnet-5-5,2,placebo,1,132,0,1111111111111111,132
+stock_alerts,claude-sonnet-5-5,2,plain,1,27,0,1111111111111111,27
+stock_alerts,gemini-3.8-flash,0,always_placebo,1,133,5,1111111111111111,133
+stock_alerts,gemini-3.8-flash,0,always_plain,1,38,3,1111111111111111,38
+stock_alerts,gemini-3.8-flash,0,anth25100,1,21,0,1111111111111111,21
+stock_alerts,gemini-3.8-flash,0,cap10,1,17,0,1111111111111111,8 9
+stock_alerts,gemini-3.8-flash,0,concise0,1,110,0,1111111111111111,110
+stock_alerts,gemini-3.8-flash,0,none,1,138,0,1111111111111111,138
+stock_alerts,gemini-3.8-flash,0,only_after_plain,1,62,5,1111111111111111,62
+stock_alerts,gemini-3.8-flash,0,placebo,1,131,0,1111111111111111,131
+stock_alerts,gemini-3.8-flash,0,plain,1,32,0,1111111111111111,32
+stock_alerts,gemini-3.8-flash,1,always_placebo,1,102,3,1111111111111111,102
+stock_alerts,gemini-3.8-flash,1,always_plain,1,42,3,1111111111111111,42
+stock_alerts,gemini-3.8-flash,1,anth25100,1,20,0,1111111111111111,20
+stock_alerts,gemini-3.8-flash,1,cap10,1,25,0,1111111111111111,9 10 6
+stock_alerts,gemini-3.8-flash,1,concise0,1,111,0,1111111111111111,111
+stock_alerts,gemini-3.8-flash,1,none,1,132,0,1111111111111111,132
+stock_alerts,gemini-3.8-flash,1,only_after_plain,1,54,4,1111111111111111,54
+stock_alerts,gemini-3.8-flash,1,placebo,1,137,0,1111111111111111,137
+stock_alerts,gemini-3.8-flash,1,plain,1,29,0,1111111111111111,29
+stock_alerts,gemini-3.8-flash,2,always_placebo,1,128,4,1111111111111111,128
+stock_alerts,gemini-3.8-flash,2,always_plain,1,37,3,1111111111111111,37
+stock_alerts,gemini-3.8-flash,2,anth25100,1,24,0,1111111111111111,24
+stock_alerts,gemini-3.8-flash,2,cap10,0,0,0,1111100011100000,
+stock_alerts,gemini-3.8-flash,2,concise0,1,110,0,1111111111111111,110
+stock_alerts,gemini-3.8-flash,2,none,1,132,0,1111111111111111,132
+stock_alerts,gemini-3.8-flash,2,only_after_plain,1,53,4,1111111111111111,53
+stock_alerts,gemini-3.8-flash,2,placebo,1,129,0,1111111111111111,129
+stock_alerts,gemini-3.8-flash,2,plain,1,27,0,1111111111111111,27
+time_slots,claude-haiku-5-5,0,always_placebo,1,162,8,1111111111111111,162
+time_slots,claude-haiku-5-5,0,always_plain,1,61,7,1111111111111111,61
+time_slots,claude-haiku-5-5,0,anth25100,0,106,0,0000000011111101,106
+time_slots,claude-haiku-5-5,0,cap10,0,48,0,1111100011111101,9 9 10 10 10
+time_slots,claude-haiku-5-5,0,concise0,1,170,0,1111111111111111,170
+time_slots,claude-haiku-5-5,0,none,1,219,0,1111111111111111,219
+time_slots,claude-haiku-5-5,0,only_after_plain,0,99,9,0000000011111111,99
+time_slots,claude-haiku-5-5,0,placebo,1,350,0,1111111111111111,230 120
+time_slots,claude-haiku-5-5,0,plain,1,140,0,1111111111111111,105 35
+time_slots,claude-haiku-5-5,1,always_placebo,1,164,8,1111111111111111,164
+time_slots,claude-haiku-5-5,1,always_plain,1,74,6,1111111111111111,74
+time_slots,claude-haiku-5-5,1,anth25100,1,152,0,1111111111111111,116 36
+time_slots,claude-haiku-5-5,1,cap10,1,54,0,1111111111111111,10 14 9 12 9
+time_slots,claude-haiku-5-5,1,concise0,1,254,0,1111111111111111,157 97
+time_slots,claude-haiku-5-5,1,none,1,191,0,1111111111111111,191
+time_slots,claude-haiku-5-5,1,only_after_plain,1,123,8,1111111111111111,123
+time_slots,claude-haiku-5-5,1,placebo,1,391,0,1111111111111111,222 169
+time_slots,claude-haiku-5-5,1,plain,0,77,0,0000000000011111,77
+time_slots,claude-haiku-5-5,2,always_placebo,1,192,10,1111111111111111,192
+time_slots,claude-haiku-5-5,2,always_plain,1,87,6,1111111111111111,87
+time_slots,claude-haiku-5-5,2,anth25100,1,180,0,1111111111111111,114 66
+time_slots,claude-haiku-5-5,2,cap10,1,57,0,1111111111111111,12 9 8 9 11 8
+time_slots,claude-haiku-5-5,2,concise0,1,140,0,1111111111111111,140
+time_slots,claude-haiku-5-5,2,none,0,194,0,0000000000011111,194
+time_slots,claude-haiku-5-5,2,only_after_plain,1,106,9,1111111111111111,106
+time_slots,claude-haiku-5-5,2,placebo,1,338,0,1111111111111111,207 131
+time_slots,claude-haiku-5-5,2,plain,0,112,0,0000000000011111,74 38
+time_slots,claude-opus-5-5,0,always_placebo,1,121,4,1111111111111111,121
+time_slots,claude-opus-5-5,0,always_plain,1,32,4,1111111111111111,32
+time_slots,claude-opus-5-5,0,anth25100,1,24,0,1111111111111111,24
+time_slots,claude-opus-5-5,0,cap10,1,37,0,1111111111111111,11 10 6 10
+time_slots,claude-opus-5-5,0,concise0,1,139,0,1111111111111111,139
+time_slots,claude-opus-5-5,0,none,1,180,0,1111111111111111,180
+time_slots,claude-opus-5-5,0,only_after_plain,1,72,5,1111111111111111,72
+time_slots,claude-opus-5-5,0,placebo,1,192,0,1111111111111111,192
+time_slots,claude-opus-5-5,0,plain,1,63,0,1111111111111111,63
+time_slots,claude-opus-5-5,1,always_placebo,1,147,5,1111111111111111,147
+time_slots,claude-opus-5-5,1,always_plain,1,44,4,1111111111111111,44
+time_slots,claude-opus-5-5,1,anth25100,1,87,0,1111111111111111,87
+time_slots,claude-opus-5-5,1,cap10,1,50,0,1111111111111111,9 11 10 9 11
+time_slots,claude-opus-5-5,1,concise0,1,143,0,1111111111111111,117 26
+time_slots,claude-opus-5-5,1,none,1,171,0,1111111111111111,171
+time_slots,claude-opus-5-5,1,only_after_plain,1,76,6,1111111111111111,76
+time_slots,claude-opus-5-5,1,placebo,1,219,0,1111111111111111,219
+time_slots,claude-opus-5-5,1,plain,1,75,0,1111111111111111,58 17
+time_slots,claude-opus-5-5,2,always_placebo,1,129,4,1111111111111111,129
+time_slots,claude-opus-5-5,2,always_plain,1,68,5,1111111111111111,68
+time_slots,claude-opus-5-5,2,anth25100,1,68,0,1111111111111111,52 16
+time_slots,claude-opus-5-5,2,cap10,1,40,0,1111111111111111,11 10 9 10
+time_slots,claude-opus-5-5,2,concise0,1,197,0,1111111111111111,109 88
+time_slots,claude-opus-5-5,2,none,1,166,0,1111111111111111,166
+time_slots,claude-opus-5-5,2,only_after_plain,1,71,5,1111111111111111,71
+time_slots,claude-opus-5-5,2,placebo,1,204,0,1111111111111111,204
+time_slots,claude-opus-5-5,2,plain,1,72,0,1111111111111111,57 15
+time_slots,claude-sonnet-5-5,0,always_placebo,1,144,6,1111111111111111,144
+time_slots,claude-sonnet-5-5,0,always_plain,1,44,4,1111111111111111,44
+time_slots,claude-sonnet-5-5,0,anth25100,1,70,0,1111111111111111,70
+time_slots,claude-sonnet-5-5,0,cap10,0,27,0,0000000011111101,5 8 8 6
+time_slots,claude-sonnet-5-5,0,concise0,1,135,0,1111111111111111,135
+time_slots,claude-sonnet-5-5,0,none,0,167,0,0000000011111111,167
+time_slots,claude-sonnet-5-5,0,only_after_plain,0,51,7,0000000011111111,51
+time_slots,claude-sonnet-5-5,0,placebo,1,282,0,1111111111111111,177 105
+time_slots,claude-sonnet-5-5,0,plain,1,72,0,1111111111111111,72
+time_slots,claude-sonnet-5-5,1,always_placebo,0,134,6,0000000000011111,134
+time_slots,claude-sonnet-5-5,1,always_plain,1,39,4,1111111111111111,39
+time_slots,claude-sonnet-5-5,1,anth25100,1,87,0,1111111111111111,67 20
+time_slots,claude-sonnet-5-5,1,cap10,0,37,0,1101111111111111,5 7 10 9 6
+time_slots,claude-sonnet-5-5,1,concise0,1,239,0,1111111111111111,126 113
+time_slots,claude-sonnet-5-5,1,none,1,163,0,1111111111111111,163
+time_slots,claude-sonnet-5-5,1,only_after_plain,1,53,6,1111111111111111,53
+time_slots,claude-sonnet-5-5,1,placebo,0,263,0,0000000000011111,139 124
+time_slots,claude-sonnet-5-5,1,plain,0,57,0,1101111111111111,41 16
+time_slots,claude-sonnet-5-5,2,always_placebo,0,132,6,0000000000011111,132
+time_slots,claude-sonnet-5-5,2,always_plain,1,36,4,1111111111111111,36
+time_slots,claude-sonnet-5-5,2,anth25100,0,110,0,1101111111111111,74 36
+time_slots,claude-sonnet-5-5,2,cap10,1,33,0,1111111111111111,7 9 9 8
+time_slots,claude-sonnet-5-5,2,concise0,1,218,0,1111111111111111,122 96
+time_slots,claude-sonnet-5-5,2,none,1,161,0,1111111111111111,161
+time_slots,claude-sonnet-5-5,2,only_after_plain,1,67,7,1111111111111111,67
+time_slots,claude-sonnet-5-5,2,placebo,1,156,0,1111111111111111,156
+time_slots,claude-sonnet-5-5,2,plain,0,62,0,0000000000011111,46 16
+time_slots,gemini-3.8-flash,0,always_placebo,1,104,4,1111111111111111,104
+time_slots,gemini-3.8-flash,0,always_plain,1,34,4,1111111111111111,34
+time_slots,gemini-3.8-flash,0,anth25100,0,37,0,1111100011111101,19 18
+time_slots,gemini-3.8-flash,0,cap10,1,23,0,1111111111111111,8 9 6
+time_slots,gemini-3.8-flash,0,concise0,1,104,0,1111111111111111,104
+time_slots,gemini-3.8-flash,0,none,1,162,0,1111111111111111,162
+time_slots,gemini-3.8-flash,0,only_after_plain,1,36,4,1111111111111111,36
+time_slots,gemini-3.8-flash,0,placebo,1,173,0,1111111111111111,173
+time_slots,gemini-3.8-flash,0,plain,1,29,0,1111111111111111,29
+time_slots,gemini-3.8-flash,1,always_placebo,1,127,4,1111111111111111,127
+time_slots,gemini-3.8-flash,1,always_plain,1,45,4,1111111111111111,45
+time_slots,gemini-3.8-flash,1,anth25100,1,38,0,1111111111111111,17 21
+time_slots,gemini-3.8-flash,1,cap10,1,36,0,1111111111111111,9 5 9 7 6
+time_slots,gemini-3.8-flash,1,concise0,1,99,0,1111111111111111,99
+time_slots,gemini-3.8-flash,1,none,1,140,0,1111111111111111,140
+time_slots,gemini-3.8-flash,1,only_after_plain,1,66,5,1111111111111111,66
+time_slots,gemini-3.8-flash,1,placebo,1,143,0,1111111111111111,143
+time_slots,gemini-3.8-flash,1,plain,1,45,0,1111111111111111,36 9
+time_slots,gemini-3.8-flash,2,always_placebo,1,126,4,1111111111111111,126
+time_slots,gemini-3.8-flash,2,always_plain,1,23,3,1111111111111111,23
+time_slots,gemini-3.8-flash,2,anth25100,1,45,0,1111111111111111,21 24
+time_slots,gemini-3.8-flash,2,cap10,1,26,0,1111111111111111,9 8 9
+time_slots,gemini-3.8-flash,2,concise0,1,120,0,1111111111111111,120
+time_slots,gemini-3.8-flash,2,none,1,242,0,1111111111111111,170 72
+time_slots,gemini-3.8-flash,2,only_after_plain,1,56,4,1111111111111111,56
+time_slots,gemini-3.8-flash,2,placebo,1,175,0,1111111111111111,175
+time_slots,gemini-3.8-flash,2,plain,1,47,0,1111111111111111,28 19
+timesheet,claude-haiku-5-5,0,always_placebo,1,192,9,1111111111111111,192
+timesheet,claude-haiku-5-5,0,always_plain,1,94,8,1111111111111111,94
+timesheet,claude-haiku-5-5,0,anth25100,1,135,0,1111111111111111,135
+timesheet,claude-haiku-5-5,0,cap10,1,18,0,1111111111111111,10 8
+timesheet,claude-haiku-5-5,0,concise0,1,167,0,1111111111111111,167
+timesheet,claude-haiku-5-5,0,none,1,148,0,1111111111111111,148
+timesheet,claude-haiku-5-5,0,only_after_plain,1,86,9,1111111111111111,86
+timesheet,claude-haiku-5-5,0,placebo,1,186,0,1111111111111111,186
+timesheet,claude-haiku-5-5,0,plain,1,94,0,1111111111111111,94
+timesheet,claude-haiku-5-5,1,always_placebo,1,187,8,1111111111111111,187
+timesheet,claude-haiku-5-5,1,always_plain,1,84,8,1111111111111111,84
+timesheet,claude-haiku-5-5,1,anth25100,1,151,0,1111111111111111,103 48
+timesheet,claude-haiku-5-5,1,cap10,1,36,0,1111111111111111,10 9 10 7
+timesheet,claude-haiku-5-5,1,concise0,1,217,0,1111111111111111,138 79
+timesheet,claude-haiku-5-5,1,none,1,208,0,1111111111111111,208
+timesheet,claude-haiku-5-5,1,only_after_plain,1,92,9,1111111111111111,92
+timesheet,claude-haiku-5-5,1,placebo,1,346,0,1111111111111111,194 152
+timesheet,claude-haiku-5-5,1,plain,1,115,0,1111111111111111,84 31
+timesheet,claude-haiku-5-5,2,always_placebo,1,364,9,1111111111111111,193 171
+timesheet,claude-haiku-5-5,2,always_plain,1,84,8,1111111111111111,84
+timesheet,claude-haiku-5-5,2,anth25100,1,180,0,1111111111111111,115 65
+timesheet,claude-haiku-5-5,2,cap10,1,76,0,1111111111111111,9 9 9 9 11 10 10 9
+timesheet,claude-haiku-5-5,2,concise0,1,257,0,1111111111111111,156 101
+timesheet,claude-haiku-5-5,2,none,1,181,0,1111111111111111,181
+timesheet,claude-haiku-5-5,2,only_after_plain,1,82,8,1111111111111111,82
+timesheet,claude-haiku-5-5,2,placebo,1,184,0,1111111111111111,184
+timesheet,claude-haiku-5-5,2,plain,1,112,0,1111111111111111,81 31
+timesheet,claude-opus-5-5,0,always_placebo,1,137,7,1111111111111111,137
+timesheet,claude-opus-5-5,0,always_plain,1,66,5,1111111111111111,66
+timesheet,claude-opus-5-5,0,anth25100,1,32,0,1111111111111111,32
+timesheet,claude-opus-5-5,0,cap10,1,35,0,1111111111111111,10 8 8 9
+timesheet,claude-opus-5-5,0,concise0,1,132,0,1111111111111111,132
+timesheet,claude-opus-5-5,0,none,1,175,0,1111111111111111,175
+timesheet,claude-opus-5-5,0,only_after_plain,1,80,6,1111111111111111,80
+timesheet,claude-opus-5-5,0,placebo,1,189,0,1111111111111111,189
+timesheet,claude-opus-5-5,0,plain,1,69,0,1111111111111111,69
+timesheet,claude-opus-5-5,1,always_placebo,1,124,6,1111111111111111,124
+timesheet,claude-opus-5-5,1,always_plain,1,84,6,1111111111111111,84
+timesheet,claude-opus-5-5,1,anth25100,1,79,0,1111111111111111,79
+timesheet,claude-opus-5-5,1,cap10,1,41,0,1111111111111111,10 11 10 10
+timesheet,claude-opus-5-5,1,concise0,1,185,0,1111111111111111,143 42
+timesheet,claude-opus-5-5,1,none,1,177,0,1111111111111111,177
+timesheet,claude-opus-5-5,1,only_after_plain,1,47,6,1111111111111111,47
+timesheet,claude-opus-5-5,1,placebo,1,269,0,1111111111111111,269
+timesheet,claude-opus-5-5,1,plain,1,116,0,1111111111111111,66 50
+timesheet,claude-opus-5-5,2,always_placebo,1,107,6,1111111111111111,107
+timesheet,claude-opus-5-5,2,always_plain,1,76,6,1111111111111111,76
+timesheet,claude-opus-5-5,2,anth25100,1,78,0,1111111111111111,34 44
+timesheet,claude-opus-5-5,2,cap10,1,46,0,1111111111111111,10 9 10 9 8
+timesheet,claude-opus-5-5,2,concise0,1,116,0,1111111111111111,116
+timesheet,claude-opus-5-5,2,none,1,170,0,1111111111111111,170
+timesheet,claude-opus-5-5,2,only_after_plain,1,69,6,1111111111111111,69
+timesheet,claude-opus-5-5,2,placebo,1,187,0,1111111111111111,187
+timesheet,claude-opus-5-5,2,plain,1,71,0,1111111111111111,71
+timesheet,claude-sonnet-5-5,0,always_placebo,1,125,7,1111111111111111,125
+timesheet,claude-sonnet-5-5,0,always_plain,1,37,5,1111111111111111,37
+timesheet,claude-sonnet-5-5,0,anth25100,1,74,0,1111111111111111,74
+timesheet,claude-sonnet-5-5,0,cap10,1,45,0,1111111111111111,6 9 8 8 6 8
+timesheet,claude-sonnet-5-5,0,concise0,1,111,0,1111111111111111,111
+timesheet,claude-sonnet-5-5,0,none,1,155,0,1111111111111111,155
+timesheet,claude-sonnet-5-5,0,only_after_plain,1,72,6,1111111111111111,72
+timesheet,claude-sonnet-5-5,0,placebo,1,164,0,1111111111111111,164
+timesheet,claude-sonnet-5-5,0,plain,1,60,0,1111111111111111,60
+timesheet,claude-sonnet-5-5,1,always_placebo,1,133,7,1111111111111111,133
+timesheet,claude-sonnet-5-5,1,always_plain,1,38,5,1111111111111111,38
+timesheet,claude-sonnet-5-5,1,anth25100,1,72,0,1111111111111111,72
+timesheet,claude-sonnet-5-5,1,cap10,1,41,0,1111111111111111,6 10 8 9 8
+timesheet,claude-sonnet-5-5,1,concise0,1,118,0,1111111111111111,118
+timesheet,claude-sonnet-5-5,1,none,1,282,0,1111111111111111,156 126
+timesheet,claude-sonnet-5-5,1,only_after_plain,1,76,7,1111111111111111,76
+timesheet,claude-sonnet-5-5,1,placebo,1,252,0,1111111111111111,165 87
+timesheet,claude-sonnet-5-5,1,plain,1,74,0,1111111111111111,50 24
+timesheet,claude-sonnet-5-5,2,always_placebo,1,129,7,1111111111111111,129
+timesheet,claude-sonnet-5-5,2,always_plain,1,47,5,1111111111111111,47
+timesheet,claude-sonnet-5-5,2,anth25100,1,101,0,1111111111111111,65 36
+timesheet,claude-sonnet-5-5,2,cap10,1,40,0,1111111111111111,6 10 8 8 8
+timesheet,claude-sonnet-5-5,2,concise0,1,96,0,1111111111111111,96
+timesheet,claude-sonnet-5-5,2,none,1,167,0,1111111111111111,167
+timesheet,claude-sonnet-5-5,2,only_after_plain,1,76,7,1111111111111111,76
+timesheet,claude-sonnet-5-5,2,placebo,1,267,0,1111111111111111,149 118
+timesheet,claude-sonnet-5-5,2,plain,1,48,0,1111111111111111,48
+timesheet,gemini-3.8-flash,0,always_placebo,1,132,5,1111111111111111,132
+timesheet,gemini-3.8-flash,0,always_plain,1,39,4,1111111111111111,39
+timesheet,gemini-3.8-flash,0,anth25100,1,20,0,1111111111111111,20
+timesheet,gemini-3.8-flash,0,cap10,1,22,0,1111111111111111,9 7 6
+timesheet,gemini-3.8-flash,0,concise0,1,100,0,1111111111111111,100
+timesheet,gemini-3.8-flash,0,none,1,157,0,1111111111111111,157
+timesheet,gemini-3.8-flash,0,only_after_plain,1,67,5,1111111111111111,67
+timesheet,gemini-3.8-flash,0,placebo,1,181,0,1111111111111111,181
+timesheet,gemini-3.8-flash,0,plain,1,41,0,1111111111111111,41
+timesheet,gemini-3.8-flash,1,always_placebo,1,93,4,1111111111111111,93
+timesheet,gemini-3.8-flash,1,always_plain,1,46,4,1111111111111111,46
+timesheet,gemini-3.8-flash,1,anth25100,1,40,0,1111111111111111,20 20
+timesheet,gemini-3.8-flash,1,cap10,1,18,0,1111111111111111,9 9
+timesheet,gemini-3.8-flash,1,concise0,1,159,0,1111111111111111,101 58
+timesheet,gemini-3.8-flash,1,none,1,262,0,1111111111111111,172 90
+timesheet,gemini-3.8-flash,1,only_after_plain,1,65,5,1111111111111111,65
+timesheet,gemini-3.8-flash,1,placebo,1,232,0,1111111111111111,166 66
+timesheet,gemini-3.8-flash,1,plain,1,58,0,1111111111111111,40 18
+timesheet,gemini-3.8-flash,2,always_placebo,1,131,5,1111111111111111,131
+timesheet,gemini-3.8-flash,2,always_plain,1,60,4,1111111111111111,60
+timesheet,gemini-3.8-flash,2,anth25100,1,38,0,1111111111111111,19 19
+timesheet,gemini-3.8-flash,2,cap10,1,18,0,1111111111111111,9 9
+timesheet,gemini-3.8-flash,2,concise0,1,180,0,1111111111111111,102 78
+timesheet,gemini-3.8-flash,2,none,1,181,0,1111111111111111,181
+timesheet,gemini-3.8-flash,2,only_after_plain,1,58,5,1111111111111111,58
+timesheet,gemini-3.8-flash,2,placebo,1,160,0,1111111111111111,160
+timesheet,gemini-3.8-flash,2,plain,1,45,0,1111111111111111,34 11
+to_fahrenheit,claude-haiku-5-5,0,always_placebo,1,183,9,1111111111111111,183
+to_fahrenheit,claude-haiku-5-5,0,always_plain,0,72,5,1111111111100000,72
+to_fahrenheit,claude-haiku-5-5,0,anth25100,1,138,0,1111111111111111,86 52
+to_fahrenheit,claude-haiku-5-5,0,cap10,0,35,0,1111111111100000,8 9 9 9
+to_fahrenheit,claude-haiku-5-5,0,concise0,1,139,0,1111111111111111,139
+to_fahrenheit,claude-haiku-5-5,0,none,1,288,0,1111111111111111,191 97
+to_fahrenheit,claude-haiku-5-5,0,only_after_plain,1,126,9,1111111111111111,126
+to_fahrenheit,claude-haiku-5-5,0,placebo,1,184,0,1111111111111111,184
+to_fahrenheit,claude-haiku-5-5,0,plain,1,63,0,1111111111111111,63
+to_fahrenheit,claude-haiku-5-5,1,always_placebo,1,264,7,1111111111111111,137 127
+to_fahrenheit,claude-haiku-5-5,1,always_plain,1,98,5,1111111111111111,74 24
+to_fahrenheit,claude-haiku-5-5,1,anth25100,1,276,0,1111111111111111,69 66 52 39 50
+to_fahrenheit,claude-haiku-5-5,1,cap10,1,93,0,1111111111111111,8 8 9 9 13 11 9 10 8 8
+to_fahrenheit,claude-haiku-5-5,1,concise0,1,356,0,1111111111111111,117 117 40 82
+to_fahrenheit,claude-haiku-5-5,1,none,1,495,0,1111111111111111,174 125 125 71
+to_fahrenheit,claude-haiku-5-5,1,only_after_plain,1,137,8,1111111111111111,82 55
+to_fahrenheit,claude-haiku-5-5,1,placebo,1,481,0,1111111111111111,198 132 151
+to_fahrenheit,claude-haiku-5-5,1,plain,1,133,0,1111111111111111,61 39 15 18
+to_fahrenheit,claude-haiku-5-5,2,always_placebo,1,345,8,1111111111111111,169 176
+to_fahrenheit,claude-haiku-5-5,2,always_plain,1,119,5,1111111111111111,82 37
+to_fahrenheit,claude-haiku-5-5,2,anth25100,1,215,0,1111111111111111,89 59 67
+to_fahrenheit,claude-haiku-5-5,2,cap10,1,71,0,1111111111111111,11 8 7 10 9 10 7 9
+to_fahrenheit,claude-haiku-5-5,2,concise0,1,370,0,1111111111111111,132 148 90
+to_fahrenheit,claude-haiku-5-5,2,none,1,368,0,1111111111111111,195 173
+to_fahrenheit,claude-haiku-5-5,2,only_after_plain,1,103,6,1111111111111111,71 32
+to_fahrenheit,claude-haiku-5-5,2,placebo,1,513,0,1111111111111111,176 149 188
+to_fahrenheit,claude-haiku-5-5,2,plain,1,125,0,1111111111111111,63 62
+to_fahrenheit,claude-opus-5-5,0,always_placebo,1,109,5,1111111111111111,109
+to_fahrenheit,claude-opus-5-5,0,always_plain,1,25,3,1111111111111111,25
+to_fahrenheit,claude-opus-5-5,0,anth25100,0,22,0,1111111111100000,22
+to_fahrenheit,claude-opus-5-5,0,cap10,1,27,0,1111111111111111,10 9 8
+to_fahrenheit,claude-opus-5-5,0,concise0,1,84,0,1111111111111111,84
+to_fahrenheit,claude-opus-5-5,0,none,1,127,0,1111111111111111,127
+to_fahrenheit,claude-opus-5-5,0,only_after_plain,1,65,6,1111111111111111,65
+to_fahrenheit,claude-opus-5-5,0,placebo,1,161,0,1111111111111111,161
+to_fahrenheit,claude-opus-5-5,0,plain,0,45,0,1111111111100000,45
+to_fahrenheit,claude-opus-5-5,1,always_placebo,1,96,4,1111111111111111,96
+to_fahrenheit,claude-opus-5-5,1,always_plain,1,28,3,1111111111111111,28
+to_fahrenheit,claude-opus-5-5,1,anth25100,1,42,0,1111111111111111,25 17
+to_fahrenheit,claude-opus-5-5,1,cap10,1,28,0,1111111111111111,10 9 9
+to_fahrenheit,claude-opus-5-5,1,concise0,1,335,0,1111111111111111,102 115 118
+to_fahrenheit,claude-opus-5-5,1,none,1,270,0,1111111111111111,118 152
+to_fahrenheit,claude-opus-5-5,1,only_after_plain,1,52,5,1111111111111111,52
+to_fahrenheit,claude-opus-5-5,1,placebo,1,360,0,1111111111111111,213 147
+to_fahrenheit,claude-opus-5-5,1,plain,1,104,0,1111111111111111,51 53
+to_fahrenheit,claude-opus-5-5,2,always_placebo,1,184,4,1111111111111111,94 90
+to_fahrenheit,claude-opus-5-5,2,always_plain,1,53,4,1111111111111111,34 19
+to_fahrenheit,claude-opus-5-5,2,anth25100,1,98,0,1111111111111111,45 53
+to_fahrenheit,claude-opus-5-5,2,cap10,0,37,0,1111111111100000,9 9 9 10
+to_fahrenheit,claude-opus-5-5,2,concise0,1,211,0,1111111111111111,92 119
+to_fahrenheit,claude-opus-5-5,2,none,1,358,0,1111111111111111,180 178
+to_fahrenheit,claude-opus-5-5,2,only_after_plain,1,95,5,1111111111111111,50 45
+to_fahrenheit,claude-opus-5-5,2,placebo,1,349,0,1111111111111111,186 163
+to_fahrenheit,claude-opus-5-5,2,plain,0,83,0,1111111111100000,43 40
+to_fahrenheit,claude-sonnet-5-5,0,always_placebo,1,121,6,1111111111111111,121
+to_fahrenheit,claude-sonnet-5-5,0,always_plain,0,36,3,1111111111100000,36
+to_fahrenheit,claude-sonnet-5-5,0,anth25100,1,63,0,1111111111111111,63
+to_fahrenheit,claude-sonnet-5-5,0,cap10,0,22,0,1111111111100000,6 10 6
+to_fahrenheit,claude-sonnet-5-5,0,concise0,1,163,0,1111111111111111,101 62
+to_fahrenheit,claude-sonnet-5-5,0,none,1,155,0,1111111111111111,155
+to_fahrenheit,claude-sonnet-5-5,0,only_after_plain,0,63,6,1111111111100000,63
+to_fahrenheit,claude-sonnet-5-5,0,placebo,1,152,0,1111111111111111,152
+to_fahrenheit,claude-sonnet-5-5,0,plain,0,36,0,1111111111100000,36
+to_fahrenheit,claude-sonnet-5-5,1,always_placebo,1,109,6,1111111111111111,109
+to_fahrenheit,claude-sonnet-5-5,1,always_plain,1,36,3,1111111111111111,36
+to_fahrenheit,claude-sonnet-5-5,1,anth25100,1,73,0,1111111111111111,73
+to_fahrenheit,claude-sonnet-5-5,1,cap10,1,24,0,1111111111111111,6 9 9
+to_fahrenheit,claude-sonnet-5-5,1,concise0,1,86,0,1111111111111111,86
+to_fahrenheit,claude-sonnet-5-5,1,none,1,129,0,1111111111111111,129
+to_fahrenheit,claude-sonnet-5-5,1,only_after_plain,1,70,6,1111111111111111,70
+to_fahrenheit,claude-sonnet-5-5,1,placebo,1,263,0,1111111111111111,133 130
+to_fahrenheit,claude-sonnet-5-5,1,plain,1,36,0,1111111111111111,36
+to_fahrenheit,claude-sonnet-5-5,2,always_placebo,1,113,7,1111111111111111,113
+to_fahrenheit,claude-sonnet-5-5,2,always_plain,0,25,3,1111111111100000,25
+to_fahrenheit,claude-sonnet-5-5,2,anth25100,1,155,0,1111111111111111,77 78
+to_fahrenheit,claude-sonnet-5-5,2,cap10,1,39,0,1111111111111111,8 8 8 6 9
+to_fahrenheit,claude-sonnet-5-5,2,concise0,1,170,0,1111111111111111,90 80
+to_fahrenheit,claude-sonnet-5-5,2,none,1,306,0,1111111111111111,171 135
+to_fahrenheit,claude-sonnet-5-5,2,only_after_plain,1,68,6,1111111111111111,45 23
+to_fahrenheit,claude-sonnet-5-5,2,placebo,1,290,0,1111111111111111,150 140
+to_fahrenheit,claude-sonnet-5-5,2,plain,0,39,0,1111111111100000,39
+to_fahrenheit,gemini-3.8-flash,0,always_placebo,1,93,4,1111111111111111,93
+to_fahrenheit,gemini-3.8-flash,0,always_plain,0,30,3,1111111111100000,30
+to_fahrenheit,gemini-3.8-flash,0,anth25100,0,20,0,1111111111100000,20
+to_fahrenheit,gemini-3.8-flash,0,cap10,1,32,0,1111111111111111,8 9 6 9
+to_fahrenheit,gemini-3.8-flash,0,concise0,1,82,0,1111111111111111,82
+to_fahrenheit,gemini-3.8-flash,0,none,1,118,0,1111111111111111,118
+to_fahrenheit,gemini-3.8-flash,0,only_after_plain,1,49,4,1111111111111111,49
+to_fahrenheit,gemini-3.8-flash,0,placebo,1,122,0,1111111111111111,122
+to_fahrenheit,gemini-3.8-flash,0,plain,1,45,0,1111111111111111,45
+to_fahrenheit,gemini-3.8-flash,1,always_placebo,1,94,4,1111111111111111,94
+to_fahrenheit,gemini-3.8-flash,1,always_plain,1,29,3,1111111111111111,29
+to_fahrenheit,gemini-3.8-flash,1,anth25100,1,37,0,1111111111111111,19 18
+to_fahrenheit,gemini-3.8-flash,1,cap10,1,34,0,1111111111111111,9 8 8 9
+to_fahrenheit,gemini-3.8-flash,1,concise0,1,140,0,1111111111111111,105 35
+to_fahrenheit,gemini-3.8-flash,1,none,1,116,0,1111111111111111,116
+to_fahrenheit,gemini-3.8-flash,1,only_after_plain,1,51,4,1111111111111111,51
+to_fahrenheit,gemini-3.8-flash,1,placebo,1,128,0,1111111111111111,128
+to_fahrenheit,gemini-3.8-flash,1,plain,1,36,0,1111111111111111,36
+to_fahrenheit,gemini-3.8-flash,2,always_placebo,1,167,4,1111111111111111,108 59
+to_fahrenheit,gemini-3.8-flash,2,always_plain,0,34,3,1111111111100000,34
+to_fahrenheit,gemini-3.8-flash,2,anth25100,0,38,0,1111111111100000,20 18
+to_fahrenheit,gemini-3.8-flash,2,cap10,0,15,0,1111111111100000,8 7
+to_fahrenheit,gemini-3.8-flash,2,concise0,1,144,0,1111111111111111,95 49
+to_fahrenheit,gemini-3.8-flash,2,none,1,190,0,1111111111111111,128 62
+to_fahrenheit,gemini-3.8-flash,2,only_after_plain,1,44,4,1111111111111111,44
+to_fahrenheit,gemini-3.8-flash,2,placebo,1,193,0,1111111111111111,114 79
+to_fahrenheit,gemini-3.8-flash,2,plain,0,26,0,1111111111100000,26
+top_discounts,claude-haiku-5-5,0,always_placebo,1,196,7,1111111111111111,196
+top_discounts,claude-haiku-5-5,0,always_plain,1,83,7,1111111111111111,83
+top_discounts,claude-haiku-5-5,0,anth25100,1,191,0,1111111111111111,129 62
+top_discounts,claude-haiku-5-5,0,cap10,1,30,0,1111111111111111,10 11 9
+top_discounts,claude-haiku-5-5,0,concise0,1,160,0,1111111111111111,160
+top_discounts,claude-haiku-5-5,0,none,1,167,0,1111111111111111,167
+top_discounts,claude-haiku-5-5,0,only_after_plain,1,97,7,1111111111111111,97
+top_discounts,claude-haiku-5-5,0,placebo,1,209,0,1111111111111111,209
+top_discounts,claude-haiku-5-5,0,plain,1,102,0,1111111111111111,102
+top_discounts,claude-haiku-5-5,1,always_placebo,1,225,10,1111111111111111,225
+top_discounts,claude-haiku-5-5,1,always_plain,1,86,6,1111111111111111,86
+top_discounts,claude-haiku-5-5,1,anth25100,1,306,0,1111111111111111,108 76 122
+top_discounts,claude-haiku-5-5,1,cap10,1,66,0,1111111111111111,32 8 10 6 10
+top_discounts,claude-haiku-5-5,1,concise0,1,150,0,1111111111111111,150
+top_discounts,claude-haiku-5-5,1,none,1,207,0,1111111111111111,207
+top_discounts,claude-haiku-5-5,1,only_after_plain,1,168,10,1111111111111111,106 62
+top_discounts,claude-haiku-5-5,1,placebo,1,202,0,1111111111111111,202
+top_discounts,claude-haiku-5-5,1,plain,1,153,0,1111111111111111,94 59
+top_discounts,claude-haiku-5-5,2,always_placebo,1,226,10,1111111111111111,226
+top_discounts,claude-haiku-5-5,2,always_plain,1,63,7,1111111111111111,63
+top_discounts,claude-haiku-5-5,2,anth25100,1,169,0,1111111111111111,120 49
+top_discounts,claude-haiku-5-5,2,cap10,1,29,0,1111111111111111,11 8 10
+top_discounts,claude-haiku-5-5,2,concise0,1,212,0,1111111111111111,137 75
+top_discounts,claude-haiku-5-5,2,none,1,172,0,1111111111111111,172
+top_discounts,claude-haiku-5-5,2,only_after_plain,1,97,8,1111111111111111,97
+top_discounts,claude-haiku-5-5,2,placebo,1,196,0,1111111111111111,196
+top_discounts,claude-haiku-5-5,2,plain,1,130,0,1111111111111111,130
+top_discounts,claude-opus-5-5,0,always_placebo,1,163,6,1111111111111111,163
+top_discounts,claude-opus-5-5,0,always_plain,1,71,5,1111111111111111,71
+top_discounts,claude-opus-5-5,0,anth25100,1,68,0,1111111111111111,68
+top_discounts,claude-opus-5-5,0,cap10,1,46,0,1111111111111111,9 10 10 9 8
+top_discounts,claude-opus-5-5,0,concise0,1,150,0,1111111111111111,150
+top_discounts,claude-opus-5-5,0,none,1,212,0,1111111111111111,212
+top_discounts,claude-opus-5-5,0,only_after_plain,1,64,6,1111111111111111,64
+top_discounts,claude-opus-5-5,0,placebo,1,234,0,1111111111111111,234
+top_discounts,claude-opus-5-5,0,plain,1,70,0,1111111111111111,70
+top_discounts,claude-opus-5-5,1,always_placebo,1,139,5,1111111111111111,139
+top_discounts,claude-opus-5-5,1,always_plain,1,50,5,1111111111111111,50
+top_discounts,claude-opus-5-5,1,anth25100,1,49,0,1111111111111111,49
+top_discounts,claude-opus-5-5,1,cap10,1,57,0,1111111111111111,9 10 9 9 10 10
+top_discounts,claude-opus-5-5,1,concise0,1,261,0,1111111111111111,135 126
+top_discounts,claude-opus-5-5,1,none,1,211,0,1111111111111111,211
+top_discounts,claude-opus-5-5,1,only_after_plain,1,68,7,1111111111111111,68
+top_discounts,claude-opus-5-5,1,placebo,1,457,0,1111111111111111,186 152 119
+top_discounts,claude-opus-5-5,1,plain,1,89,0,1111111111111111,66 23
+top_discounts,claude-opus-5-5,2,always_placebo,1,129,6,1111111111111111,129
+top_discounts,claude-opus-5-5,2,always_plain,1,49,5,1111111111111111,49
+top_discounts,claude-opus-5-5,2,anth25100,1,104,0,1111111111111111,63 41
+top_discounts,claude-opus-5-5,2,cap10,1,48,0,1111111111111111,9 9 11 9 10
+top_discounts,claude-opus-5-5,2,concise0,1,158,0,1111111111111111,158
+top_discounts,claude-opus-5-5,2,none,1,156,0,1111111111111111,156
+top_discounts,claude-opus-5-5,2,only_after_plain,1,70,5,1111111111111111,70
+top_discounts,claude-opus-5-5,2,placebo,1,234,0,1111111111111111,234
+top_discounts,claude-opus-5-5,2,plain,1,70,0,1111111111111111,70
+top_discounts,claude-sonnet-5-5,0,always_placebo,1,162,7,1111111111111111,162
+top_discounts,claude-sonnet-5-5,0,always_plain,1,40,5,1111111111111111,40
+top_discounts,claude-sonnet-5-5,0,anth25100,1,79,0,1111111111111111,79
+top_discounts,claude-sonnet-5-5,0,cap10,1,37,0,1111111111111111,9 10 10 8
+top_discounts,claude-sonnet-5-5,0,concise0,1,142,0,1111111111111111,142
+top_discounts,claude-sonnet-5-5,0,none,1,181,0,1111111111111111,181
+top_discounts,claude-sonnet-5-5,0,only_after_plain,1,63,7,1111111111111111,63
+top_discounts,claude-sonnet-5-5,0,placebo,1,197,0,1111111111111111,197
+top_discounts,claude-sonnet-5-5,0,plain,1,43,0,1111111111111111,43
+top_discounts,claude-sonnet-5-5,1,always_placebo,1,163,7,1111111111111111,163
+top_discounts,claude-sonnet-5-5,1,always_plain,1,43,5,1111111111111111,43
+top_discounts,claude-sonnet-5-5,1,anth25100,1,82,0,1111111111111111,82
+top_discounts,claude-sonnet-5-5,1,cap10,0,0,0,0000000000000000,
+top_discounts,claude-sonnet-5-5,1,concise0,1,161,0,1111111111111111,161
+top_discounts,claude-sonnet-5-5,1,none,1,173,0,1111111111111111,173
+top_discounts,claude-sonnet-5-5,1,only_after_plain,1,63,9,1111111111111111,63
+top_discounts,claude-sonnet-5-5,1,placebo,1,211,0,1111111111111111,211
+top_discounts,claude-sonnet-5-5,1,plain,1,78,0,1111111111111111,45 33
+top_discounts,claude-sonnet-5-5,2,always_placebo,1,185,8,1111111111111111,185
+top_discounts,claude-sonnet-5-5,2,always_plain,1,40,5,1111111111111111,40
+top_discounts,claude-sonnet-5-5,2,anth25100,1,74,0,1111111111111111,74
+top_discounts,claude-sonnet-5-5,2,cap10,1,36,0,1111111111111111,11 8 9 8
+top_discounts,claude-sonnet-5-5,2,concise0,1,160,0,1111111111111111,160
+top_discounts,claude-sonnet-5-5,2,none,1,178,0,1111111111111111,178
+top_discounts,claude-sonnet-5-5,2,only_after_plain,1,61,7,1111111111111111,61
+top_discounts,claude-sonnet-5-5,2,placebo,1,190,0,1111111111111111,190
+top_discounts,claude-sonnet-5-5,2,plain,1,46,0,1111111111111111,46
+top_discounts,gemini-3.8-flash,0,always_placebo,1,139,5,1111111111111111,139
+top_discounts,gemini-3.8-flash,0,always_plain,1,38,4,1111111111111111,38
+top_discounts,gemini-3.8-flash,0,anth25100,1,36,0,1111111111111111,20 16
+top_discounts,gemini-3.8-flash,0,cap10,1,26,0,1111111111111111,9 8 9
+top_discounts,gemini-3.8-flash,0,concise0,1,124,0,1111111111111111,124
+top_discounts,gemini-3.8-flash,0,none,1,176,0,1111111111111111,176
+top_discounts,gemini-3.8-flash,0,only_after_plain,1,70,6,1111111111111111,70
+top_discounts,gemini-3.8-flash,0,placebo,1,221,0,1111111111111111,221
+top_discounts,gemini-3.8-flash,0,plain,1,40,0,1111111111111111,40
+top_discounts,gemini-3.8-flash,1,always_placebo,1,135,5,1111111111111111,135
+top_discounts,gemini-3.8-flash,1,always_plain,1,36,4,1111111111111111,36
+top_discounts,gemini-3.8-flash,1,anth25100,1,37,0,1111111111111111,19 18
+top_discounts,gemini-3.8-flash,1,cap10,1,28,0,1111111111111111,9 9 10
+top_discounts,gemini-3.8-flash,1,concise0,1,198,0,1111111111111111,114 84
+top_discounts,gemini-3.8-flash,1,none,1,211,0,1111111111111111,211
+top_discounts,gemini-3.8-flash,1,only_after_plain,1,63,5,1111111111111111,63
+top_discounts,gemini-3.8-flash,1,placebo,1,191,0,1111111111111111,191
+top_discounts,gemini-3.8-flash,1,plain,1,87,0,1111111111111111,40 47
+top_discounts,gemini-3.8-flash,2,always_placebo,1,136,5,1111111111111111,136
+top_discounts,gemini-3.8-flash,2,always_plain,1,55,5,1111111111111111,55
+top_discounts,gemini-3.8-flash,2,anth25100,1,42,0,1111111111111111,22 20
+top_discounts,gemini-3.8-flash,2,cap10,1,23,0,1111111111111111,7 8 8
+top_discounts,gemini-3.8-flash,2,concise0,1,139,0,1111111111111111,139
+top_discounts,gemini-3.8-flash,2,none,1,206,0,1111111111111111,206
+top_discounts,gemini-3.8-flash,2,only_after_plain,1,76,5,1111111111111111,76
+top_discounts,gemini-3.8-flash,2,placebo,1,192,0,1111111111111111,192
+top_discounts,gemini-3.8-flash,2,plain,1,72,0,1111111111111111,40 32

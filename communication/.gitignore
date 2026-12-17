@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env*
+*.key
+*.pem
+*.log
+.DS_Store
+build/
+runs/
+local/
+*.zip
+.idea/
+.vscode/

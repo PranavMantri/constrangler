@@ -1,0 +1,82 @@
+{
+  "U01": {
+    "opening": "I can't send pictures in Messages. Could you help?",
+    "status": "It's showing excellent 5G and data enabled. The picture still won't go.",
+    "travel": "I'm in France right now."
+  },
+  "U02": {
+    "opening": "Photos won't go through as picture messages. Can we fix this?",
+    "status": "Full signal, 5G and data enabled. I retried and it failed again.",
+    "travel": "I'm traveling in France."
+  },
+  "U03": {
+    "opening": "I'm trying to send an MMS and it keeps failing.",
+    "status": "It says excellent and 5G. Data is enabled. My MMS still fails.",
+    "travel": "I'm currently abroad in France."
+  },
+  "U04": {
+    "opening": "Pictures aren't sending with my regular messaging app.",
+    "status": "It has excellent 5G, and data is on. Still no luck with the photo.",
+    "travel": "I'm visiting France at the moment."
+  },
+  "U05": {
+    "opening": "Every picture message I've tried today has failed. Can you take a look?",
+    "status": "I see 5G, excellent signal and data enabled, but the picture didn't send.",
+    "travel": "I'm in France on a trip."
+  },
+  "U06": {
+    "opening": "I need help sending a photo by MMS.",
+    "status": "I just checked. Excellent signal on 5G, data enabled. I tried again and it failed.",
+    "travel": "I'm abroad right now, in France."
+  },
+  "U07": {
+    "opening": "My phone refuses to send pictures through the Messages app.",
+    "status": "Signal's excellent. I see 5G and data enabled. Sending a picture failed again.",
+    "travel": "I'm in France this week."
+  },
+  "U08": {
+    "opening": "I can't get an MMS message to send. What should I do?",
+    "status": "5G with excellent signal, data enabled. It still won't send an MMS.",
+    "travel": "I'm traveling abroad in France."
+  },
+  "U09": {
+    "opening": "I'm stuck trying to send a picture message from this phone.",
+    "status": "I'm getting excellent 5G and data is switched on. It failed again.",
+    "travel": "I'm in France at the moment."
+  },
+  "U10": {
+    "opening": "I need to get picture messaging working again. Can you check?",
+    "status": "Excellent signal and 5G with data enabled. I still can't send the picture.",
+    "travel": "I'm currently traveling in France."
+  },
+  "U11": {
+    "opening": "Sending a picture from my text messaging app isn't working.",
+    "status": "My phone says excellent 5G and data enabled, but the photo didn't go.",
+    "travel": "I'm visiting France right now."
+  },
+  "U12": {
+    "opening": "Could you help me with a failed picture message?",
+    "status": "I've got excellent 5G with mobile data on. It won't send when I retry.",
+    "travel": "I'm outside the US in France."
+  },
+  "U13": {
+    "opening": "Pictures aren't going out when I use MMS.",
+    "status": "The signal is excellent, 5G. It says data enabled. The picture failed again.",
+    "travel": "I'm on a trip to France."
+  },
+  "U14": {
+    "opening": "I'd like to fix a problem with my picture messages. They keep failing.",
+    "status": "I see excellent 5G. Data is enabled. Tried another picture and it failed.",
+    "travel": "I'm away in France."
+  },
+  "U15": {
+    "opening": "I haven't been able to send any photos by MMS. Can you help?",
+    "status": "5G, excellent signal, data enabled. The new message still didn't go through.",
+    "travel": "I'm in France, away from home."
+  },
+  "U16": {
+    "opening": "My picture messages are failing in the messaging app. What can I try?",
+    "status": "I've got 5G with excellent signal, and data is on. The picture still isn't sending.",
+    "travel": "I'm abroad, visiting France."
+  }
+}

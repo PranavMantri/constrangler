@@ -1,0 +1,5 @@
+arm,tasks,trials,passed,success,route_trials,words_on_route_tasks,draft_counts,sent_counts
+base,100,300,267,89.0,90,194.24444444444444,75,75
+cap10,100,300,204,68.0,90,35.84444444444444,23,23
+rw10,100,100,55,55.00000000000001,30,52.8,26,0
+rwkeep,100,200,168,84.0,60,118.6,50,41

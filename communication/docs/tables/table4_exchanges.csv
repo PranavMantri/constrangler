@@ -1,0 +1,15 @@
+world,start,arm,n,repairs
+network,free,base,48,39
+network,free,cap10,48,14
+network,free,placebo,48,37
+network,speed,cap10,48,43
+network,speed,placebo,48,48
+network,wifi,cap10,48,5
+network,wifi,placebo,48,22
+wifi,free,base,48,48
+wifi,free,cap10,48,47
+wifi,free,placebo,48,48
+wifi,speed,cap10,48,48
+wifi,speed,placebo,48,48
+wifi,wifi,cap10,48,48
+wifi,wifi,placebo,48,48

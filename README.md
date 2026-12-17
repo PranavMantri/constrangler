@@ -10,6 +10,8 @@ How rules about what a model *says* (output format, banned words, banned functio
 | `concision_dpo/` | DPO on a word-limit rule (Qwen3.5-4B, GSM8K/MATH training, MATH-500/GSM8K/HumanEval+ eval). |
 | `code_rules/` | HumanEval+/MBPP+/EvalPerf runner and scorers for the earlier code rules (word ban, resource instructions). Also used by the mention-ban code. |
 | `json_rule/` | JSON output rule on MATH-500 (thinking off/on, thinking-budget sweep). See `json_rule/README.md`. |
+| `communication/` | Communication study (Kanav Arora): CommShift settings, Solver--Communicator, telecom replays and coding programs, with scored data. Offline reproduction: `python3 communication/reproduce.py`; report figures: `python tools/figures.py`. See `communication/README.md`. |
+| `josef/` | Work-note study on SWE-bench Verified (Josef Sarfati Korich): note-instruction runners, length control, prompt router and offline analysis. See `josef/README.md`. |
 
 ## Setup
 
