@@ -1,0 +1,36 @@
+{
+  "total_v4": 1348,
+  "new_core_rows": 232,
+  "complete_issues": 47,
+  "excluded": [
+    "sphinx-doc__sphinx-7590",
+    "sphinx-doc__sphinx-7985",
+    "sympy__sympy-17318"
+  ],
+  "package": "en-core-web-trf=3.8.0",
+  "layer": "curated_encoder.layers.11",
+  "max_pooling_abs_error": 4.0531158447265625e-06,
+  "checkpoint_sha256": "af537bf62c6d7ee760faf679ec20facfe5b840ad92778e4534b0911097612d9b",
+  "signature": "8b4229004434720e500e349bef3ce9a9531341ae1236a2fb6be2615f6c8ead09",
+  "methods": [
+    "frozen",
+    "last_block",
+    "lora_last_block"
+  ],
+  "epochs": [
+    4,
+    10,
+    20
+  ],
+  "seeds": [
+    17,
+    43,
+    71
+  ],
+  "lambda_grid": [
+    0,
+    2,
+    5,
+    10
+  ]
+}
