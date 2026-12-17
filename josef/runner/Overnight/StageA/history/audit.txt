@@ -1,0 +1,9 @@
+archived script matches budget hash: True
+total estimated 8.87041224
+equal first 50
+D0r {'steps': 1537, 'tokens': 12815614, 'cost': 3.5910069200000003, 'official': 34, 'success': 28}
+L0 {'steps': 1478, 'tokens': 11423515, 'cost': 3.19604936, 'official': 35, 'success': 26}
+D3r {'steps': 851, 'tokens': 6193011, 'cost': 2.08187772, 'official': 45, 'success': 28}
+D3r L0 -12.54 -16.44 -8.9
+L0 D0r -1.18 -5.44 3.02
+D3r D0r -13.72 -17.62 -9.96
