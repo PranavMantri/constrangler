@@ -14,7 +14,7 @@ In a phone repair study, customers read about 90 words per conversation whether 
 
 ## Reproduce the results
 
-From the repository root with Python 3.10 or later, run
+From this folder with Python 3.10 or later, run
 
 ```bash
 python3 reproduce.py

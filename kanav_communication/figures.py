@@ -10,13 +10,13 @@ from reportlab.pdfbase import pdfmetrics as F
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument(
     "--tables",
     type=Path,
-    default=ROOT / "communication/build",
-    help="Directory written by communication/reproduce.py",
+    default=ROOT / "build",
+    help="Directory written by reproduce.py",
 )
 parser.add_argument("--output", type=Path, default=ROOT / "build/figures")
 args = parser.parse_args()
@@ -25,7 +25,7 @@ OUT = args.output
 OUT.mkdir(exist_ok=True, parents=True)
 if not (D / "table3_workflow.csv").is_file():
     parser.error(
-        "First run python3 communication/reproduce.py from the repository root."
+        "First run python3 reproduce.py in this folder."
     )
 for a, b in [("r", ""), ("b", "-Bold")]:
     F.registerFont(

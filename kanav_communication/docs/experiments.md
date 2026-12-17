@@ -2,7 +2,7 @@
 
 [Project](../README.md) · [Reproduce the tables](reproduction.md) · [Data dictionary](../data/README.md)
 
-The [analysis](../reproduce.py) is the shortest route to the paper's results. This guide is for inspecting how the experiments worked or running a new trial. Run commands from the repository root. Use a new directory under `runs/` or `local/` for private files. Both directories are ignored by Git.
+The [analysis](../reproduce.py) is the shortest route to the paper's results. This guide is for inspecting how the experiments worked or running a new trial. Run commands from this folder (kanav_communication). Use a new directory under `runs/` or `local/` for private files. Both directories are ignored by Git.
 
 | Goal | Entry point | Requirements |
 | --- | --- | --- |
